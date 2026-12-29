@@ -1,0 +1,2264 @@
+po_number,po_line,hospital,po_date,supplier,item_code,qty_ordered,unit_price_po
+PO880002,1,Northshore,2026-01-26,Meridian Medical Supply,MS-1002,80,6.4
+PO880005,1,Riverside,2026-01-03,Meridian Medical Supply,MS-1061,10,48.0
+PO880005,2,Riverside,2026-01-03,Meridian Medical Supply,MS-1021,80,11.8
+PO880005,3,Riverside,2026-01-03,Meridian Medical Supply,MS-1030,50,38.5
+PO880005,4,Riverside,2026-01-03,Meridian Medical Supply,MS-1070,100,9.8
+PO880006,1,Northshore,2025-11-03,Meridian Medical Supply,MS-1020,10,14.2
+PO880006,2,Northshore,2025-11-03,Meridian Medical Supply,MS-1090,20,12.4
+PO880008,1,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1041,100,7.2
+PO880008,2,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1050,80,44.0
+PO880008,3,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1081,100,3.1
+PO880008,4,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1031,80,4.9
+PO880012,1,Northshore,2026-02-28,Meridian Medical Supply,MS-1041,100,7.2
+PO880012,2,Northshore,2026-02-28,Meridian Medical Supply,MS-1001,30,6.4
+PO880015,1,Northshore,2026-07-02,Meridian Medical Supply,MS-1030,30,38.5
+PO880019,1,Pine Hill,2025-11-28,Meridian Medical Supply,MS-1031,100,4.9
+PO880021,1,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1031,100,4.9
+PO880021,2,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1001,10,6.4
+PO880021,3,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1021,20,11.33
+PO880024,1,Lakeshore Main,2026-03-13,Meridian Medical Supply,MS-1081,50,3.1
+PO880024,2,Lakeshore Main,2026-03-13,Meridian Medical Supply,MS-1030,20,38.5
+PO880028,1,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1051,20,29.5
+PO880028,2,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1080,50,5.6
+PO880028,3,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1080,50,5.6
+PO880032,1,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1031,100,4.9
+PO880032,2,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1041,100,7.2
+PO880033,1,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1070,100,9.8
+PO880033,2,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1040,20,62.0
+PO880033,3,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1070,100,9.8
+PO880033,4,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1080,30,5.6
+PO880036,1,Northshore,2026-06-19,Meridian Medical Supply,MS-1090,10,12.4
+PO880036,2,Northshore,2026-06-19,Meridian Medical Supply,MS-1040,10,62.0
+PO880036,3,Northshore,2026-06-19,Meridian Medical Supply,MS-1021,20,11.33
+PO880036,4,Northshore,2026-06-19,Meridian Medical Supply,MS-1080,50,5.6
+PO880041,1,Pine Hill,2026-01-05,Meridian Medical Supply,MS-1031,20,4.9
+PO880041,2,Pine Hill,2026-01-05,Meridian Medical Supply,MS-1081,80,3.1
+PO880046,1,Northshore,2026-08-31,Meridian Medical Supply,MS-1060,50,71.0
+PO880046,2,Northshore,2026-08-31,Meridian Medical Supply,MS-1041,20,7.2
+PO880046,3,Northshore,2026-08-31,Meridian Medical Supply,MS-1081,50,3.1
+PO880046,4,Northshore,2026-08-31,Meridian Medical Supply,MS-1041,80,7.2
+PO880050,1,Northshore,2026-06-02,Meridian Medical Supply,MS-1071,20,33.0
+PO880050,2,Northshore,2026-06-02,Meridian Medical Supply,MS-1041,30,7.2
+PO880050,3,Northshore,2026-06-02,Meridian Medical Supply,MS-1080,80,5.6
+PO880055,1,Lakeshore Main,2026-05-08,Meridian Medical Supply,MS-1041,100,7.2
+PO880055,2,Lakeshore Main,2026-05-08,Meridian Medical Supply,MS-1021,80,11.33
+PO880055,3,Lakeshore Main,2026-05-08,Meridian Medical Supply,MS-1041,100,7.2
+PO880057,1,Lakeshore Main,2025-12-17,Meridian Medical Supply,MS-1071,30,33.0
+PO880057,2,Lakeshore Main,2025-12-17,Meridian Medical Supply,MS-1081,10,3.1
+PO880057,3,Lakeshore Main,2025-12-17,Meridian Medical Supply,MS-1010,20,2.15
+PO880061,1,Bayview,2026-08-24,Meridian Medical Supply,MS-1061,80,48.0
+PO880061,2,Bayview,2026-08-24,Meridian Medical Supply,MS-1021,10,11.8
+PO880066,1,Northshore,2026-04-28,Meridian Medical Supply,MS-1080,50,5.6
+PO880066,2,Northshore,2026-04-28,Meridian Medical Supply,MS-1051,80,29.5
+PO880066,3,Northshore,2026-04-28,Meridian Medical Supply,MS-1040,80,62.0
+PO880070,1,Northshore,2025-10-31,Meridian Medical Supply,MS-1091,30,8.9
+PO880070,2,Northshore,2025-10-31,Meridian Medical Supply,MS-1081,100,3.1
+PO880075,1,Bayview,2026-07-15,Meridian Medical Supply,MS-1041,10,7.2
+PO880075,2,Bayview,2026-07-15,Meridian Medical Supply,MS-1090,80,12.4
+PO880075,3,Bayview,2026-07-15,Meridian Medical Supply,MS-1021,30,11.8
+PO880075,4,Bayview,2026-07-15,Meridian Medical Supply,MS-1091,50,8.9
+PO880078,1,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1031,50,4.9
+PO880078,2,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1041,10,7.2
+PO880078,3,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1051,50,29.5
+PO880078,4,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1071,80,33.0
+PO880080,1,Riverside,2026-06-14,Meridian Medical Supply,MS-1020,80,13.63
+PO880080,2,Riverside,2026-06-14,Meridian Medical Supply,MS-1080,30,5.6
+PO880082,1,Pine Hill,2025-12-16,Meridian Medical Supply,MS-1002,100,6.4
+PO880082,2,Pine Hill,2025-12-16,Meridian Medical Supply,MS-1041,20,7.2
+PO880082,3,Pine Hill,2025-12-16,Meridian Medical Supply,MS-1010,30,2.15
+PO880087,1,Westgate Children's,2026-08-01,Meridian Medical Supply,MS-1010,10,2.15
+PO880087,2,Westgate Children's,2026-08-01,Meridian Medical Supply,MS-1090,80,12.4
+PO880087,3,Westgate Children's,2026-08-01,Meridian Medical Supply,MS-1091,10,8.9
+PO880087,4,Westgate Children's,2026-08-01,Meridian Medical Supply,MS-1011,20,39.36
+PO880089,1,Westgate Children's,2026-08-12,Meridian Medical Supply,MS-1080,20,5.6
+PO880092,1,Pine Hill,2026-02-01,Meridian Medical Supply,MS-1080,50,5.6
+PO880092,2,Pine Hill,2026-02-01,Meridian Medical Supply,MS-1051,100,29.5
+PO880092,3,Pine Hill,2026-02-01,Meridian Medical Supply,MS-1070,10,9.8
+PO880093,1,Riverside,2026-02-11,Meridian Medical Supply,MS-1011,100,41.0
+PO880098,1,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1030,20,38.5
+PO880098,2,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1041,100,7.2
+PO880098,3,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1050,50,44.0
+PO880098,4,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1080,30,5.6
+PO880101,1,Westgate Children's,2026-08-23,Meridian Medical Supply,MS-1071,80,33.0
+PO880104,1,Bayview,2026-04-18,Meridian Medical Supply,MS-1010,80,2.15
+PO880104,2,Bayview,2026-04-18,Meridian Medical Supply,MS-1050,50,44.0
+PO880104,3,Bayview,2026-04-18,Meridian Medical Supply,MS-1071,100,33.0
+PO880109,1,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1071,20,33.0
+PO880109,2,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1001,100,6.4
+PO880111,1,Westgate Children's,2026-08-26,Meridian Medical Supply,MS-1091,10,8.9
+PO880116,1,Northshore,2026-09-06,Meridian Medical Supply,MS-1061,100,48.0
+PO880116,2,Northshore,2026-09-06,Meridian Medical Supply,MS-1081,100,3.1
+PO880116,3,Northshore,2026-09-06,Meridian Medical Supply,MS-1081,30,3.1
+PO880116,4,Northshore,2026-09-06,Meridian Medical Supply,MS-1010,50,2.15
+PO880119,1,Bayview,2026-04-08,Meridian Medical Supply,MS-1051,30,29.5
+PO880124,1,Bayview,2025-12-14,Meridian Medical Supply,MS-1090,80,12.4
+PO880124,2,Bayview,2025-12-14,Meridian Medical Supply,MS-1002,80,6.4
+PO880125,1,Westgate Children's,2026-01-04,Meridian Medical Supply,MS-1090,100,12.4
+PO880125,2,Westgate Children's,2026-01-04,Meridian Medical Supply,MS-1001,10,6.4
+PO880127,1,Westgate Children's,2025-10-17,Meridian Medical Supply,MS-1030,20,38.5
+PO880129,1,Northshore,2026-06-12,Meridian Medical Supply,MS-1091,30,8.9
+PO880129,2,Northshore,2026-06-12,Meridian Medical Supply,MS-1070,80,9.8
+PO880129,3,Northshore,2026-06-12,Meridian Medical Supply,MS-1001,10,6.4
+PO880133,1,Pine Hill,2026-03-01,Meridian Medical Supply,MS-1010,50,2.15
+PO880133,2,Pine Hill,2026-03-01,Meridian Medical Supply,MS-1001,50,6.4
+PO880133,3,Pine Hill,2026-03-01,Meridian Medical Supply,MS-1031,30,4.9
+PO880133,4,Pine Hill,2026-03-01,Meridian Medical Supply,MS-1011,30,41.0
+PO880138,1,Westgate Children's,2026-05-10,Meridian Medical Supply,MS-1071,80,33.0
+PO880138,2,Westgate Children's,2026-05-10,Meridian Medical Supply,MS-1071,80,33.0
+PO880138,3,Westgate Children's,2026-05-10,Meridian Medical Supply,MS-1060,30,71.0
+PO880138,4,Westgate Children's,2026-05-10,Meridian Medical Supply,MS-1031,100,4.9
+PO880143,1,Riverside,2026-04-16,Meridian Medical Supply,MS-1070,20,9.8
+PO880145,1,Westgate Children's,2025-10-13,Meridian Medical Supply,MS-1021,30,11.8
+PO880145,2,Westgate Children's,2025-10-13,Meridian Medical Supply,MS-1071,50,33.0
+PO880146,1,Pine Hill,2026-02-09,Meridian Medical Supply,MS-1051,10,29.5
+PO880146,2,Pine Hill,2026-02-09,Meridian Medical Supply,MS-1030,50,38.5
+PO880146,3,Pine Hill,2026-02-09,Meridian Medical Supply,MS-1040,30,62.0
+PO880151,1,Pine Hill,2026-08-18,Meridian Medical Supply,MS-1010,80,2.06
+PO880151,2,Pine Hill,2026-08-18,Meridian Medical Supply,MS-1090,10,12.4
+PO880153,1,Westgate Children's,2026-09-16,Meridian Medical Supply,MS-1041,30,7.2
+PO880153,2,Westgate Children's,2026-09-16,Meridian Medical Supply,MS-1081,30,3.1
+PO880154,1,Bayview,2025-12-02,Meridian Medical Supply,MS-1011,100,41.0
+PO880157,1,Pine Hill,2025-12-10,Meridian Medical Supply,MS-1001,80,6.4
+PO880162,1,Northshore,2025-11-10,Meridian Medical Supply,MS-1030,100,38.5
+PO880162,2,Northshore,2025-11-10,Meridian Medical Supply,MS-1071,50,33.0
+PO880162,3,Northshore,2025-11-10,Meridian Medical Supply,MS-1090,20,12.4
+PO880162,4,Northshore,2025-11-10,Meridian Medical Supply,MS-1061,10,48.0
+PO880165,1,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1051,10,29.5
+PO880165,2,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1051,20,29.5
+PO880165,3,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1030,50,36.96
+PO880168,1,Pine Hill,2026-03-21,Meridian Medical Supply,MS-1002,50,6.4
+PO880173,1,Riverside,2025-11-30,Meridian Medical Supply,MS-1060,50,71.0
+PO880173,2,Riverside,2025-11-30,Meridian Medical Supply,MS-1090,10,12.4
+PO880173,3,Riverside,2025-11-30,Meridian Medical Supply,MS-1010,100,2.15
+PO880173,4,Riverside,2025-11-30,Meridian Medical Supply,MS-1030,50,38.5
+PO880176,1,Northshore,2025-10-22,Meridian Medical Supply,MS-1060,10,71.0
+PO880176,2,Northshore,2025-10-22,Meridian Medical Supply,MS-1090,100,12.4
+PO880178,1,Westgate Children's,2026-03-29,Meridian Medical Supply,MS-1021,80,11.8
+PO880178,2,Westgate Children's,2026-03-29,Meridian Medical Supply,MS-1011,20,41.0
+PO880178,3,Westgate Children's,2026-03-29,Meridian Medical Supply,MS-1080,80,5.6
+PO880178,4,Westgate Children's,2026-03-29,Meridian Medical Supply,MS-1041,100,7.2
+PO880179,1,Westgate Children's,2025-10-18,Meridian Medical Supply,MS-1091,80,8.9
+PO880183,1,Pine Hill,2026-02-27,Meridian Medical Supply,MS-1061,30,48.0
+PO880188,1,Bayview,2025-10-27,Meridian Medical Supply,MS-1001,30,6.4
+PO880188,2,Bayview,2025-10-27,Meridian Medical Supply,MS-1001,50,6.4
+PO880190,1,Pine Hill,2026-04-26,Meridian Medical Supply,MS-1071,20,33.0
+PO880193,1,Lakeshore Main,2025-12-31,Meridian Medical Supply,MS-1071,20,33.0
+PO880193,2,Lakeshore Main,2025-12-31,Meridian Medical Supply,MS-1051,100,29.5
+PO880193,3,Lakeshore Main,2025-12-31,Meridian Medical Supply,MS-1001,30,6.4
+PO880193,4,Lakeshore Main,2025-12-31,Meridian Medical Supply,MS-1002,80,6.4
+PO880195,1,Westgate Children's,2026-07-11,Meridian Medical Supply,MS-1050,20,44.0
+PO880195,2,Westgate Children's,2026-07-11,Meridian Medical Supply,MS-1002,50,6.14
+PO880195,3,Westgate Children's,2026-07-11,Meridian Medical Supply,MS-1081,30,3.1
+PO880195,4,Westgate Children's,2026-07-11,Meridian Medical Supply,MS-1051,100,29.5
+PO880197,1,Northshore,2026-02-18,Meridian Medical Supply,MS-1070,30,9.8
+PO880197,2,Northshore,2026-02-18,Meridian Medical Supply,MS-1051,50,29.5
+PO880197,3,Northshore,2026-02-18,Meridian Medical Supply,MS-1091,20,8.9
+PO880202,1,Westgate Children's,2026-01-20,Meridian Medical Supply,MS-1061,80,48.0
+PO880202,2,Westgate Children's,2026-01-20,Meridian Medical Supply,MS-1081,20,3.1
+PO880202,3,Westgate Children's,2026-01-20,Meridian Medical Supply,MS-1050,80,44.0
+PO880205,1,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1010,20,2.06
+PO880205,2,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1001,80,6.4
+PO880206,1,Pine Hill,2026-05-27,Meridian Medical Supply,MS-1060,30,71.0
+PO880210,1,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1050,80,44.0
+PO880210,2,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1011,20,41.0
+PO880210,3,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1010,80,2.15
+PO880210,4,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1051,10,29.5
+PO880212,1,Bayview,2026-06-14,Meridian Medical Supply,MS-1011,100,41.0
+PO880212,2,Bayview,2026-06-14,Meridian Medical Supply,MS-1081,50,3.1
+PO880216,1,Pine Hill,2025-10-04,Meridian Medical Supply,MS-1061,30,48.0
+PO880216,2,Pine Hill,2025-10-04,Meridian Medical Supply,MS-1060,80,71.0
+PO880216,3,Pine Hill,2025-10-04,Meridian Medical Supply,MS-1070,50,9.8
+PO880221,1,Westgate Children's,2025-12-24,Meridian Medical Supply,MS-1001,80,6.4
+PO880221,2,Westgate Children's,2025-12-24,Meridian Medical Supply,MS-1002,30,6.4
+PO880221,3,Westgate Children's,2025-12-24,Meridian Medical Supply,MS-1021,20,11.8
+PO880221,4,Westgate Children's,2025-12-24,Meridian Medical Supply,MS-1020,20,14.2
+PO880223,1,Westgate Children's,2025-12-23,Meridian Medical Supply,MS-1061,20,48.0
+PO880228,1,Westgate Children's,2026-02-23,Meridian Medical Supply,MS-1090,30,12.4
+PO880229,1,Bayview,2026-03-14,Meridian Medical Supply,MS-1002,20,6.4
+PO880229,2,Bayview,2026-03-14,Meridian Medical Supply,MS-1001,100,6.4
+PO880229,3,Bayview,2026-03-14,Meridian Medical Supply,MS-1051,100,29.5
+PO880234,1,Westgate Children's,2026-08-20,Meridian Medical Supply,MS-1071,10,33.0
+PO880237,1,Bayview,2026-05-30,Meridian Medical Supply,MS-1051,20,29.5
+PO880238,1,Bayview,2026-04-04,Meridian Medical Supply,MS-1041,80,7.2
+PO880241,1,Pine Hill,2025-10-03,Meridian Medical Supply,MS-1040,100,62.0
+PO880241,2,Pine Hill,2025-10-03,Meridian Medical Supply,MS-1081,30,3.1
+PO880241,3,Pine Hill,2025-10-03,Meridian Medical Supply,MS-1061,100,48.0
+PO880242,1,Pine Hill,2025-10-17,Meridian Medical Supply,MS-1011,30,41.0
+PO880242,2,Pine Hill,2025-10-17,Meridian Medical Supply,MS-1011,80,41.0
+PO880245,1,Northshore,2025-12-17,Meridian Medical Supply,MS-1081,100,3.1
+PO880246,1,Westgate Children's,2026-08-12,Meridian Medical Supply,MS-1051,30,29.5
+PO880246,2,Westgate Children's,2026-08-12,Meridian Medical Supply,MS-1002,10,6.14
+PO880250,1,Pine Hill,2025-12-09,Meridian Medical Supply,MS-1011,80,41.0
+PO880254,1,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1021,100,11.33
+PO880254,2,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1050,100,44.0
+PO880259,1,Lakeshore Main,2026-05-13,Meridian Medical Supply,MS-1041,30,7.2
+PO880259,2,Lakeshore Main,2026-05-13,Meridian Medical Supply,MS-1051,10,29.5
+PO880259,3,Lakeshore Main,2026-05-13,Meridian Medical Supply,MS-1031,10,4.9
+PO880262,1,Northshore,2025-10-14,Meridian Medical Supply,MS-1020,100,14.2
+PO880266,1,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1090,30,12.4
+PO880266,2,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1010,20,2.15
+PO880266,3,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1021,80,11.8
+PO880271,1,Westgate Children's,2026-08-01,Meridian Medical Supply,MS-1050,10,44.0
+PO880273,1,Northshore,2026-02-13,Meridian Medical Supply,MS-1010,20,2.15
+PO880273,2,Northshore,2026-02-13,Meridian Medical Supply,MS-1002,30,6.4
+PO880277,1,Pine Hill,2025-12-29,Meridian Medical Supply,MS-1081,80,3.1
+PO880277,2,Pine Hill,2025-12-29,Meridian Medical Supply,MS-1030,10,38.5
+PO880277,3,Pine Hill,2025-12-29,Meridian Medical Supply,MS-1020,30,14.2
+PO880277,4,Pine Hill,2025-12-29,Meridian Medical Supply,MS-1040,100,62.0
+PO880281,1,Riverside,2025-11-12,Meridian Medical Supply,MS-1061,100,48.0
+PO880281,2,Riverside,2025-11-12,Meridian Medical Supply,MS-1091,30,8.9
+PO880282,1,Northshore,2026-05-19,Meridian Medical Supply,MS-1040,10,62.0
+PO880282,2,Northshore,2026-05-19,Meridian Medical Supply,MS-1071,100,33.0
+PO880282,3,Northshore,2026-05-19,Meridian Medical Supply,MS-1050,80,44.0
+PO880282,4,Northshore,2026-05-19,Meridian Medical Supply,MS-1070,100,9.8
+PO880284,1,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1060,50,71.0
+PO880284,2,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1002,80,6.4
+PO880284,3,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1080,100,5.6
+PO880284,4,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1060,50,71.0
+PO880287,1,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1002,30,6.4
+PO880287,2,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1071,30,33.0
+PO880287,3,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1091,80,8.9
+PO880287,4,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1071,50,33.0
+PO880292,1,Pine Hill,2026-06-14,Meridian Medical Supply,MS-1050,10,44.0
+PO880292,2,Pine Hill,2026-06-14,Meridian Medical Supply,MS-1081,30,3.1
+PO880292,3,Pine Hill,2026-06-14,Meridian Medical Supply,MS-1090,20,12.4
+PO880292,4,Pine Hill,2026-06-14,Meridian Medical Supply,MS-1090,20,12.4
+PO880296,1,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1020,100,14.2
+PO880296,2,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1050,20,44.0
+PO880296,3,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1050,10,44.0
+PO880296,4,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1081,30,3.1
+PO880298,1,Westgate Children's,2025-10-09,Meridian Medical Supply,MS-1002,20,6.4
+PO880300,1,Lakeshore Main,2026-05-11,Meridian Medical Supply,MS-1031,10,4.7
+PO880300,2,Lakeshore Main,2026-05-11,Meridian Medical Supply,MS-1011,80,39.36
+PO880300,3,Lakeshore Main,2026-05-11,Meridian Medical Supply,MS-1041,50,7.2
+PO880301,1,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1051,50,29.5
+PO880303,1,Riverside,2026-08-13,Meridian Medical Supply,MS-1040,80,62.0
+PO880303,2,Riverside,2026-08-13,Meridian Medical Supply,MS-1091,100,8.9
+PO880303,3,Riverside,2026-08-13,Meridian Medical Supply,MS-1050,30,44.0
+PO880303,4,Riverside,2026-08-13,Meridian Medical Supply,MS-1010,50,2.15
+PO880304,1,Northshore,2025-11-07,Meridian Medical Supply,MS-1051,80,29.5
+PO880304,2,Northshore,2025-11-07,Meridian Medical Supply,MS-1011,30,41.0
+PO880304,3,Northshore,2025-11-07,Meridian Medical Supply,MS-1071,30,33.0
+PO880308,1,Bayview,2026-06-23,Meridian Medical Supply,MS-1021,50,11.8
+PO880308,2,Bayview,2026-06-23,Meridian Medical Supply,MS-1090,10,12.4
+PO880308,3,Bayview,2026-06-23,Meridian Medical Supply,MS-1091,30,8.9
+PO880313,1,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1071,20,33.0
+PO880313,2,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1001,20,6.4
+PO880313,3,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1051,30,29.5
+PO880313,4,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1071,100,33.0
+PO880314,1,Westgate Children's,2026-04-10,Meridian Medical Supply,MS-1091,50,8.9
+PO880314,2,Westgate Children's,2026-04-10,Meridian Medical Supply,MS-1060,30,71.0
+PO880314,3,Westgate Children's,2026-04-10,Meridian Medical Supply,MS-1020,30,14.2
+PO880314,4,Westgate Children's,2026-04-10,Meridian Medical Supply,MS-1020,30,13.63
+PO880316,1,Pine Hill,2026-09-04,Meridian Medical Supply,MS-1051,20,29.5
+PO880317,1,Westgate Children's,2026-08-25,Meridian Medical Supply,MS-1090,80,12.4
+PO880317,2,Westgate Children's,2026-08-25,Meridian Medical Supply,MS-1002,10,6.14
+PO880317,3,Westgate Children's,2026-08-25,Meridian Medical Supply,MS-1001,100,6.4
+PO880317,4,Westgate Children's,2026-08-25,Meridian Medical Supply,MS-1010,30,2.15
+PO880322,1,Riverside,2026-04-26,Meridian Medical Supply,MS-1031,10,4.7
+PO880322,2,Riverside,2026-04-26,Meridian Medical Supply,MS-1011,20,41.0
+PO880322,3,Riverside,2026-04-26,Meridian Medical Supply,MS-1021,10,11.8
+PO880322,4,Riverside,2026-04-26,Meridian Medical Supply,MS-1061,80,48.0
+PO880327,1,Lakeshore Main,2026-07-02,Meridian Medical Supply,MS-1041,80,7.2
+PO880327,2,Lakeshore Main,2026-07-02,Meridian Medical Supply,MS-1061,80,48.0
+PO880327,3,Lakeshore Main,2026-07-02,Meridian Medical Supply,MS-1021,50,11.8
+PO880327,4,Lakeshore Main,2026-07-02,Meridian Medical Supply,MS-1081,20,3.1
+PO880331,1,Westgate Children's,2026-03-09,Meridian Medical Supply,MS-1070,10,9.8
+PO880331,2,Westgate Children's,2026-03-09,Meridian Medical Supply,MS-1011,10,41.0
+PO880333,1,Westgate Children's,2025-11-17,Meridian Medical Supply,MS-1060,10,71.0
+PO880333,2,Westgate Children's,2025-11-17,Meridian Medical Supply,MS-1040,80,62.0
+PO880333,3,Westgate Children's,2025-11-17,Meridian Medical Supply,MS-1050,20,44.0
+PO880334,1,Westgate Children's,2026-02-23,Meridian Medical Supply,MS-1001,100,6.4
+PO880334,2,Westgate Children's,2026-02-23,Meridian Medical Supply,MS-1060,20,71.0
+PO880334,3,Westgate Children's,2026-02-23,Meridian Medical Supply,MS-1061,50,48.0
+PO880337,1,Lakeshore Main,2026-04-30,Meridian Medical Supply,MS-1090,10,12.4
+PO880337,2,Lakeshore Main,2026-04-30,Meridian Medical Supply,MS-1080,10,5.6
+PO880337,3,Lakeshore Main,2026-04-30,Meridian Medical Supply,MS-1091,10,8.9
+PO880337,4,Lakeshore Main,2026-04-30,Meridian Medical Supply,MS-1001,20,6.4
+PO880341,1,Lakeshore Main,2026-02-02,Meridian Medical Supply,MS-1080,100,5.6
+PO880344,1,Riverside,2025-10-03,Meridian Medical Supply,MS-1050,10,44.0
+PO880344,2,Riverside,2025-10-03,Meridian Medical Supply,MS-1031,20,4.9
+PO880344,3,Riverside,2025-10-03,Meridian Medical Supply,MS-1020,100,14.2
+PO880344,4,Riverside,2025-10-03,Meridian Medical Supply,MS-1081,100,3.1
+PO880349,1,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1070,50,9.8
+PO880349,2,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1030,50,38.5
+PO880349,3,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1060,50,71.0
+PO880349,4,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1041,80,7.2
+PO880352,1,Riverside,2026-07-14,Meridian Medical Supply,MS-1011,100,41.0
+PO880352,2,Riverside,2026-07-14,Meridian Medical Supply,MS-1070,30,9.8
+PO880352,3,Riverside,2026-07-14,Meridian Medical Supply,MS-1020,30,14.2
+PO880355,1,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1011,50,41.0
+PO880355,2,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1061,80,48.0
+PO880357,1,Lakeshore Main,2025-10-31,Meridian Medical Supply,MS-1030,10,38.5
+PO880357,2,Lakeshore Main,2025-10-31,Meridian Medical Supply,MS-1041,100,7.2
+PO880362,1,Riverside,2025-10-24,Meridian Medical Supply,MS-1002,20,6.4
+PO880362,2,Riverside,2025-10-24,Meridian Medical Supply,MS-1030,20,38.5
+PO880362,3,Riverside,2025-10-24,Meridian Medical Supply,MS-1071,20,33.0
+PO880365,1,Pine Hill,2025-10-06,Meridian Medical Supply,MS-1061,30,48.0
+PO880369,1,Westgate Children's,2025-11-19,Meridian Medical Supply,MS-1051,80,29.5
+PO880369,2,Westgate Children's,2025-11-19,Meridian Medical Supply,MS-1031,10,4.9
+PO880373,1,Pine Hill,2026-02-12,Meridian Medical Supply,MS-1090,80,12.4
+PO880373,2,Pine Hill,2026-02-12,Meridian Medical Supply,MS-1031,80,4.9
+PO880373,3,Pine Hill,2026-02-12,Meridian Medical Supply,MS-1041,100,7.2
+PO880373,4,Pine Hill,2026-02-12,Meridian Medical Supply,MS-1091,80,8.9
+PO880374,1,Northshore,2026-02-18,Meridian Medical Supply,MS-1010,100,2.15
+PO880378,1,Westgate Children's,2025-12-13,Meridian Medical Supply,MS-1010,100,2.15
+PO880378,2,Westgate Children's,2025-12-13,Meridian Medical Supply,MS-1030,50,38.5
+PO880381,1,Lakeshore Main,2026-01-23,Meridian Medical Supply,MS-1021,100,11.8
+PO880381,2,Lakeshore Main,2026-01-23,Meridian Medical Supply,MS-1011,80,41.0
+PO880383,1,Bayview,2026-06-22,Meridian Medical Supply,MS-1091,100,8.9
+PO880385,1,Lakeshore Main,2025-11-24,Meridian Medical Supply,MS-1081,10,3.1
+PO880386,1,Riverside,2026-05-18,Meridian Medical Supply,MS-1050,80,44.0
+PO880386,2,Riverside,2026-05-18,Meridian Medical Supply,MS-1041,30,7.2
+PO880386,3,Riverside,2026-05-18,Meridian Medical Supply,MS-1070,100,9.8
+PO880386,4,Riverside,2026-05-18,Meridian Medical Supply,MS-1002,20,6.14
+PO880391,1,Lakeshore Main,2026-05-04,Meridian Medical Supply,MS-1031,50,4.9
+PO880394,1,Pine Hill,2026-04-12,Meridian Medical Supply,MS-1080,100,5.6
+PO880394,2,Pine Hill,2026-04-12,Meridian Medical Supply,MS-1031,10,4.9
+PO880394,3,Pine Hill,2026-04-12,Meridian Medical Supply,MS-1020,50,14.2
+PO880394,4,Pine Hill,2026-04-12,Meridian Medical Supply,MS-1050,100,44.0
+PO880399,1,Westgate Children's,2026-05-14,Meridian Medical Supply,MS-1040,10,62.0
+PO880399,2,Westgate Children's,2026-05-14,Meridian Medical Supply,MS-1030,50,38.5
+PO880400,1,Northshore,2026-08-11,Meridian Medical Supply,MS-1031,10,4.9
+PO880400,2,Northshore,2026-08-11,Meridian Medical Supply,MS-1011,80,41.0
+PO880400,3,Northshore,2026-08-11,Meridian Medical Supply,MS-1041,50,7.2
+PO880403,1,Westgate Children's,2026-07-04,Meridian Medical Supply,MS-1001,10,6.4
+PO880403,2,Westgate Children's,2026-07-04,Meridian Medical Supply,MS-1051,100,29.5
+PO880403,3,Westgate Children's,2026-07-04,Meridian Medical Supply,MS-1040,10,62.0
+PO880403,4,Westgate Children's,2026-07-04,Meridian Medical Supply,MS-1041,100,7.2
+PO880407,1,Bayview,2025-10-16,Meridian Medical Supply,MS-1050,50,44.0
+PO880407,2,Bayview,2025-10-16,Meridian Medical Supply,MS-1041,80,7.2
+PO880408,1,Lakeshore Main,2026-08-08,Meridian Medical Supply,MS-1050,50,44.0
+PO880408,2,Lakeshore Main,2026-08-08,Meridian Medical Supply,MS-1030,80,36.96
+PO880408,3,Lakeshore Main,2026-08-08,Meridian Medical Supply,MS-1051,50,29.5
+PO880410,1,Lakeshore Main,2026-03-01,Meridian Medical Supply,MS-1002,80,6.4
+PO880410,2,Lakeshore Main,2026-03-01,Meridian Medical Supply,MS-1040,10,62.0
+PO880410,3,Lakeshore Main,2026-03-01,Meridian Medical Supply,MS-1061,20,48.0
+PO880410,4,Lakeshore Main,2026-03-01,Meridian Medical Supply,MS-1001,30,6.4
+PO880411,1,Bayview,2026-01-03,Meridian Medical Supply,MS-1041,100,7.2
+PO880416,1,Riverside,2025-12-09,Meridian Medical Supply,MS-1040,50,62.0
+PO880416,2,Riverside,2025-12-09,Meridian Medical Supply,MS-1031,50,4.9
+PO880419,1,Bayview,2026-06-02,Meridian Medical Supply,MS-1061,30,48.0
+PO880419,2,Bayview,2026-06-02,Meridian Medical Supply,MS-1020,50,14.2
+PO880419,3,Bayview,2026-06-02,Meridian Medical Supply,MS-1040,100,62.0
+PO880419,4,Bayview,2026-06-02,Meridian Medical Supply,MS-1021,10,11.33
+PO880424,1,Riverside,2026-03-27,Meridian Medical Supply,MS-1060,100,71.0
+PO880429,1,Northshore,2025-10-22,Meridian Medical Supply,MS-1060,30,71.0
+PO880429,2,Northshore,2025-10-22,Meridian Medical Supply,MS-1020,10,14.2
+PO880429,3,Northshore,2025-10-22,Meridian Medical Supply,MS-1021,30,11.8
+PO880429,4,Northshore,2025-10-22,Meridian Medical Supply,MS-1002,50,6.4
+PO880430,1,Lakeshore Main,2025-12-01,Meridian Medical Supply,MS-1080,10,5.6
+PO880433,1,Pine Hill,2026-05-22,Meridian Medical Supply,MS-1001,10,6.4
+PO880433,2,Pine Hill,2026-05-22,Meridian Medical Supply,MS-1040,80,62.0
+PO880433,3,Pine Hill,2026-05-22,Meridian Medical Supply,MS-1061,30,48.0
+PO880435,1,Northshore,2026-06-30,Meridian Medical Supply,MS-1090,10,12.4
+PO880435,2,Northshore,2026-06-30,Meridian Medical Supply,MS-1001,30,6.14
+PO880440,1,Pine Hill,2026-03-29,Meridian Medical Supply,MS-1051,50,29.5
+PO880440,2,Pine Hill,2026-03-29,Meridian Medical Supply,MS-1090,20,12.4
+PO880440,3,Pine Hill,2026-03-29,Meridian Medical Supply,MS-1070,80,9.8
+PO880440,4,Pine Hill,2026-03-29,Meridian Medical Supply,MS-1040,80,62.0
+PO880442,1,Riverside,2025-11-06,Meridian Medical Supply,MS-1020,10,14.2
+PO880442,2,Riverside,2025-11-06,Meridian Medical Supply,MS-1011,50,41.0
+PO880446,1,Westgate Children's,2026-09-01,Meridian Medical Supply,MS-1031,80,4.7
+PO880450,1,Riverside,2026-05-16,Meridian Medical Supply,MS-1040,10,62.0
+PO880450,2,Riverside,2026-05-16,Meridian Medical Supply,MS-1080,10,5.6
+PO880455,1,Pine Hill,2025-11-14,Meridian Medical Supply,MS-1081,30,3.1
+PO880455,2,Pine Hill,2025-11-14,Meridian Medical Supply,MS-1070,20,9.8
+PO880455,3,Pine Hill,2025-11-14,Meridian Medical Supply,MS-1091,50,8.9
+PO880456,1,Westgate Children's,2026-01-28,Meridian Medical Supply,MS-1050,10,44.0
+PO880456,2,Westgate Children's,2026-01-28,Meridian Medical Supply,MS-1071,20,33.0
+PO880456,3,Westgate Children's,2026-01-28,Meridian Medical Supply,MS-1010,20,2.15
+PO880457,1,Northshore,2026-08-21,Meridian Medical Supply,MS-1030,50,38.5
+PO880459,1,Northshore,2026-01-26,Meridian Medical Supply,MS-1091,50,8.9
+PO880459,2,Northshore,2026-01-26,Meridian Medical Supply,MS-1040,100,62.0
+PO880459,3,Northshore,2026-01-26,Meridian Medical Supply,MS-1061,100,48.0
+PO880459,4,Northshore,2026-01-26,Meridian Medical Supply,MS-1001,80,6.4
+PO880464,1,Westgate Children's,2026-08-08,Meridian Medical Supply,MS-1031,100,4.7
+PO880469,1,Bayview,2026-09-01,Meridian Medical Supply,MS-1051,30,29.5
+PO880472,1,Northshore,2025-10-16,Meridian Medical Supply,MS-1061,10,48.0
+PO880477,1,Riverside,2026-07-12,Meridian Medical Supply,MS-1070,30,9.8
+PO880477,2,Riverside,2026-07-12,Meridian Medical Supply,MS-1071,10,33.0
+PO880477,3,Riverside,2026-07-12,Meridian Medical Supply,MS-1001,80,6.14
+PO880479,1,Lakeshore Main,2026-01-02,Meridian Medical Supply,MS-1051,50,29.5
+PO880479,2,Lakeshore Main,2026-01-02,Meridian Medical Supply,MS-1080,50,5.6
+PO880484,1,Riverside,2026-03-08,Meridian Medical Supply,MS-1020,80,14.2
+PO880486,1,Lakeshore Main,2026-01-16,Meridian Medical Supply,MS-1051,10,29.5
+PO880486,2,Lakeshore Main,2026-01-16,Meridian Medical Supply,MS-1080,30,5.6
+PO880486,3,Lakeshore Main,2026-01-16,Meridian Medical Supply,MS-1061,10,48.0
+PO880486,4,Lakeshore Main,2026-01-16,Meridian Medical Supply,MS-1021,10,11.8
+PO880490,1,Northshore,2025-10-16,Meridian Medical Supply,MS-1010,30,2.15
+PO880490,2,Northshore,2025-10-16,Meridian Medical Supply,MS-1011,20,41.0
+PO880490,3,Northshore,2025-10-16,Meridian Medical Supply,MS-1031,80,4.9
+PO880490,4,Northshore,2025-10-16,Meridian Medical Supply,MS-1060,30,71.0
+PO880491,1,Pine Hill,2026-01-06,Meridian Medical Supply,MS-1070,20,9.8
+PO880491,2,Pine Hill,2026-01-06,Meridian Medical Supply,MS-1011,20,41.0
+PO880491,3,Pine Hill,2026-01-06,Meridian Medical Supply,MS-1021,20,11.8
+PO880491,4,Pine Hill,2026-01-06,Meridian Medical Supply,MS-1090,20,12.4
+PO880495,1,Northshore,2025-11-29,Meridian Medical Supply,MS-1002,10,6.4
+PO880495,2,Northshore,2025-11-29,Meridian Medical Supply,MS-1071,100,33.0
+PO880495,3,Northshore,2025-11-29,Meridian Medical Supply,MS-1002,100,6.4
+PO880497,1,Northshore,2026-04-17,Meridian Medical Supply,MS-1090,20,12.4
+PO880497,2,Northshore,2026-04-17,Meridian Medical Supply,MS-1040,30,62.0
+PO880497,3,Northshore,2026-04-17,Meridian Medical Supply,MS-1071,30,33.0
+PO880500,1,Northshore,2026-04-10,Meridian Medical Supply,MS-1041,30,7.2
+PO880500,2,Northshore,2026-04-10,Meridian Medical Supply,MS-1021,20,11.8
+PO880500,3,Northshore,2026-04-10,Meridian Medical Supply,MS-1050,10,44.0
+PO880500,4,Northshore,2026-04-10,Meridian Medical Supply,MS-1030,10,38.5
+PO880505,1,Lakeshore Main,2026-07-24,Meridian Medical Supply,MS-1070,50,9.8
+PO880508,1,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1010,10,2.15
+PO880508,2,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1090,20,12.4
+PO880508,3,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1010,50,2.15
+PO880513,1,Lakeshore Main,2026-06-13,Meridian Medical Supply,MS-1060,50,71.0
+PO880514,1,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1050,20,44.0
+PO880514,2,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1060,100,71.0
+PO880514,3,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1050,100,44.0
+PO880514,4,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1011,80,39.36
+PO880518,1,Riverside,2026-02-19,Meridian Medical Supply,MS-1060,80,71.0
+PO880522,1,Bayview,2026-05-19,Meridian Medical Supply,MS-1081,20,3.1
+PO880522,2,Bayview,2026-05-19,Meridian Medical Supply,MS-1061,80,48.0
+PO880522,3,Bayview,2026-05-19,Meridian Medical Supply,MS-1010,80,2.15
+PO880522,4,Bayview,2026-05-19,Meridian Medical Supply,MS-1080,50,5.6
+PO880525,1,Riverside,2026-05-24,Meridian Medical Supply,MS-1091,50,8.9
+PO880525,2,Riverside,2026-05-24,Meridian Medical Supply,MS-1002,30,6.14
+PO880525,3,Riverside,2026-05-24,Meridian Medical Supply,MS-1081,50,3.1
+PO880528,1,Northshore,2025-10-28,Meridian Medical Supply,MS-1031,100,4.9
+PO880528,2,Northshore,2025-10-28,Meridian Medical Supply,MS-1070,50,9.8
+PO880528,3,Northshore,2025-10-28,Meridian Medical Supply,MS-1050,80,44.0
+PO880528,4,Northshore,2025-10-28,Meridian Medical Supply,MS-1081,80,3.1
+PO880532,1,Lakeshore Main,2025-10-11,Meridian Medical Supply,MS-1081,30,3.1
+PO880532,2,Lakeshore Main,2025-10-11,Meridian Medical Supply,MS-1031,30,4.9
+PO880537,1,Westgate Children's,2026-02-10,Meridian Medical Supply,MS-1081,10,3.1
+PO880538,1,Riverside,2026-01-23,Meridian Medical Supply,MS-1081,80,3.1
+PO880538,2,Riverside,2026-01-23,Meridian Medical Supply,MS-1090,50,12.4
+PO880542,1,Bayview,2026-06-21,Meridian Medical Supply,MS-1011,20,41.0
+PO880547,1,Bayview,2025-12-04,Meridian Medical Supply,MS-1002,20,6.4
+PO880547,2,Bayview,2025-12-04,Meridian Medical Supply,MS-1050,80,44.0
+PO880547,3,Bayview,2025-12-04,Meridian Medical Supply,MS-1041,20,7.2
+PO880549,1,Northshore,2026-06-16,Meridian Medical Supply,MS-1041,100,7.2
+PO880549,2,Northshore,2026-06-16,Meridian Medical Supply,MS-1030,50,36.96
+PO880549,3,Northshore,2026-06-16,Meridian Medical Supply,MS-1031,100,4.7
+PO880551,1,Westgate Children's,2025-10-13,Meridian Medical Supply,MS-1081,30,3.1
+PO880551,2,Westgate Children's,2025-10-13,Meridian Medical Supply,MS-1091,20,8.9
+PO880552,1,Lakeshore Main,2025-11-16,Meridian Medical Supply,MS-1091,30,8.9
+PO880552,2,Lakeshore Main,2025-11-16,Meridian Medical Supply,MS-1070,100,9.8
+PO880552,3,Lakeshore Main,2025-11-16,Meridian Medical Supply,MS-1031,30,4.9
+PO880554,1,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1090,30,12.4
+PO880554,2,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1010,100,2.06
+PO880554,3,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1050,10,44.0
+PO880554,4,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1001,50,6.14
+PO880558,1,Northshore,2025-11-27,Meridian Medical Supply,MS-1010,100,2.15
+PO880558,2,Northshore,2025-11-27,Meridian Medical Supply,MS-1060,30,71.0
+PO880560,1,Lakeshore Main,2026-01-29,Meridian Medical Supply,MS-1010,30,2.15
+PO880562,1,Lakeshore Main,2026-01-14,Meridian Medical Supply,MS-1080,80,5.6
+PO880562,2,Lakeshore Main,2026-01-14,Meridian Medical Supply,MS-1050,30,44.0
+PO880562,3,Lakeshore Main,2026-01-14,Meridian Medical Supply,MS-1060,80,71.0
+PO880562,4,Lakeshore Main,2026-01-14,Meridian Medical Supply,MS-1080,100,5.6
+PO880564,1,Riverside,2026-04-06,Meridian Medical Supply,MS-1040,100,62.0
+PO880564,2,Riverside,2026-04-06,Meridian Medical Supply,MS-1080,20,5.6
+PO880565,1,Lakeshore Main,2026-07-24,Meridian Medical Supply,MS-1070,80,9.8
+PO880565,2,Lakeshore Main,2026-07-24,Meridian Medical Supply,MS-1010,20,2.15
+PO880565,3,Lakeshore Main,2026-07-24,Meridian Medical Supply,MS-1060,80,71.0
+PO880568,1,Pine Hill,2026-07-29,Meridian Medical Supply,MS-1061,30,48.0
+PO880568,2,Pine Hill,2026-07-29,Meridian Medical Supply,MS-1090,50,12.4
+PO880568,3,Pine Hill,2026-07-29,Meridian Medical Supply,MS-1001,30,6.14
+PO880573,1,Northshore,2026-04-23,Meridian Medical Supply,MS-1080,50,5.6
+PO880578,1,Riverside,2025-12-11,Meridian Medical Supply,MS-1011,30,41.0
+PO880578,2,Riverside,2025-12-11,Meridian Medical Supply,MS-1091,50,8.9
+PO880578,3,Riverside,2025-12-11,Meridian Medical Supply,MS-1001,20,6.4
+PO880578,4,Riverside,2025-12-11,Meridian Medical Supply,MS-1051,100,29.5
+PO880580,1,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1091,80,8.9
+PO880580,2,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1021,10,11.8
+PO880580,3,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1010,30,2.15
+PO880580,4,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1071,100,33.0
+PO880585,1,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1040,30,62.0
+PO880585,2,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1020,100,13.63
+PO880585,3,Lakeshore Main,2026-07-23,Meridian Medical Supply,MS-1002,20,6.4
+PO880586,1,Riverside,2026-06-30,Meridian Medical Supply,MS-1050,10,44.0
+PO880586,2,Riverside,2026-06-30,Meridian Medical Supply,MS-1031,100,4.9
+PO880586,3,Riverside,2026-06-30,Meridian Medical Supply,MS-1060,50,71.0
+PO880590,1,Riverside,2026-02-21,Meridian Medical Supply,MS-1030,20,38.5
+PO880591,1,Bayview,2026-08-31,Meridian Medical Supply,MS-1051,20,29.5
+PO880591,2,Bayview,2026-08-31,Meridian Medical Supply,MS-1021,20,11.8
+PO880595,1,Lakeshore Main,2026-03-15,Meridian Medical Supply,MS-1020,20,14.2
+PO880600,1,Bayview,2026-01-14,Meridian Medical Supply,MS-1090,30,12.4
+PO880603,1,Bayview,2026-04-05,Meridian Medical Supply,MS-1001,30,6.14
+PO880603,2,Bayview,2026-04-05,Meridian Medical Supply,MS-1090,100,12.4
+PO880603,3,Bayview,2026-04-05,Meridian Medical Supply,MS-1002,80,6.14
+PO880607,1,Riverside,2026-06-29,Meridian Medical Supply,MS-1071,100,33.0
+PO880607,2,Riverside,2026-06-29,Meridian Medical Supply,MS-1080,50,5.6
+PO880607,3,Riverside,2026-06-29,Meridian Medical Supply,MS-1071,20,33.0
+PO880610,1,Northshore,2025-12-11,Meridian Medical Supply,MS-1001,10,6.4
+PO880610,2,Northshore,2025-12-11,Meridian Medical Supply,MS-1051,10,29.5
+PO880615,1,Riverside,2026-03-19,Meridian Medical Supply,MS-1051,100,29.5
+PO880615,2,Riverside,2026-03-19,Meridian Medical Supply,MS-1091,100,8.9
+PO880615,3,Riverside,2026-03-19,Meridian Medical Supply,MS-1071,100,33.0
+PO880615,4,Riverside,2026-03-19,Meridian Medical Supply,MS-1091,100,8.9
+PO880618,1,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1081,100,3.1
+PO880618,2,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1011,30,41.0
+PO880618,3,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1080,100,5.6
+PO880622,1,Northshore,2026-04-26,Meridian Medical Supply,MS-1040,100,62.0
+PO880622,2,Northshore,2026-04-26,Meridian Medical Supply,MS-1001,100,6.4
+PO880626,1,Riverside,2025-11-04,Meridian Medical Supply,MS-1002,100,6.4
+PO880628,1,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1081,100,3.1
+PO880628,2,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1050,80,44.0
+PO880628,3,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1090,50,12.4
+PO880630,1,Westgate Children's,2026-03-31,Meridian Medical Supply,MS-1002,100,6.4
+PO880630,2,Westgate Children's,2026-03-31,Meridian Medical Supply,MS-1001,30,6.4
+PO880634,1,Lakeshore Main,2025-12-24,Meridian Medical Supply,MS-1030,10,38.5
+PO880639,1,Northshore,2026-05-24,Meridian Medical Supply,MS-1002,80,6.4
+PO880639,2,Northshore,2026-05-24,Meridian Medical Supply,MS-1010,20,2.06
+PO880639,3,Northshore,2026-05-24,Meridian Medical Supply,MS-1021,80,11.8
+PO880640,1,Pine Hill,2025-11-10,Meridian Medical Supply,MS-1060,80,71.0
+PO880640,2,Pine Hill,2025-11-10,Meridian Medical Supply,MS-1080,100,5.6
+PO880643,1,Riverside,2026-07-17,Meridian Medical Supply,MS-1040,20,62.0
+PO880643,2,Riverside,2026-07-17,Meridian Medical Supply,MS-1061,80,48.0
+PO880647,1,Northshore,2025-12-19,Meridian Medical Supply,MS-1001,50,6.4
+PO880647,2,Northshore,2025-12-19,Meridian Medical Supply,MS-1020,30,14.2
+PO880648,1,Riverside,2026-07-26,Meridian Medical Supply,MS-1041,30,7.2
+PO880649,1,Bayview,2026-05-12,Meridian Medical Supply,MS-1030,20,38.5
+PO880649,2,Bayview,2026-05-12,Meridian Medical Supply,MS-1091,80,8.9
+PO880649,3,Bayview,2026-05-12,Meridian Medical Supply,MS-1081,80,3.1
+PO880649,4,Bayview,2026-05-12,Meridian Medical Supply,MS-1091,80,8.9
+PO880653,1,Westgate Children's,2025-12-16,Meridian Medical Supply,MS-1081,50,3.1
+PO880653,2,Westgate Children's,2025-12-16,Meridian Medical Supply,MS-1070,100,9.8
+PO880653,3,Westgate Children's,2025-12-16,Meridian Medical Supply,MS-1041,10,7.2
+PO880655,1,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1011,50,41.0
+PO880655,2,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1001,30,6.4
+PO880655,3,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1031,100,4.9
+PO880655,4,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1090,50,12.4
+PO880656,1,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1010,10,2.15
+PO880656,2,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1081,100,3.1
+PO880656,3,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1080,80,5.6
+PO880656,4,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1071,30,33.0
+PO880660,1,Westgate Children's,2026-09-14,Meridian Medical Supply,MS-1080,100,5.6
+PO880660,2,Westgate Children's,2026-09-14,Meridian Medical Supply,MS-1010,20,2.15
+PO880664,1,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1080,100,5.6
+PO880664,2,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1002,50,6.14
+PO880664,3,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1090,100,12.4
+PO880664,4,Westgate Children's,2026-07-09,Meridian Medical Supply,MS-1010,10,2.06
+PO880665,1,Bayview,2026-04-05,Meridian Medical Supply,MS-1030,50,38.5
+PO880665,2,Bayview,2026-04-05,Meridian Medical Supply,MS-1041,100,7.2
+PO880667,1,Westgate Children's,2026-09-04,Meridian Medical Supply,MS-1050,80,44.0
+PO880667,2,Westgate Children's,2026-09-04,Meridian Medical Supply,MS-1011,80,39.36
+PO880667,3,Westgate Children's,2026-09-04,Meridian Medical Supply,MS-1010,10,2.15
+PO880668,1,Bayview,2026-08-24,Meridian Medical Supply,MS-1081,80,3.1
+PO880668,2,Bayview,2026-08-24,Meridian Medical Supply,MS-1041,10,7.2
+PO880670,1,Northshore,2025-12-31,Meridian Medical Supply,MS-1080,20,5.6
+PO880670,2,Northshore,2025-12-31,Meridian Medical Supply,MS-1061,50,48.0
+PO880673,1,Lakeshore Main,2025-10-17,Meridian Medical Supply,MS-1050,100,44.0
+PO880673,2,Lakeshore Main,2025-10-17,Meridian Medical Supply,MS-1081,100,3.1
+PO880673,3,Lakeshore Main,2025-10-17,Meridian Medical Supply,MS-1002,80,6.4
+PO880673,4,Lakeshore Main,2025-10-17,Meridian Medical Supply,MS-1041,30,7.2
+PO880675,1,Riverside,2025-11-25,Meridian Medical Supply,MS-1091,100,8.9
+PO880675,2,Riverside,2025-11-25,Meridian Medical Supply,MS-1021,10,11.8
+PO880675,3,Riverside,2025-11-25,Meridian Medical Supply,MS-1040,100,62.0
+PO880675,4,Riverside,2025-11-25,Meridian Medical Supply,MS-1051,20,29.5
+PO880678,1,Riverside,2026-06-30,Meridian Medical Supply,MS-1011,20,41.0
+PO880678,2,Riverside,2026-06-30,Meridian Medical Supply,MS-1081,30,3.1
+PO880682,1,Bayview,2026-05-10,Meridian Medical Supply,MS-1061,50,48.0
+PO880682,2,Bayview,2026-05-10,Meridian Medical Supply,MS-1040,10,62.0
+PO880682,3,Bayview,2026-05-10,Meridian Medical Supply,MS-1090,50,12.4
+PO880682,4,Bayview,2026-05-10,Meridian Medical Supply,MS-1021,50,11.8
+PO880685,1,Westgate Children's,2025-10-16,Meridian Medical Supply,MS-1002,50,6.4
+PO880686,1,Northshore,2025-10-01,Meridian Medical Supply,MS-1040,20,62.0
+PO880686,2,Northshore,2025-10-01,Meridian Medical Supply,MS-1010,20,2.15
+PO880686,3,Northshore,2025-10-01,Meridian Medical Supply,MS-1090,10,12.4
+PO880691,1,Northshore,2026-04-26,Meridian Medical Supply,MS-1031,80,4.9
+PO880691,2,Northshore,2026-04-26,Meridian Medical Supply,MS-1020,100,13.63
+PO880691,3,Northshore,2026-04-26,Meridian Medical Supply,MS-1060,80,71.0
+PO880694,1,Riverside,2026-03-24,Meridian Medical Supply,MS-1021,10,11.8
+PO880699,1,Pine Hill,2025-12-19,Meridian Medical Supply,MS-1051,30,29.5
+PO880699,2,Pine Hill,2025-12-19,Meridian Medical Supply,MS-1080,30,5.6
+PO880699,3,Pine Hill,2025-12-19,Meridian Medical Supply,MS-1080,20,5.6
+PO880704,1,Lakeshore Main,2026-08-27,Meridian Medical Supply,MS-1061,80,48.0
+PO880704,2,Lakeshore Main,2026-08-27,Meridian Medical Supply,MS-1061,10,48.0
+PO880707,1,Riverside,2026-05-31,Meridian Medical Supply,MS-1031,50,4.7
+PO880709,1,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1020,50,14.2
+PO880709,2,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1090,20,12.4
+PO880709,3,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1080,50,5.6
+PO880709,4,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1091,10,8.9
+PO880713,1,Pine Hill,2026-05-05,Meridian Medical Supply,MS-1081,30,3.1
+PO880716,1,Pine Hill,2026-08-20,Meridian Medical Supply,MS-1070,80,9.8
+PO880716,2,Pine Hill,2026-08-20,Meridian Medical Supply,MS-1060,50,71.0
+PO880716,3,Pine Hill,2026-08-20,Meridian Medical Supply,MS-1002,100,6.4
+PO880716,4,Pine Hill,2026-08-20,Meridian Medical Supply,MS-1030,100,38.5
+PO880719,1,Riverside,2025-10-06,Meridian Medical Supply,MS-1091,20,8.9
+PO880722,1,Lakeshore Main,2026-09-06,Meridian Medical Supply,MS-1021,80,11.8
+PO880722,2,Lakeshore Main,2026-09-06,Meridian Medical Supply,MS-1040,50,62.0
+PO880722,3,Lakeshore Main,2026-09-06,Meridian Medical Supply,MS-1041,80,7.2
+PO880725,1,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1050,80,44.0
+PO880728,1,Northshore,2025-12-02,Meridian Medical Supply,MS-1091,10,8.9
+PO880729,1,Westgate Children's,2025-12-09,Meridian Medical Supply,MS-1010,80,2.15
+PO880729,2,Westgate Children's,2025-12-09,Meridian Medical Supply,MS-1081,30,3.1
+PO880729,3,Westgate Children's,2025-12-09,Meridian Medical Supply,MS-1020,100,14.2
+PO880729,4,Westgate Children's,2025-12-09,Meridian Medical Supply,MS-1081,10,3.1
+PO880731,1,Westgate Children's,2025-12-17,Meridian Medical Supply,MS-1010,100,2.15
+PO880731,2,Westgate Children's,2025-12-17,Meridian Medical Supply,MS-1010,50,2.15
+PO880736,1,Pine Hill,2026-06-11,Meridian Medical Supply,MS-1050,20,44.0
+PO880736,2,Pine Hill,2026-06-11,Meridian Medical Supply,MS-1020,20,14.2
+PO880736,3,Pine Hill,2026-06-11,Meridian Medical Supply,MS-1041,100,7.2
+PO880739,1,Bayview,2026-03-23,Meridian Medical Supply,MS-1050,80,44.0
+PO880741,1,Westgate Children's,2026-09-06,Meridian Medical Supply,MS-1040,100,62.0
+PO880741,2,Westgate Children's,2026-09-06,Meridian Medical Supply,MS-1061,80,48.0
+PO880743,1,Westgate Children's,2025-12-23,Meridian Medical Supply,MS-1081,100,3.1
+PO880744,1,Lakeshore Main,2025-12-18,Meridian Medical Supply,MS-1071,30,33.0
+PO880744,2,Lakeshore Main,2025-12-18,Meridian Medical Supply,MS-1020,80,14.2
+PO880744,3,Lakeshore Main,2025-12-18,Meridian Medical Supply,MS-1061,20,48.0
+PO880745,1,Pine Hill,2026-08-03,Meridian Medical Supply,MS-1001,20,6.14
+PO880745,2,Pine Hill,2026-08-03,Meridian Medical Supply,MS-1091,80,8.9
+PO880745,3,Pine Hill,2026-08-03,Meridian Medical Supply,MS-1071,30,33.0
+PO880745,4,Pine Hill,2026-08-03,Meridian Medical Supply,MS-1010,10,2.06
+PO880750,1,Riverside,2025-12-09,Meridian Medical Supply,MS-1061,50,48.0
+PO880750,2,Riverside,2025-12-09,Meridian Medical Supply,MS-1061,30,48.0
+PO880750,3,Riverside,2025-12-09,Meridian Medical Supply,MS-1041,30,7.2
+PO880750,4,Riverside,2025-12-09,Meridian Medical Supply,MS-1002,10,6.4
+PO880755,1,Lakeshore Main,2025-11-08,Meridian Medical Supply,MS-1081,30,3.1
+PO880755,2,Lakeshore Main,2025-11-08,Meridian Medical Supply,MS-1080,100,5.6
+PO880757,1,Lakeshore Main,2025-12-17,Meridian Medical Supply,MS-1091,100,8.9
+PO880762,1,Lakeshore Main,2026-06-25,Meridian Medical Supply,MS-1011,30,41.0
+PO880766,1,Northshore,2026-01-08,Meridian Medical Supply,MS-1041,50,7.2
+PO880771,1,Lakeshore Main,2026-03-26,Meridian Medical Supply,MS-1011,10,41.0
+PO880771,2,Lakeshore Main,2026-03-26,Meridian Medical Supply,MS-1002,80,6.4
+PO880773,1,Riverside,2026-01-03,Meridian Medical Supply,MS-1080,10,5.6
+PO880773,2,Riverside,2026-01-03,Meridian Medical Supply,MS-1030,50,38.5
+PO880773,3,Riverside,2026-01-03,Meridian Medical Supply,MS-1010,20,2.15
+PO880776,1,Bayview,2025-12-26,Meridian Medical Supply,MS-1030,80,38.5
+PO880776,2,Bayview,2025-12-26,Meridian Medical Supply,MS-1060,50,71.0
+PO880776,3,Bayview,2025-12-26,Meridian Medical Supply,MS-1002,10,6.4
+PO880776,4,Bayview,2025-12-26,Meridian Medical Supply,MS-1030,80,38.5
+PO880781,1,Riverside,2025-12-03,Meridian Medical Supply,MS-1090,10,12.4
+PO880781,2,Riverside,2025-12-03,Meridian Medical Supply,MS-1010,30,2.15
+PO880781,3,Riverside,2025-12-03,Meridian Medical Supply,MS-1002,20,6.4
+PO880781,4,Riverside,2025-12-03,Meridian Medical Supply,MS-1091,20,8.9
+PO880785,1,Bayview,2026-06-03,Meridian Medical Supply,MS-1070,100,9.8
+PO880785,2,Bayview,2026-06-03,Meridian Medical Supply,MS-1031,20,4.9
+PO880785,3,Bayview,2026-06-03,Meridian Medical Supply,MS-1090,100,12.4
+PO880789,1,Northshore,2026-09-02,Meridian Medical Supply,MS-1060,100,71.0
+PO880789,2,Northshore,2026-09-02,Meridian Medical Supply,MS-1010,100,2.15
+PO880793,1,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1002,20,6.4
+PO880793,2,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1090,20,12.4
+PO880793,3,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1081,10,3.1
+PO880797,1,Pine Hill,2025-12-05,Meridian Medical Supply,MS-1091,50,8.9
+PO880797,2,Pine Hill,2025-12-05,Meridian Medical Supply,MS-1070,80,9.8
+PO880797,3,Pine Hill,2025-12-05,Meridian Medical Supply,MS-1091,50,8.9
+PO880798,1,Bayview,2025-10-11,Meridian Medical Supply,MS-1021,80,11.8
+PO880798,2,Bayview,2025-10-11,Meridian Medical Supply,MS-1041,10,7.2
+PO880802,1,Lakeshore Main,2026-08-03,Meridian Medical Supply,MS-1011,50,41.0
+PO880802,2,Lakeshore Main,2026-08-03,Meridian Medical Supply,MS-1071,30,33.0
+PO880802,3,Lakeshore Main,2026-08-03,Meridian Medical Supply,MS-1080,100,5.6
+PO880804,1,Bayview,2026-08-09,Meridian Medical Supply,MS-1030,50,36.96
+PO880804,2,Bayview,2026-08-09,Meridian Medical Supply,MS-1020,80,13.63
+PO880809,1,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1060,20,71.0
+PO880809,2,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1070,30,9.8
+PO880809,3,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1090,80,12.4
+PO880809,4,Westgate Children's,2026-09-15,Meridian Medical Supply,MS-1071,10,33.0
+PO880813,1,Pine Hill,2025-10-26,Meridian Medical Supply,MS-1050,80,44.0
+PO880816,1,Bayview,2026-01-07,Meridian Medical Supply,MS-1002,100,6.4
+PO880816,2,Bayview,2026-01-07,Meridian Medical Supply,MS-1071,50,33.0
+PO880816,3,Bayview,2026-01-07,Meridian Medical Supply,MS-1050,20,44.0
+PO880819,1,Westgate Children's,2026-02-04,Meridian Medical Supply,MS-1001,20,6.4
+PO880819,2,Westgate Children's,2026-02-04,Meridian Medical Supply,MS-1090,10,12.4
+PO880819,3,Westgate Children's,2026-02-04,Meridian Medical Supply,MS-1070,80,9.8
+PO880819,4,Westgate Children's,2026-02-04,Meridian Medical Supply,MS-1030,30,38.5
+PO880823,1,Pine Hill,2026-03-12,Meridian Medical Supply,MS-1001,30,6.4
+PO880824,1,Pine Hill,2025-12-02,Meridian Medical Supply,MS-1081,100,3.1
+PO880824,2,Pine Hill,2025-12-02,Meridian Medical Supply,MS-1060,100,71.0
+PO880824,3,Pine Hill,2025-12-02,Meridian Medical Supply,MS-1020,80,14.2
+PO880824,4,Pine Hill,2025-12-02,Meridian Medical Supply,MS-1040,100,62.0
+PO880829,1,Pine Hill,2026-07-08,Meridian Medical Supply,MS-1091,80,8.9
+PO880829,2,Pine Hill,2026-07-08,Meridian Medical Supply,MS-1001,30,6.14
+PO880833,1,Lakeshore Main,2026-03-16,Meridian Medical Supply,MS-1070,30,9.8
+PO880833,2,Lakeshore Main,2026-03-16,Meridian Medical Supply,MS-1060,100,71.0
+PO880837,1,Pine Hill,2026-08-27,Meridian Medical Supply,MS-1010,30,2.15
+PO880837,2,Pine Hill,2026-08-27,Meridian Medical Supply,MS-1080,100,5.6
+PO880838,1,Pine Hill,2026-08-13,Meridian Medical Supply,MS-1061,30,48.0
+PO880838,2,Pine Hill,2026-08-13,Meridian Medical Supply,MS-1061,50,48.0
+PO880840,1,Lakeshore Main,2026-03-18,Meridian Medical Supply,MS-1011,80,41.0
+PO880841,1,Riverside,2026-04-09,Meridian Medical Supply,MS-1050,10,44.0
+PO880841,2,Riverside,2026-04-09,Meridian Medical Supply,MS-1090,80,12.4
+PO880841,3,Riverside,2026-04-09,Meridian Medical Supply,MS-1002,30,6.14
+PO880841,4,Riverside,2026-04-09,Meridian Medical Supply,MS-1050,80,44.0
+PO880844,1,Bayview,2025-12-07,Meridian Medical Supply,MS-1001,50,6.4
+PO880846,1,Bayview,2026-06-04,Meridian Medical Supply,MS-1051,80,29.5
+PO880846,2,Bayview,2026-06-04,Meridian Medical Supply,MS-1071,100,33.0
+PO880850,1,Northshore,2026-04-13,Meridian Medical Supply,MS-1091,50,8.9
+PO880850,2,Northshore,2026-04-13,Meridian Medical Supply,MS-1080,20,5.6
+PO880855,1,Northshore,2026-06-20,Meridian Medical Supply,MS-1090,20,12.4
+PO880859,1,Riverside,2026-06-15,Meridian Medical Supply,MS-1050,10,44.0
+PO880859,2,Riverside,2026-06-15,Meridian Medical Supply,MS-1091,50,8.9
+PO880860,1,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1081,30,3.1
+PO880860,2,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1081,50,3.1
+PO880863,1,Northshore,2026-03-13,Meridian Medical Supply,MS-1030,80,38.5
+PO880868,1,Riverside,2025-10-02,Meridian Medical Supply,MS-1071,30,33.0
+PO880870,1,Westgate Children's,2026-08-17,Meridian Medical Supply,MS-1031,80,4.7
+PO880872,1,Pine Hill,2025-12-06,Meridian Medical Supply,MS-1070,100,9.8
+PO880875,1,Bayview,2026-05-19,Meridian Medical Supply,MS-1011,50,41.0
+PO880875,2,Bayview,2026-05-19,Meridian Medical Supply,MS-1020,50,14.2
+PO880875,3,Bayview,2026-05-19,Meridian Medical Supply,MS-1060,50,71.0
+PO880875,4,Bayview,2026-05-19,Meridian Medical Supply,MS-1031,20,4.9
+PO880878,1,Riverside,2025-12-16,Meridian Medical Supply,MS-1020,100,14.2
+PO880878,2,Riverside,2025-12-16,Meridian Medical Supply,MS-1090,20,12.4
+PO880878,3,Riverside,2025-12-16,Meridian Medical Supply,MS-1060,20,71.0
+PO880878,4,Riverside,2025-12-16,Meridian Medical Supply,MS-1001,50,6.4
+PO880880,1,Northshore,2025-12-20,Meridian Medical Supply,MS-1070,100,9.8
+PO880884,1,Bayview,2026-03-14,Meridian Medical Supply,MS-1061,10,48.0
+PO880884,2,Bayview,2026-03-14,Meridian Medical Supply,MS-1070,30,9.8
+PO880884,3,Bayview,2026-03-14,Meridian Medical Supply,MS-1090,20,12.4
+PO880884,4,Bayview,2026-03-14,Meridian Medical Supply,MS-1061,30,48.0
+PO880885,1,Pine Hill,2026-08-26,Meridian Medical Supply,MS-1061,10,48.0
+PO880885,2,Pine Hill,2026-08-26,Meridian Medical Supply,MS-1060,80,71.0
+PO880885,3,Pine Hill,2026-08-26,Meridian Medical Supply,MS-1051,50,29.5
+PO880887,1,Pine Hill,2026-03-26,Meridian Medical Supply,MS-1090,20,12.4
+PO880887,2,Pine Hill,2026-03-26,Meridian Medical Supply,MS-1061,20,48.0
+PO880887,3,Pine Hill,2026-03-26,Meridian Medical Supply,MS-1091,100,8.9
+PO880887,4,Pine Hill,2026-03-26,Meridian Medical Supply,MS-1061,50,48.0
+PO880888,1,Lakeshore Main,2025-10-17,Meridian Medical Supply,MS-1080,50,5.6
+PO880891,1,Northshore,2026-07-11,Meridian Medical Supply,MS-1060,20,71.0
+PO880891,2,Northshore,2026-07-11,Meridian Medical Supply,MS-1020,80,14.2
+PO880891,3,Northshore,2026-07-11,Meridian Medical Supply,MS-1011,10,41.0
+PO880891,4,Northshore,2026-07-11,Meridian Medical Supply,MS-1081,80,3.1
+PO880893,1,Riverside,2025-10-03,Meridian Medical Supply,MS-1050,20,44.0
+PO880893,2,Riverside,2025-10-03,Meridian Medical Supply,MS-1060,100,71.0
+PO880893,3,Riverside,2025-10-03,Meridian Medical Supply,MS-1002,10,6.4
+PO880898,1,Northshore,2026-02-26,Meridian Medical Supply,MS-1090,20,12.4
+PO880898,2,Northshore,2026-02-26,Meridian Medical Supply,MS-1081,100,3.1
+PO880898,3,Northshore,2026-02-26,Meridian Medical Supply,MS-1060,100,71.0
+PO880898,4,Northshore,2026-02-26,Meridian Medical Supply,MS-1061,50,48.0
+PO880902,1,Westgate Children's,2026-09-13,Meridian Medical Supply,MS-1081,50,3.1
+PO880905,1,Lakeshore Main,2025-10-19,Meridian Medical Supply,MS-1071,20,33.0
+PO880905,2,Lakeshore Main,2025-10-19,Meridian Medical Supply,MS-1011,20,41.0
+PO880905,3,Lakeshore Main,2025-10-19,Meridian Medical Supply,MS-1041,20,7.2
+PO880909,1,Pine Hill,2025-12-07,Meridian Medical Supply,MS-1030,20,38.5
+PO880909,2,Pine Hill,2025-12-07,Meridian Medical Supply,MS-1080,10,5.6
+PO880910,1,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1090,50,12.4
+PO880910,2,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1001,80,6.4
+PO880910,3,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1041,100,7.2
+PO880910,4,Westgate Children's,2026-04-11,Meridian Medical Supply,MS-1021,100,11.8
+PO880911,1,Westgate Children's,2026-07-10,Meridian Medical Supply,MS-1061,80,48.0
+PO880911,2,Westgate Children's,2026-07-10,Meridian Medical Supply,MS-1081,30,3.1
+PO880915,1,Lakeshore Main,2026-08-25,Meridian Medical Supply,MS-1031,20,4.9
+PO880915,2,Lakeshore Main,2026-08-25,Meridian Medical Supply,MS-1040,30,62.0
+PO880915,3,Lakeshore Main,2026-08-25,Meridian Medical Supply,MS-1080,50,5.6
+PO880916,1,Northshore,2026-08-08,Meridian Medical Supply,MS-1091,80,8.9
+PO880916,2,Northshore,2026-08-08,Meridian Medical Supply,MS-1080,80,5.6
+PO880916,3,Northshore,2026-08-08,Meridian Medical Supply,MS-1071,10,33.0
+PO880917,1,Northshore,2026-08-31,Meridian Medical Supply,MS-1070,100,9.8
+PO880917,2,Northshore,2026-08-31,Meridian Medical Supply,MS-1011,30,39.36
+PO880917,3,Northshore,2026-08-31,Meridian Medical Supply,MS-1070,30,9.8
+PO880920,1,Bayview,2026-05-09,Meridian Medical Supply,MS-1040,30,62.0
+PO880920,2,Bayview,2026-05-09,Meridian Medical Supply,MS-1011,30,41.0
+PO880920,3,Bayview,2026-05-09,Meridian Medical Supply,MS-1030,50,36.96
+PO880920,4,Bayview,2026-05-09,Meridian Medical Supply,MS-1040,100,62.0
+PO880921,1,Westgate Children's,2026-01-19,Meridian Medical Supply,MS-1020,100,14.2
+PO880926,1,Bayview,2026-06-11,Meridian Medical Supply,MS-1050,100,44.0
+PO880926,2,Bayview,2026-06-11,Meridian Medical Supply,MS-1080,50,5.6
+PO880926,3,Bayview,2026-06-11,Meridian Medical Supply,MS-1040,30,62.0
+PO880929,1,Lakeshore Main,2026-02-25,Meridian Medical Supply,MS-1091,100,8.9
+PO880931,1,Bayview,2026-02-23,Meridian Medical Supply,MS-1070,50,9.8
+PO880931,2,Bayview,2026-02-23,Meridian Medical Supply,MS-1061,30,48.0
+PO880931,3,Bayview,2026-02-23,Meridian Medical Supply,MS-1061,10,48.0
+PO880931,4,Bayview,2026-02-23,Meridian Medical Supply,MS-1080,30,5.6
+PO880932,1,Bayview,2026-01-24,Meridian Medical Supply,MS-1030,10,38.5
+PO880932,2,Bayview,2026-01-24,Meridian Medical Supply,MS-1031,80,4.9
+PO880932,3,Bayview,2026-01-24,Meridian Medical Supply,MS-1030,50,38.5
+PO880932,4,Bayview,2026-01-24,Meridian Medical Supply,MS-1030,20,38.5
+PO880935,1,Westgate Children's,2025-10-26,Meridian Medical Supply,MS-1041,80,7.2
+PO880937,1,Northshore,2026-02-04,Meridian Medical Supply,MS-1060,30,71.0
+PO880937,2,Northshore,2026-02-04,Meridian Medical Supply,MS-1060,20,71.0
+PO880939,1,Northshore,2025-11-06,Meridian Medical Supply,MS-1010,50,2.15
+PO880939,2,Northshore,2025-11-06,Meridian Medical Supply,MS-1071,100,33.0
+PO880943,1,Lakeshore Main,2026-06-10,Meridian Medical Supply,MS-1050,50,44.0
+PO880943,2,Lakeshore Main,2026-06-10,Meridian Medical Supply,MS-1041,10,7.2
+PO880944,1,Pine Hill,2026-06-07,Meridian Medical Supply,MS-1031,100,4.9
+PO880944,2,Pine Hill,2026-06-07,Meridian Medical Supply,MS-1021,100,11.33
+PO880946,1,Riverside,2025-11-20,Meridian Medical Supply,MS-1080,30,5.6
+PO880950,1,Lakeshore Main,2026-02-26,Meridian Medical Supply,MS-1070,20,9.8
+PO880950,2,Lakeshore Main,2026-02-26,Meridian Medical Supply,MS-1050,50,44.0
+PO880951,1,Pine Hill,2026-03-27,Meridian Medical Supply,MS-1031,80,4.9
+PO880953,1,Lakeshore Main,2026-07-16,Meridian Medical Supply,MS-1080,80,5.6
+PO880953,2,Lakeshore Main,2026-07-16,Meridian Medical Supply,MS-1020,50,14.2
+PO880953,3,Lakeshore Main,2026-07-16,Meridian Medical Supply,MS-1011,80,39.36
+PO880953,4,Lakeshore Main,2026-07-16,Meridian Medical Supply,MS-1050,30,44.0
+PO880957,1,Northshore,2025-10-10,Meridian Medical Supply,MS-1040,100,62.0
+PO880957,2,Northshore,2025-10-10,Meridian Medical Supply,MS-1070,10,9.8
+PO880957,3,Northshore,2025-10-10,Meridian Medical Supply,MS-1071,80,33.0
+PO880959,1,Lakeshore Main,2026-03-08,Meridian Medical Supply,MS-1001,50,6.4
+PO880962,1,Bayview,2026-02-25,Meridian Medical Supply,MS-1061,50,48.0
+PO880962,2,Bayview,2026-02-25,Meridian Medical Supply,MS-1071,100,33.0
+PO880967,1,Westgate Children's,2026-05-23,Meridian Medical Supply,MS-1001,100,6.14
+PO880969,1,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1061,20,48.0
+PO880969,2,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1090,80,12.4
+PO880969,3,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1020,30,14.2
+PO880969,4,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1061,20,48.0
+PO880974,1,Northshore,2026-02-26,Meridian Medical Supply,MS-1002,50,6.4
+PO880974,2,Northshore,2026-02-26,Meridian Medical Supply,MS-1021,30,11.8
+PO880974,3,Northshore,2026-02-26,Meridian Medical Supply,MS-1021,10,11.8
+PO880974,4,Northshore,2026-02-26,Meridian Medical Supply,MS-1040,100,62.0
+PO880976,1,Pine Hill,2026-02-05,Meridian Medical Supply,MS-1040,10,62.0
+PO880980,1,Bayview,2026-02-02,Meridian Medical Supply,MS-1050,50,44.0
+PO880980,2,Bayview,2026-02-02,Meridian Medical Supply,MS-1021,30,11.8
+PO880980,3,Bayview,2026-02-02,Meridian Medical Supply,MS-1001,10,6.4
+PO880983,1,Northshore,2025-10-25,Meridian Medical Supply,MS-1091,20,8.9
+PO880983,2,Northshore,2025-10-25,Meridian Medical Supply,MS-1002,50,6.4
+PO880985,1,Bayview,2026-05-17,Meridian Medical Supply,MS-1080,20,5.6
+PO880985,2,Bayview,2026-05-17,Meridian Medical Supply,MS-1010,50,2.06
+PO880985,3,Bayview,2026-05-17,Meridian Medical Supply,MS-1031,30,4.7
+PO880990,1,Northshore,2026-01-05,Meridian Medical Supply,MS-1061,10,48.0
+PO880990,2,Northshore,2026-01-05,Meridian Medical Supply,MS-1001,10,6.4
+PO880991,1,Riverside,2026-07-25,Meridian Medical Supply,MS-1060,20,71.0
+PO880991,2,Riverside,2026-07-25,Meridian Medical Supply,MS-1040,50,62.0
+PO880991,3,Riverside,2026-07-25,Meridian Medical Supply,MS-1080,100,5.6
+PO880994,1,Northshore,2025-12-17,Meridian Medical Supply,MS-1071,10,33.0
+PO880994,2,Northshore,2025-12-17,Meridian Medical Supply,MS-1002,20,6.4
+PO880997,1,Westgate Children's,2026-08-11,Meridian Medical Supply,MS-1001,80,6.14
+PO880997,2,Westgate Children's,2026-08-11,Meridian Medical Supply,MS-1071,20,33.0
+PO880998,1,Northshore,2025-12-08,Meridian Medical Supply,MS-1081,100,3.1
+PO880998,2,Northshore,2025-12-08,Meridian Medical Supply,MS-1010,100,2.15
+PO880998,3,Northshore,2025-12-08,Meridian Medical Supply,MS-1011,100,41.0
+PO880998,4,Northshore,2025-12-08,Meridian Medical Supply,MS-1020,80,14.2
+PO881002,1,Northshore,2026-03-15,Meridian Medical Supply,MS-1091,80,8.9
+PO881005,1,Westgate Children's,2025-11-13,Meridian Medical Supply,MS-1030,80,38.5
+PO881005,2,Westgate Children's,2025-11-13,Meridian Medical Supply,MS-1020,100,14.2
+PO881005,3,Westgate Children's,2025-11-13,Meridian Medical Supply,MS-1070,10,9.8
+PO881009,1,Pine Hill,2026-02-08,Meridian Medical Supply,MS-1071,20,33.0
+PO881009,2,Pine Hill,2026-02-08,Meridian Medical Supply,MS-1060,20,71.0
+PO881010,1,Westgate Children's,2026-03-11,Meridian Medical Supply,MS-1061,20,48.0
+PO881010,2,Westgate Children's,2026-03-11,Meridian Medical Supply,MS-1090,50,12.4
+PO881010,3,Westgate Children's,2026-03-11,Meridian Medical Supply,MS-1050,20,44.0
+PO881011,1,Lakeshore Main,2026-07-01,Meridian Medical Supply,MS-1051,10,29.5
+PO881011,2,Lakeshore Main,2026-07-01,Meridian Medical Supply,MS-1080,10,5.6
+PO881011,3,Lakeshore Main,2026-07-01,Meridian Medical Supply,MS-1030,20,38.5
+PO881014,1,Northshore,2026-01-22,Meridian Medical Supply,MS-1001,30,6.4
+PO881016,1,Bayview,2025-10-24,Meridian Medical Supply,MS-1050,100,44.0
+PO881016,2,Bayview,2025-10-24,Meridian Medical Supply,MS-1021,80,11.8
+PO881016,3,Bayview,2025-10-24,Meridian Medical Supply,MS-1041,10,7.2
+PO881016,4,Bayview,2025-10-24,Meridian Medical Supply,MS-1020,30,14.2
+PO881021,1,Lakeshore Main,2026-01-08,Meridian Medical Supply,MS-1010,30,2.15
+PO881021,2,Lakeshore Main,2026-01-08,Meridian Medical Supply,MS-1040,10,62.0
+PO881021,3,Lakeshore Main,2026-01-08,Meridian Medical Supply,MS-1070,80,9.8
+PO881024,1,Bayview,2026-04-02,Meridian Medical Supply,MS-1001,50,6.14
+PO881024,2,Bayview,2026-04-02,Meridian Medical Supply,MS-1080,10,5.6
+PO881024,3,Bayview,2026-04-02,Meridian Medical Supply,MS-1071,100,33.0
+PO881024,4,Bayview,2026-04-02,Meridian Medical Supply,MS-1091,100,8.9
+PO881026,1,Pine Hill,2026-02-10,Meridian Medical Supply,MS-1001,10,6.4
+PO881026,2,Pine Hill,2026-02-10,Meridian Medical Supply,MS-1091,20,8.9
+PO881029,1,Northshore,2026-05-27,Meridian Medical Supply,MS-1030,10,38.5
+PO881029,2,Northshore,2026-05-27,Meridian Medical Supply,MS-1020,100,14.2
+PO881029,3,Northshore,2026-05-27,Meridian Medical Supply,MS-1071,10,33.0
+PO881031,1,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1031,80,4.9
+PO881031,2,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1030,80,36.96
+PO881034,1,Lakeshore Main,2025-12-07,Meridian Medical Supply,MS-1051,20,29.5
+PO881034,2,Lakeshore Main,2025-12-07,Meridian Medical Supply,MS-1040,100,62.0
+PO881034,3,Lakeshore Main,2025-12-07,Meridian Medical Supply,MS-1071,50,33.0
+PO881036,1,Northshore,2026-03-16,Meridian Medical Supply,MS-1091,20,8.9
+PO881041,1,Riverside,2026-01-22,Meridian Medical Supply,MS-1071,50,33.0
+PO881041,2,Riverside,2026-01-22,Meridian Medical Supply,MS-1041,30,7.2
+PO881041,3,Riverside,2026-01-22,Meridian Medical Supply,MS-1001,50,6.4
+PO881041,4,Riverside,2026-01-22,Meridian Medical Supply,MS-1060,80,71.0
+PO881044,1,Northshore,2025-10-13,Meridian Medical Supply,MS-1060,80,71.0
+PO881044,2,Northshore,2025-10-13,Meridian Medical Supply,MS-1040,80,62.0
+PO881044,3,Northshore,2025-10-13,Meridian Medical Supply,MS-1002,100,6.4
+PO881045,1,Westgate Children's,2025-10-12,Meridian Medical Supply,MS-1031,10,4.9
+PO881045,2,Westgate Children's,2025-10-12,Meridian Medical Supply,MS-1071,100,33.0
+PO881045,3,Westgate Children's,2025-10-12,Meridian Medical Supply,MS-1031,20,4.9
+PO881045,4,Westgate Children's,2025-10-12,Meridian Medical Supply,MS-1061,30,48.0
+PO881047,1,Bayview,2026-03-16,Meridian Medical Supply,MS-1002,50,6.4
+PO881047,2,Bayview,2026-03-16,Meridian Medical Supply,MS-1050,20,44.0
+PO881047,3,Bayview,2026-03-16,Meridian Medical Supply,MS-1071,30,33.0
+PO881047,4,Bayview,2026-03-16,Meridian Medical Supply,MS-1081,30,3.1
+PO881049,1,Northshore,2026-01-12,Meridian Medical Supply,MS-1071,10,33.0
+PO881049,2,Northshore,2026-01-12,Meridian Medical Supply,MS-1090,50,12.4
+PO881052,1,Riverside,2026-05-30,Meridian Medical Supply,MS-1071,10,33.0
+PO881055,1,Riverside,2025-11-09,Meridian Medical Supply,MS-1050,20,44.0
+PO881058,1,Bayview,2026-05-02,Meridian Medical Supply,MS-1041,10,7.2
+PO881062,1,Riverside,2026-07-22,Meridian Medical Supply,MS-1071,50,33.0
+PO881062,2,Riverside,2026-07-22,Meridian Medical Supply,MS-1002,80,6.14
+PO881062,3,Riverside,2026-07-22,Meridian Medical Supply,MS-1002,80,6.14
+PO881063,1,Westgate Children's,2026-01-19,Meridian Medical Supply,MS-1031,80,4.9
+PO881066,1,Bayview,2026-06-11,Meridian Medical Supply,MS-1061,20,48.0
+PO881066,2,Bayview,2026-06-11,Meridian Medical Supply,MS-1010,10,2.06
+PO881066,3,Bayview,2026-06-11,Meridian Medical Supply,MS-1070,50,9.8
+PO881066,4,Bayview,2026-06-11,Meridian Medical Supply,MS-1031,80,4.9
+PO881068,1,Lakeshore Main,2026-08-19,Meridian Medical Supply,MS-1001,80,6.4
+PO881068,2,Lakeshore Main,2026-08-19,Meridian Medical Supply,MS-1061,50,48.0
+PO881072,1,Riverside,2026-06-05,Meridian Medical Supply,MS-1051,10,29.5
+PO881072,2,Riverside,2026-06-05,Meridian Medical Supply,MS-1010,20,2.06
+PO881072,3,Riverside,2026-06-05,Meridian Medical Supply,MS-1011,80,39.36
+PO881074,1,Lakeshore Main,2026-05-02,Meridian Medical Supply,MS-1090,10,12.4
+PO881075,1,Northshore,2026-03-25,Meridian Medical Supply,MS-1031,50,4.9
+PO881079,1,Northshore,2025-12-05,Meridian Medical Supply,MS-1060,20,71.0
+PO881079,2,Northshore,2025-12-05,Meridian Medical Supply,MS-1030,20,38.5
+PO881083,1,Westgate Children's,2026-02-25,Meridian Medical Supply,MS-1031,80,4.9
+PO881083,2,Westgate Children's,2026-02-25,Meridian Medical Supply,MS-1090,50,12.4
+PO881086,1,Bayview,2025-12-05,Meridian Medical Supply,MS-1021,20,11.8
+PO881086,2,Bayview,2025-12-05,Meridian Medical Supply,MS-1010,20,2.15
+PO881086,3,Bayview,2025-12-05,Meridian Medical Supply,MS-1031,50,4.9
+PO881089,1,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1051,10,29.5
+PO881089,2,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1011,30,41.0
+PO881089,3,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1091,30,8.9
+PO881093,1,Bayview,2026-02-03,Meridian Medical Supply,MS-1041,80,7.2
+PO881093,2,Bayview,2026-02-03,Meridian Medical Supply,MS-1021,20,11.8
+PO881097,1,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1002,20,6.4
+PO881097,2,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1061,30,48.0
+PO881097,3,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1002,100,6.4
+PO881097,4,Westgate Children's,2025-10-05,Meridian Medical Supply,MS-1081,80,3.1
+PO881102,1,Lakeshore Main,2025-10-14,Meridian Medical Supply,MS-1002,80,6.4
+PO881103,1,Riverside,2026-07-10,Meridian Medical Supply,MS-1080,10,5.6
+PO881107,1,Pine Hill,2026-03-02,Meridian Medical Supply,MS-1070,20,9.8
+PO881110,1,Westgate Children's,2025-12-09,Meridian Medical Supply,MS-1060,30,71.0
+PO881113,1,Lakeshore Main,2026-03-09,Meridian Medical Supply,MS-1020,20,14.2
+PO881118,1,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1021,100,11.8
+PO881118,2,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1061,100,48.0
+PO881118,3,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1071,10,33.0
+PO881118,4,Lakeshore Main,2026-08-28,Meridian Medical Supply,MS-1090,80,12.4
+PO881122,1,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1030,10,38.5
+PO881122,2,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1030,80,38.5
+PO881122,3,Pine Hill,2025-11-25,Meridian Medical Supply,MS-1060,20,71.0
+PO881125,1,Westgate Children's,2026-03-02,Meridian Medical Supply,MS-1010,100,2.15
+PO881125,2,Westgate Children's,2026-03-02,Meridian Medical Supply,MS-1091,20,8.9
+PO881128,1,Westgate Children's,2026-05-22,Meridian Medical Supply,MS-1050,30,44.0
+PO881128,2,Westgate Children's,2026-05-22,Meridian Medical Supply,MS-1060,30,71.0
+PO881128,3,Westgate Children's,2026-05-22,Meridian Medical Supply,MS-1060,50,71.0
+PO881133,1,Bayview,2026-03-08,Meridian Medical Supply,MS-1011,100,41.0
+PO881137,1,Bayview,2026-03-31,Meridian Medical Supply,MS-1051,10,29.5
+PO881141,1,Pine Hill,2026-05-27,Meridian Medical Supply,MS-1020,50,14.2
+PO881143,1,Pine Hill,2026-03-20,Meridian Medical Supply,MS-1021,10,11.8
+PO881143,2,Pine Hill,2026-03-20,Meridian Medical Supply,MS-1090,50,12.4
+PO881146,1,Bayview,2026-05-24,Meridian Medical Supply,MS-1061,50,48.0
+PO881146,2,Bayview,2026-05-24,Meridian Medical Supply,MS-1060,100,71.0
+PO881146,3,Bayview,2026-05-24,Meridian Medical Supply,MS-1011,10,39.36
+PO881146,4,Bayview,2026-05-24,Meridian Medical Supply,MS-1002,100,6.14
+PO881151,1,Bayview,2026-03-31,Meridian Medical Supply,MS-1080,80,5.6
+PO881151,2,Bayview,2026-03-31,Meridian Medical Supply,MS-1051,100,29.5
+PO881153,1,Lakeshore Main,2025-11-21,Meridian Medical Supply,MS-1002,30,6.4
+PO881153,2,Lakeshore Main,2025-11-21,Meridian Medical Supply,MS-1091,30,8.9
+PO881158,1,Pine Hill,2026-02-28,Meridian Medical Supply,MS-1091,80,8.9
+PO881161,1,Lakeshore Main,2025-12-25,Meridian Medical Supply,MS-1051,20,29.5
+PO881164,1,Lakeshore Main,2026-03-11,Meridian Medical Supply,MS-1030,20,38.5
+PO881164,2,Lakeshore Main,2026-03-11,Meridian Medical Supply,MS-1040,30,62.0
+PO881166,1,Bayview,2025-12-18,Meridian Medical Supply,MS-1081,20,3.1
+PO881169,1,Pine Hill,2026-09-08,Meridian Medical Supply,MS-1002,80,6.14
+PO881174,1,Westgate Children's,2026-04-20,Meridian Medical Supply,MS-1071,50,33.0
+PO881175,1,Riverside,2026-05-16,Meridian Medical Supply,MS-1081,80,3.1
+PO881175,2,Riverside,2026-05-16,Meridian Medical Supply,MS-1070,80,9.8
+PO881175,3,Riverside,2026-05-16,Meridian Medical Supply,MS-1021,30,11.8
+PO881175,4,Riverside,2026-05-16,Meridian Medical Supply,MS-1001,100,6.14
+PO881177,1,Lakeshore Main,2026-07-30,Meridian Medical Supply,MS-1021,50,11.8
+PO881177,2,Lakeshore Main,2026-07-30,Meridian Medical Supply,MS-1060,100,71.0
+PO881177,3,Lakeshore Main,2026-07-30,Meridian Medical Supply,MS-1040,80,62.0
+PO881178,1,Westgate Children's,2026-09-05,Meridian Medical Supply,MS-1051,100,29.5
+PO881178,2,Westgate Children's,2026-09-05,Meridian Medical Supply,MS-1080,10,5.6
+PO881178,3,Westgate Children's,2026-09-05,Meridian Medical Supply,MS-1002,50,6.14
+PO881183,1,Northshore,2026-06-04,Meridian Medical Supply,MS-1010,10,2.06
+PO881183,2,Northshore,2026-06-04,Meridian Medical Supply,MS-1030,100,38.5
+PO881185,1,Westgate Children's,2026-05-13,Meridian Medical Supply,MS-1070,80,9.8
+PO881185,2,Westgate Children's,2026-05-13,Meridian Medical Supply,MS-1081,30,3.1
+PO881185,3,Westgate Children's,2026-05-13,Meridian Medical Supply,MS-1060,20,71.0
+PO881190,1,Lakeshore Main,2026-03-15,Meridian Medical Supply,MS-1070,100,9.8
+PO881190,2,Lakeshore Main,2026-03-15,Meridian Medical Supply,MS-1001,50,6.4
+PO881194,1,Riverside,2026-03-31,Meridian Medical Supply,MS-1021,80,11.8
+PO881194,2,Riverside,2026-03-31,Meridian Medical Supply,MS-1061,80,48.0
+PO881194,3,Riverside,2026-03-31,Meridian Medical Supply,MS-1071,50,33.0
+PO881195,1,Pine Hill,2025-12-12,Meridian Medical Supply,MS-1090,20,12.4
+PO881195,2,Pine Hill,2025-12-12,Meridian Medical Supply,MS-1001,20,6.4
+PO881195,3,Pine Hill,2025-12-12,Meridian Medical Supply,MS-1001,10,6.4
+PO881196,1,Pine Hill,2025-11-07,Meridian Medical Supply,MS-1080,50,5.6
+PO881196,2,Pine Hill,2025-11-07,Meridian Medical Supply,MS-1050,20,44.0
+PO881196,3,Pine Hill,2025-11-07,Meridian Medical Supply,MS-1060,100,71.0
+PO881196,4,Pine Hill,2025-11-07,Meridian Medical Supply,MS-1061,80,48.0
+PO881197,1,Westgate Children's,2025-11-26,Meridian Medical Supply,MS-1001,100,6.4
+PO881197,2,Westgate Children's,2025-11-26,Meridian Medical Supply,MS-1040,20,62.0
+PO881197,3,Westgate Children's,2025-11-26,Meridian Medical Supply,MS-1041,80,7.2
+PO881199,1,Westgate Children's,2026-02-09,Meridian Medical Supply,MS-1030,10,38.5
+PO881199,2,Westgate Children's,2026-02-09,Meridian Medical Supply,MS-1031,50,4.9
+PO881199,3,Westgate Children's,2026-02-09,Meridian Medical Supply,MS-1050,30,44.0
+PO881204,1,Riverside,2026-02-04,Meridian Medical Supply,MS-1091,10,8.9
+PO881204,2,Riverside,2026-02-04,Meridian Medical Supply,MS-1051,20,29.5
+PO881204,3,Riverside,2026-02-04,Meridian Medical Supply,MS-1021,20,11.8
+PO881207,1,Northshore,2026-08-18,Meridian Medical Supply,MS-1081,30,3.1
+PO881207,2,Northshore,2026-08-18,Meridian Medical Supply,MS-1002,20,6.4
+PO881207,3,Northshore,2026-08-18,Meridian Medical Supply,MS-1031,50,4.7
+PO881207,4,Northshore,2026-08-18,Meridian Medical Supply,MS-1011,50,41.0
+PO881212,1,Bayview,2026-03-13,Meridian Medical Supply,MS-1021,30,11.8
+PO881212,2,Bayview,2026-03-13,Meridian Medical Supply,MS-1002,100,6.4
+PO881215,1,Riverside,2026-05-21,Meridian Medical Supply,MS-1091,50,8.9
+PO881215,2,Riverside,2026-05-21,Meridian Medical Supply,MS-1041,10,7.2
+PO881215,3,Riverside,2026-05-21,Meridian Medical Supply,MS-1051,80,29.5
+PO881215,4,Riverside,2026-05-21,Meridian Medical Supply,MS-1011,50,41.0
+PO881218,1,Riverside,2026-08-16,Meridian Medical Supply,MS-1011,20,41.0
+PO881220,1,Riverside,2026-08-08,Meridian Medical Supply,MS-1090,30,12.4
+PO881220,2,Riverside,2026-08-08,Meridian Medical Supply,MS-1070,100,9.8
+PO881220,3,Riverside,2026-08-08,Meridian Medical Supply,MS-1060,100,71.0
+PO881221,1,Bayview,2026-08-24,Meridian Medical Supply,MS-1061,10,48.0
+PO881224,1,Bayview,2026-02-10,Meridian Medical Supply,MS-1020,80,14.2
+PO881224,2,Bayview,2026-02-10,Meridian Medical Supply,MS-1091,100,8.9
+PO881224,3,Bayview,2026-02-10,Meridian Medical Supply,MS-1091,80,8.9
+PO881229,1,Northshore,2026-09-11,Meridian Medical Supply,MS-1031,100,4.9
+PO881229,2,Northshore,2026-09-11,Meridian Medical Supply,MS-1031,100,4.7
+PO881229,3,Northshore,2026-09-11,Meridian Medical Supply,MS-1011,100,41.0
+PO881231,1,Riverside,2026-04-21,Meridian Medical Supply,MS-1011,100,41.0
+PO881231,2,Riverside,2026-04-21,Meridian Medical Supply,MS-1011,100,39.36
+PO881236,1,Pine Hill,2025-11-13,Meridian Medical Supply,MS-1031,100,4.9
+PO881236,2,Pine Hill,2025-11-13,Meridian Medical Supply,MS-1060,50,71.0
+PO881237,1,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1070,30,9.8
+PO881237,2,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1071,80,33.0
+PO881237,3,Westgate Children's,2026-09-07,Meridian Medical Supply,MS-1081,100,3.1
+PO881239,1,Northshore,2026-01-09,Meridian Medical Supply,MS-1002,50,6.4
+PO881239,2,Northshore,2026-01-09,Meridian Medical Supply,MS-1061,80,48.0
+PO881239,3,Northshore,2026-01-09,Meridian Medical Supply,MS-1011,80,41.0
+PO881239,4,Northshore,2026-01-09,Meridian Medical Supply,MS-1070,20,9.8
+PO881244,1,Pine Hill,2025-10-22,Meridian Medical Supply,MS-1002,30,6.4
+PO881249,1,Pine Hill,2025-10-12,Meridian Medical Supply,MS-1041,20,7.2
+PO881250,1,Pine Hill,2025-11-05,Meridian Medical Supply,MS-1050,100,44.0
+PO881250,2,Pine Hill,2025-11-05,Meridian Medical Supply,MS-1060,100,71.0
+PO881250,3,Pine Hill,2025-11-05,Meridian Medical Supply,MS-1061,10,48.0
+PO881252,1,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1041,50,7.2
+PO881252,2,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1091,50,8.9
+PO881252,3,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1061,100,48.0
+PO881256,1,Bayview,2025-10-20,Meridian Medical Supply,MS-1030,100,38.5
+PO881256,2,Bayview,2025-10-20,Meridian Medical Supply,MS-1080,20,5.6
+PO881256,3,Bayview,2025-10-20,Meridian Medical Supply,MS-1001,80,6.4
+PO881256,4,Bayview,2025-10-20,Meridian Medical Supply,MS-1060,80,71.0
+PO881258,1,Westgate Children's,2026-04-18,Meridian Medical Supply,MS-1011,100,41.0
+PO881258,2,Westgate Children's,2026-04-18,Meridian Medical Supply,MS-1040,10,62.0
+PO881258,3,Westgate Children's,2026-04-18,Meridian Medical Supply,MS-1002,30,6.4
+PO881259,1,Bayview,2026-05-22,Meridian Medical Supply,MS-1030,10,36.96
+PO881262,1,Pine Hill,2025-10-05,Meridian Medical Supply,MS-1002,80,6.4
+PO881262,2,Pine Hill,2025-10-05,Meridian Medical Supply,MS-1040,50,62.0
+PO881263,1,Pine Hill,2026-07-07,Meridian Medical Supply,MS-1010,100,2.15
+PO881263,2,Pine Hill,2026-07-07,Meridian Medical Supply,MS-1040,100,62.0
+PO881263,3,Pine Hill,2026-07-07,Meridian Medical Supply,MS-1050,50,44.0
+PO881268,1,Riverside,2026-03-15,Meridian Medical Supply,MS-1051,30,29.5
+PO881268,2,Riverside,2026-03-15,Meridian Medical Supply,MS-1081,100,3.1
+PO881271,1,Northshore,2026-05-11,Meridian Medical Supply,MS-1021,100,11.8
+PO881271,2,Northshore,2026-05-11,Meridian Medical Supply,MS-1021,50,11.8
+PO881271,3,Northshore,2026-05-11,Meridian Medical Supply,MS-1030,10,38.5
+PO881272,1,Riverside,2026-02-25,Meridian Medical Supply,MS-1040,20,62.0
+PO881272,2,Riverside,2026-02-25,Meridian Medical Supply,MS-1051,80,29.5
+PO881274,1,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1080,50,5.6
+PO881274,2,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1030,80,36.96
+PO881274,3,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1051,80,29.5
+PO881278,1,Northshore,2025-10-06,Meridian Medical Supply,MS-1081,10,3.1
+PO881278,2,Northshore,2025-10-06,Meridian Medical Supply,MS-1031,20,4.9
+PO881278,3,Northshore,2025-10-06,Meridian Medical Supply,MS-1080,20,5.6
+PO881278,4,Northshore,2025-10-06,Meridian Medical Supply,MS-1001,30,6.4
+PO881283,1,Bayview,2026-05-16,Meridian Medical Supply,MS-1081,20,3.1
+PO881283,2,Bayview,2026-05-16,Meridian Medical Supply,MS-1060,20,71.0
+PO881286,1,Lakeshore Main,2026-08-05,Meridian Medical Supply,MS-1041,10,7.2
+PO881286,2,Lakeshore Main,2026-08-05,Meridian Medical Supply,MS-1071,20,33.0
+PO881286,3,Lakeshore Main,2026-08-05,Meridian Medical Supply,MS-1071,10,33.0
+PO881286,4,Lakeshore Main,2026-08-05,Meridian Medical Supply,MS-1061,30,48.0
+PO881287,1,Lakeshore Main,2026-04-02,Meridian Medical Supply,MS-1011,100,39.36
+PO881287,2,Lakeshore Main,2026-04-02,Meridian Medical Supply,MS-1091,100,8.9
+PO881287,3,Lakeshore Main,2026-04-02,Meridian Medical Supply,MS-1041,20,7.2
+PO881287,4,Lakeshore Main,2026-04-02,Meridian Medical Supply,MS-1031,80,4.9
+PO881290,1,Lakeshore Main,2026-08-12,Meridian Medical Supply,MS-1002,100,6.14
+PO881294,1,Bayview,2026-04-11,Meridian Medical Supply,MS-1081,100,3.1
+PO881299,1,Pine Hill,2026-09-07,Meridian Medical Supply,MS-1081,80,3.1
+PO881299,2,Pine Hill,2026-09-07,Meridian Medical Supply,MS-1021,100,11.8
+PO881299,3,Pine Hill,2026-09-07,Meridian Medical Supply,MS-1090,100,12.4
+PO881299,4,Pine Hill,2026-09-07,Meridian Medical Supply,MS-1021,100,11.33
+PO881301,1,Lakeshore Main,2026-09-03,Meridian Medical Supply,MS-1070,30,9.8
+PO881301,2,Lakeshore Main,2026-09-03,Meridian Medical Supply,MS-1001,50,6.4
+PO881303,1,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1091,100,8.9
+PO881303,2,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1051,10,29.5
+PO881304,1,Bayview,2025-11-16,Meridian Medical Supply,MS-1081,100,3.1
+PO881305,1,Pine Hill,2026-04-29,Meridian Medical Supply,MS-1010,100,2.15
+PO881305,2,Pine Hill,2026-04-29,Meridian Medical Supply,MS-1010,50,2.15
+PO881305,3,Pine Hill,2026-04-29,Meridian Medical Supply,MS-1002,10,6.4
+PO881305,4,Pine Hill,2026-04-29,Meridian Medical Supply,MS-1020,100,13.63
+PO881310,1,Westgate Children's,2025-10-25,Meridian Medical Supply,MS-1080,20,5.6
+PO881314,1,Riverside,2026-07-05,Meridian Medical Supply,MS-1071,50,33.0
+PO881314,2,Riverside,2026-07-05,Meridian Medical Supply,MS-1060,80,71.0
+PO881314,3,Riverside,2026-07-05,Meridian Medical Supply,MS-1051,100,29.5
+PO881314,4,Riverside,2026-07-05,Meridian Medical Supply,MS-1030,10,36.96
+PO881316,1,Riverside,2025-10-06,Meridian Medical Supply,MS-1020,100,14.2
+PO881316,2,Riverside,2025-10-06,Meridian Medical Supply,MS-1002,20,6.4
+PO881316,3,Riverside,2025-10-06,Meridian Medical Supply,MS-1090,50,12.4
+PO881316,4,Riverside,2025-10-06,Meridian Medical Supply,MS-1081,10,3.1
+PO881318,1,Riverside,2026-07-21,Meridian Medical Supply,MS-1081,100,3.1
+PO881318,2,Riverside,2026-07-21,Meridian Medical Supply,MS-1040,20,62.0
+PO881318,3,Riverside,2026-07-21,Meridian Medical Supply,MS-1020,50,14.2
+PO881319,1,Riverside,2025-12-27,Meridian Medical Supply,MS-1010,100,2.15
+PO881319,2,Riverside,2025-12-27,Meridian Medical Supply,MS-1040,100,62.0
+PO881319,3,Riverside,2025-12-27,Meridian Medical Supply,MS-1001,80,6.4
+PO881324,1,Lakeshore Main,2026-08-16,Meridian Medical Supply,MS-1010,20,2.06
+PO881324,2,Lakeshore Main,2026-08-16,Meridian Medical Supply,MS-1090,10,12.4
+PO881326,1,Pine Hill,2026-09-06,Meridian Medical Supply,MS-1030,100,36.96
+PO881328,1,Westgate Children's,2026-06-01,Meridian Medical Supply,MS-1061,100,48.0
+PO881328,2,Westgate Children's,2026-06-01,Meridian Medical Supply,MS-1002,100,6.14
+PO881330,1,Riverside,2025-12-20,Meridian Medical Supply,MS-1021,50,11.8
+PO881330,2,Riverside,2025-12-20,Meridian Medical Supply,MS-1080,10,5.6
+PO881334,1,Westgate Children's,2025-10-28,Meridian Medical Supply,MS-1002,80,6.4
+PO881334,2,Westgate Children's,2025-10-28,Meridian Medical Supply,MS-1081,50,3.1
+PO881334,3,Westgate Children's,2025-10-28,Meridian Medical Supply,MS-1060,50,71.0
+PO881335,1,Pine Hill,2025-11-20,Meridian Medical Supply,MS-1011,30,41.0
+PO881335,2,Pine Hill,2025-11-20,Meridian Medical Supply,MS-1071,50,33.0
+PO881339,1,Riverside,2025-12-20,Meridian Medical Supply,MS-1070,80,9.8
+PO881339,2,Riverside,2025-12-20,Meridian Medical Supply,MS-1061,10,48.0
+PO881341,1,Pine Hill,2026-02-20,Meridian Medical Supply,MS-1031,20,4.9
+PO881341,2,Pine Hill,2026-02-20,Meridian Medical Supply,MS-1071,20,33.0
+PO881343,1,Westgate Children's,2025-11-14,Meridian Medical Supply,MS-1010,100,2.15
+PO881343,2,Westgate Children's,2025-11-14,Meridian Medical Supply,MS-1002,100,6.4
+PO881345,1,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1011,30,41.0
+PO881345,2,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1002,80,6.4
+PO881345,3,Pine Hill,2025-12-08,Meridian Medical Supply,MS-1091,20,8.9
+PO881349,1,Riverside,2026-03-22,Meridian Medical Supply,MS-1041,30,7.2
+PO881352,1,Riverside,2026-03-23,Meridian Medical Supply,MS-1011,20,41.0
+PO881352,2,Riverside,2026-03-23,Meridian Medical Supply,MS-1080,100,5.6
+PO881355,1,Lakeshore Main,2026-03-21,Meridian Medical Supply,MS-1060,10,71.0
+PO881355,2,Lakeshore Main,2026-03-21,Meridian Medical Supply,MS-1011,50,41.0
+PO881355,3,Lakeshore Main,2026-03-21,Meridian Medical Supply,MS-1071,30,33.0
+PO881355,4,Lakeshore Main,2026-03-21,Meridian Medical Supply,MS-1061,30,48.0
+PO881359,1,Riverside,2026-06-07,Meridian Medical Supply,MS-1020,100,14.2
+PO881359,2,Riverside,2026-06-07,Meridian Medical Supply,MS-1001,50,6.4
+PO881359,3,Riverside,2026-06-07,Meridian Medical Supply,MS-1071,10,33.0
+PO881364,1,Bayview,2026-08-22,Meridian Medical Supply,MS-1020,50,14.2
+PO881364,2,Bayview,2026-08-22,Meridian Medical Supply,MS-1021,50,11.33
+PO881365,1,Westgate Children's,2026-03-13,Meridian Medical Supply,MS-1001,20,6.4
+PO881365,2,Westgate Children's,2026-03-13,Meridian Medical Supply,MS-1051,50,29.5
+PO881368,1,Bayview,2026-03-29,Meridian Medical Supply,MS-1060,20,71.0
+PO881368,2,Bayview,2026-03-29,Meridian Medical Supply,MS-1070,80,9.8
+PO881371,1,Northshore,2026-08-30,Meridian Medical Supply,MS-1011,80,39.36
+PO881371,2,Northshore,2026-08-30,Meridian Medical Supply,MS-1031,50,4.9
+PO881371,3,Northshore,2026-08-30,Meridian Medical Supply,MS-1031,80,4.7
+PO881371,4,Northshore,2026-08-30,Meridian Medical Supply,MS-1030,20,38.5
+PO881372,1,Pine Hill,2026-03-28,Meridian Medical Supply,MS-1021,80,11.8
+PO881376,1,Westgate Children's,2026-07-21,Meridian Medical Supply,MS-1060,10,71.0
+PO881376,2,Westgate Children's,2026-07-21,Meridian Medical Supply,MS-1070,50,9.8
+PO881381,1,Northshore,2026-05-26,Meridian Medical Supply,MS-1040,20,62.0
+PO881381,2,Northshore,2026-05-26,Meridian Medical Supply,MS-1081,30,3.1
+PO881382,1,Northshore,2026-01-08,Meridian Medical Supply,MS-1060,50,71.0
+PO881382,2,Northshore,2026-01-08,Meridian Medical Supply,MS-1031,50,4.9
+PO881382,3,Northshore,2026-01-08,Meridian Medical Supply,MS-1070,20,9.8
+PO881383,1,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1002,80,6.4
+PO881383,2,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1051,100,29.5
+PO881383,3,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1071,100,33.0
+PO881383,4,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1091,100,8.9
+PO881386,1,Bayview,2025-12-02,Meridian Medical Supply,MS-1081,80,3.1
+PO881386,2,Bayview,2025-12-02,Meridian Medical Supply,MS-1020,30,14.2
+PO881390,1,Pine Hill,2026-08-01,Meridian Medical Supply,MS-1071,30,33.0
+PO881390,2,Pine Hill,2026-08-01,Meridian Medical Supply,MS-1010,30,2.06
+PO881392,1,Bayview,2026-06-08,Meridian Medical Supply,MS-1081,20,3.1
+PO881395,1,Northshore,2026-01-27,Meridian Medical Supply,MS-1061,80,48.0
+PO881395,2,Northshore,2026-01-27,Meridian Medical Supply,MS-1002,10,6.4
+PO881395,3,Northshore,2026-01-27,Meridian Medical Supply,MS-1021,20,11.8
+PO881396,1,Northshore,2026-06-22,Meridian Medical Supply,MS-1060,100,71.0
+PO881399,1,Pine Hill,2026-02-22,Meridian Medical Supply,MS-1020,20,14.2
+PO881399,2,Pine Hill,2026-02-22,Meridian Medical Supply,MS-1061,30,48.0
+PO881399,3,Pine Hill,2026-02-22,Meridian Medical Supply,MS-1061,80,48.0
+PO881402,1,Lakeshore Main,2025-11-11,Meridian Medical Supply,MS-1040,30,62.0
+PO881402,2,Lakeshore Main,2025-11-11,Meridian Medical Supply,MS-1090,80,12.4
+PO881402,3,Lakeshore Main,2025-11-11,Meridian Medical Supply,MS-1041,50,7.2
+PO881402,4,Lakeshore Main,2025-11-11,Meridian Medical Supply,MS-1040,50,62.0
+PO881406,1,Westgate Children's,2026-04-24,Meridian Medical Supply,MS-1090,30,12.4
+PO881406,2,Westgate Children's,2026-04-24,Meridian Medical Supply,MS-1041,100,7.2
+PO881406,3,Westgate Children's,2026-04-24,Meridian Medical Supply,MS-1070,50,9.8
+PO881410,1,Riverside,2026-02-26,Meridian Medical Supply,MS-1091,80,8.9
+PO881410,2,Riverside,2026-02-26,Meridian Medical Supply,MS-1071,30,33.0
+PO881410,3,Riverside,2026-02-26,Meridian Medical Supply,MS-1021,20,11.8
+PO881410,4,Riverside,2026-02-26,Meridian Medical Supply,MS-1041,100,7.2
+PO881411,1,Northshore,2026-02-18,Meridian Medical Supply,MS-1071,80,33.0
+PO881411,2,Northshore,2026-02-18,Meridian Medical Supply,MS-1080,80,5.6
+PO881411,3,Northshore,2026-02-18,Meridian Medical Supply,MS-1070,100,9.8
+PO881413,1,Pine Hill,2026-06-21,Meridian Medical Supply,MS-1081,80,3.1
+PO881413,2,Pine Hill,2026-06-21,Meridian Medical Supply,MS-1051,20,29.5
+PO881413,3,Pine Hill,2026-06-21,Meridian Medical Supply,MS-1050,10,44.0
+PO881413,4,Pine Hill,2026-06-21,Meridian Medical Supply,MS-1010,100,2.06
+PO881414,1,Riverside,2026-03-06,Meridian Medical Supply,MS-1040,20,62.0
+PO881414,2,Riverside,2026-03-06,Meridian Medical Supply,MS-1090,10,12.4
+PO881419,1,Pine Hill,2025-10-27,Meridian Medical Supply,MS-1011,10,41.0
+PO881420,1,Bayview,2026-06-05,Meridian Medical Supply,MS-1010,20,2.15
+PO881422,1,Riverside,2026-07-31,Meridian Medical Supply,MS-1090,100,12.4
+PO881422,2,Riverside,2026-07-31,Meridian Medical Supply,MS-1002,20,6.14
+PO881422,3,Riverside,2026-07-31,Meridian Medical Supply,MS-1030,30,36.96
+PO881422,4,Riverside,2026-07-31,Meridian Medical Supply,MS-1091,80,8.9
+PO881423,1,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1030,80,38.5
+PO881423,2,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1090,100,12.4
+PO881423,3,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1070,50,9.8
+PO881423,4,Westgate Children's,2025-10-02,Meridian Medical Supply,MS-1051,30,29.5
+PO881426,1,Lakeshore Main,2026-01-18,Meridian Medical Supply,MS-1041,30,7.2
+PO881426,2,Lakeshore Main,2026-01-18,Meridian Medical Supply,MS-1080,100,5.6
+PO881426,3,Lakeshore Main,2026-01-18,Meridian Medical Supply,MS-1070,80,9.8
+PO881426,4,Lakeshore Main,2026-01-18,Meridian Medical Supply,MS-1070,100,9.8
+PO881429,1,Northshore,2025-12-12,Meridian Medical Supply,MS-1090,50,12.4
+PO881429,2,Northshore,2025-12-12,Meridian Medical Supply,MS-1071,30,33.0
+PO881429,3,Northshore,2025-12-12,Meridian Medical Supply,MS-1080,30,5.6
+PO881433,1,Pine Hill,2026-04-15,Meridian Medical Supply,MS-1010,10,2.06
+PO881433,2,Pine Hill,2026-04-15,Meridian Medical Supply,MS-1002,100,6.14
+PO881437,1,Northshore,2026-07-30,Meridian Medical Supply,MS-1002,80,6.4
+PO881437,2,Northshore,2026-07-30,Meridian Medical Supply,MS-1061,20,48.0
+PO881437,3,Northshore,2026-07-30,Meridian Medical Supply,MS-1002,20,6.14
+PO881437,4,Northshore,2026-07-30,Meridian Medical Supply,MS-1080,80,5.6
+PO881442,1,Riverside,2026-04-25,Meridian Medical Supply,MS-1020,20,13.63
+PO881442,2,Riverside,2026-04-25,Meridian Medical Supply,MS-1091,20,8.9
+PO881442,3,Riverside,2026-04-25,Meridian Medical Supply,MS-1070,50,9.8
+PO881442,4,Riverside,2026-04-25,Meridian Medical Supply,MS-1090,50,12.4
+PO881446,1,Pine Hill,2025-10-18,Meridian Medical Supply,MS-1021,50,11.8
+PO881446,2,Pine Hill,2025-10-18,Meridian Medical Supply,MS-1031,10,4.9
+PO881450,1,Bayview,2026-09-16,Meridian Medical Supply,MS-1091,30,8.9
+PO881450,2,Bayview,2026-09-16,Meridian Medical Supply,MS-1030,50,38.5
+PO881455,1,Pine Hill,2025-12-30,Meridian Medical Supply,MS-1041,80,7.2
+PO881455,2,Pine Hill,2025-12-30,Meridian Medical Supply,MS-1080,10,5.6
+PO881455,3,Pine Hill,2025-12-30,Meridian Medical Supply,MS-1010,100,2.15
+PO881455,4,Pine Hill,2025-12-30,Meridian Medical Supply,MS-1041,80,7.2
+PO881459,1,Bayview,2026-01-01,Meridian Medical Supply,MS-1011,100,41.0
+PO881462,1,Northshore,2025-12-16,Meridian Medical Supply,MS-1071,50,33.0
+PO881462,2,Northshore,2025-12-16,Meridian Medical Supply,MS-1070,50,9.8
+PO881462,3,Northshore,2025-12-16,Meridian Medical Supply,MS-1091,50,8.9
+PO881465,1,Pine Hill,2026-06-20,Meridian Medical Supply,MS-1001,80,6.14
+PO881465,2,Pine Hill,2026-06-20,Meridian Medical Supply,MS-1020,30,14.2
+PO881467,1,Bayview,2025-11-01,Meridian Medical Supply,MS-1071,80,33.0
+PO881467,2,Bayview,2025-11-01,Meridian Medical Supply,MS-1020,30,14.2
+PO881468,1,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1020,80,14.2
+PO881468,2,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1051,30,29.5
+PO881472,1,Pine Hill,2026-04-14,Meridian Medical Supply,MS-1002,10,6.4
+PO881472,2,Pine Hill,2026-04-14,Meridian Medical Supply,MS-1040,50,62.0
+PO881476,1,Lakeshore Main,2026-05-31,Meridian Medical Supply,MS-1091,80,8.9
+PO881476,2,Lakeshore Main,2026-05-31,Meridian Medical Supply,MS-1070,20,9.8
+PO881476,3,Lakeshore Main,2026-05-31,Meridian Medical Supply,MS-1021,50,11.8
+PO881477,1,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1031,20,4.9
+PO881477,2,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1002,20,6.4
+PO881477,3,Lakeshore Main,2025-12-14,Meridian Medical Supply,MS-1051,10,29.5
+PO881479,1,Bayview,2026-03-24,Meridian Medical Supply,MS-1090,80,12.4
+PO881479,2,Bayview,2026-03-24,Meridian Medical Supply,MS-1021,50,11.8
+PO881483,1,Northshore,2025-11-01,Meridian Medical Supply,MS-1021,80,11.8
+PO881483,2,Northshore,2025-11-01,Meridian Medical Supply,MS-1040,100,62.0
+PO881483,3,Northshore,2025-11-01,Meridian Medical Supply,MS-1090,50,12.4
+PO881484,1,Bayview,2026-06-21,Meridian Medical Supply,MS-1041,30,7.2
+PO881484,2,Bayview,2026-06-21,Meridian Medical Supply,MS-1040,30,62.0
+PO881484,3,Bayview,2026-06-21,Meridian Medical Supply,MS-1061,80,48.0
+PO881484,4,Bayview,2026-06-21,Meridian Medical Supply,MS-1011,20,41.0
+PO881487,1,Westgate Children's,2026-02-26,Meridian Medical Supply,MS-1080,20,5.6
+PO881487,2,Westgate Children's,2026-02-26,Meridian Medical Supply,MS-1040,20,62.0
+PO881487,3,Westgate Children's,2026-02-26,Meridian Medical Supply,MS-1081,50,3.1
+PO881488,1,Bayview,2025-12-22,Meridian Medical Supply,MS-1050,30,44.0
+PO881490,1,Pine Hill,2026-07-26,Meridian Medical Supply,MS-1081,100,3.1
+PO881490,2,Pine Hill,2026-07-26,Meridian Medical Supply,MS-1090,30,12.4
+PO881490,3,Pine Hill,2026-07-26,Meridian Medical Supply,MS-1081,50,3.1
+PO881495,1,Lakeshore Main,2026-03-22,Meridian Medical Supply,MS-1021,80,11.8
+PO881495,2,Lakeshore Main,2026-03-22,Meridian Medical Supply,MS-1090,10,12.4
+PO881498,1,Bayview,2026-04-02,Meridian Medical Supply,MS-1002,20,6.4
+PO881498,2,Bayview,2026-04-02,Meridian Medical Supply,MS-1070,50,9.8
+PO881498,3,Bayview,2026-04-02,Meridian Medical Supply,MS-1010,50,2.06
+PO881502,1,Riverside,2026-03-26,Meridian Medical Supply,MS-1031,100,4.9
+PO881502,2,Riverside,2026-03-26,Meridian Medical Supply,MS-1020,50,14.2
+PO881502,3,Riverside,2026-03-26,Meridian Medical Supply,MS-1031,30,4.9
+PO881502,4,Riverside,2026-03-26,Meridian Medical Supply,MS-1010,50,2.15
+PO881503,1,Bayview,2026-08-24,Meridian Medical Supply,MS-1090,80,12.4
+PO881503,2,Bayview,2026-08-24,Meridian Medical Supply,MS-1090,20,12.4
+PO881503,3,Bayview,2026-08-24,Meridian Medical Supply,MS-1090,10,12.4
+PO881506,1,Riverside,2026-01-05,Meridian Medical Supply,MS-1010,20,2.15
+PO881506,2,Riverside,2026-01-05,Meridian Medical Supply,MS-1001,50,6.4
+PO881506,3,Riverside,2026-01-05,Meridian Medical Supply,MS-1060,50,71.0
+PO881506,4,Riverside,2026-01-05,Meridian Medical Supply,MS-1020,30,14.2
+PO881508,1,Northshore,2025-11-13,Meridian Medical Supply,MS-1091,100,8.9
+PO881511,1,Pine Hill,2026-06-06,Meridian Medical Supply,MS-1001,100,6.4
+PO881511,2,Pine Hill,2026-06-06,Meridian Medical Supply,MS-1070,80,9.8
+PO881511,3,Pine Hill,2026-06-06,Meridian Medical Supply,MS-1031,80,4.9
+PO881512,1,Bayview,2025-10-13,Meridian Medical Supply,MS-1090,30,12.4
+PO881512,2,Bayview,2025-10-13,Meridian Medical Supply,MS-1001,100,6.4
+PO881512,3,Bayview,2025-10-13,Meridian Medical Supply,MS-1010,50,2.15
+PO881512,4,Bayview,2025-10-13,Meridian Medical Supply,MS-1091,100,8.9
+PO881516,1,Northshore,2026-03-06,Meridian Medical Supply,MS-1031,100,4.9
+PO881516,2,Northshore,2026-03-06,Meridian Medical Supply,MS-1031,80,4.9
+PO881516,3,Northshore,2026-03-06,Meridian Medical Supply,MS-1060,30,71.0
+PO881521,1,Northshore,2026-08-11,Meridian Medical Supply,MS-1020,80,14.2
+PO881521,2,Northshore,2026-08-11,Meridian Medical Supply,MS-1090,100,12.4
+PO881525,1,Riverside,2026-04-24,Meridian Medical Supply,MS-1060,10,71.0
+PO881525,2,Riverside,2026-04-24,Meridian Medical Supply,MS-1091,100,8.9
+PO881525,3,Riverside,2026-04-24,Meridian Medical Supply,MS-1031,80,4.7
+PO881525,4,Riverside,2026-04-24,Meridian Medical Supply,MS-1090,30,12.4
+PO881530,1,Pine Hill,2026-04-20,Meridian Medical Supply,MS-1090,30,12.4
+PO881530,2,Pine Hill,2026-04-20,Meridian Medical Supply,MS-1071,20,33.0
+PO881530,3,Pine Hill,2026-04-20,Meridian Medical Supply,MS-1090,80,12.4
+PO881530,4,Pine Hill,2026-04-20,Meridian Medical Supply,MS-1090,30,12.4
+PO881533,1,Riverside,2026-06-09,Meridian Medical Supply,MS-1041,80,7.2
+PO881533,2,Riverside,2026-06-09,Meridian Medical Supply,MS-1002,30,6.14
+PO881533,3,Riverside,2026-06-09,Meridian Medical Supply,MS-1041,30,7.2
+PO881538,1,Westgate Children's,2026-01-09,Meridian Medical Supply,MS-1040,20,62.0
+PO881540,1,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1070,30,9.8
+PO881540,2,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1030,100,38.5
+PO881542,1,Westgate Children's,2025-12-20,Meridian Medical Supply,MS-1020,100,14.2
+PO881542,2,Westgate Children's,2025-12-20,Meridian Medical Supply,MS-1030,20,38.5
+PO881542,3,Westgate Children's,2025-12-20,Meridian Medical Supply,MS-1030,30,38.5
+PO881543,1,Pine Hill,2025-12-11,Meridian Medical Supply,MS-1081,80,3.1
+PO881543,2,Pine Hill,2025-12-11,Meridian Medical Supply,MS-1061,10,48.0
+PO881543,3,Pine Hill,2025-12-11,Meridian Medical Supply,MS-1030,20,38.5
+PO881543,4,Pine Hill,2025-12-11,Meridian Medical Supply,MS-1010,10,2.15
+PO881547,1,Northshore,2026-07-01,Meridian Medical Supply,MS-1081,80,3.1
+PO881547,2,Northshore,2026-07-01,Meridian Medical Supply,MS-1020,30,13.63
+PO881547,3,Northshore,2026-07-01,Meridian Medical Supply,MS-1020,50,14.2
+PO881547,4,Northshore,2026-07-01,Meridian Medical Supply,MS-1040,100,62.0
+PO881551,1,Riverside,2025-10-17,Meridian Medical Supply,MS-1021,100,11.8
+PO881551,2,Riverside,2025-10-17,Meridian Medical Supply,MS-1041,50,7.2
+PO881553,1,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1040,20,62.0
+PO881553,2,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1061,20,48.0
+PO881558,1,Bayview,2026-03-29,Meridian Medical Supply,MS-1060,30,71.0
+PO881558,2,Bayview,2026-03-29,Meridian Medical Supply,MS-1031,30,4.9
+PO881560,1,Riverside,2025-11-10,Meridian Medical Supply,MS-1050,80,44.0
+PO881560,2,Riverside,2025-11-10,Meridian Medical Supply,MS-1070,30,9.8
+PO881560,3,Riverside,2025-11-10,Meridian Medical Supply,MS-1010,100,2.15
+PO881560,4,Riverside,2025-11-10,Meridian Medical Supply,MS-1091,80,8.9
+PO881563,1,Bayview,2026-07-20,Meridian Medical Supply,MS-1091,20,8.9
+PO881563,2,Bayview,2026-07-20,Meridian Medical Supply,MS-1090,80,12.4
+PO881563,3,Bayview,2026-07-20,Meridian Medical Supply,MS-1080,20,5.6
+PO881567,1,Pine Hill,2026-06-22,Meridian Medical Supply,MS-1031,50,4.9
+PO881567,2,Pine Hill,2026-06-22,Meridian Medical Supply,MS-1090,50,12.4
+PO881567,3,Pine Hill,2026-06-22,Meridian Medical Supply,MS-1041,50,7.2
+PO881567,4,Pine Hill,2026-06-22,Meridian Medical Supply,MS-1071,10,33.0
+PO881571,1,Lakeshore Main,2026-06-18,Meridian Medical Supply,MS-1071,10,33.0
+PO881571,2,Lakeshore Main,2026-06-18,Meridian Medical Supply,MS-1021,50,11.33
+PO881574,1,Pine Hill,2026-06-23,Meridian Medical Supply,MS-1090,100,12.4
+PO881574,2,Pine Hill,2026-06-23,Meridian Medical Supply,MS-1091,80,8.9
+PO881574,3,Pine Hill,2026-06-23,Meridian Medical Supply,MS-1050,50,44.0
+PO881574,4,Pine Hill,2026-06-23,Meridian Medical Supply,MS-1020,20,13.63
+PO881578,1,Lakeshore Main,2026-09-07,Meridian Medical Supply,MS-1071,100,33.0
+PO881578,2,Lakeshore Main,2026-09-07,Meridian Medical Supply,MS-1050,50,44.0
+PO881578,3,Lakeshore Main,2026-09-07,Meridian Medical Supply,MS-1021,100,11.8
+PO881581,1,Westgate Children's,2025-10-29,Meridian Medical Supply,MS-1021,10,11.8
+PO881581,2,Westgate Children's,2025-10-29,Meridian Medical Supply,MS-1010,20,2.15
+PO881581,3,Westgate Children's,2025-10-29,Meridian Medical Supply,MS-1002,30,6.4
+PO881581,4,Westgate Children's,2025-10-29,Meridian Medical Supply,MS-1071,100,33.0
+PO881585,1,Riverside,2026-02-21,Meridian Medical Supply,MS-1061,50,48.0
+PO881585,2,Riverside,2026-02-21,Meridian Medical Supply,MS-1091,20,8.9
+PO881585,3,Riverside,2026-02-21,Meridian Medical Supply,MS-1051,10,29.5
+PO881589,1,Westgate Children's,2026-01-10,Meridian Medical Supply,MS-1081,10,3.1
+PO881589,2,Westgate Children's,2026-01-10,Meridian Medical Supply,MS-1080,50,5.6
+PO881589,3,Westgate Children's,2026-01-10,Meridian Medical Supply,MS-1010,10,2.15
+PO881593,1,Bayview,2025-12-25,Meridian Medical Supply,MS-1080,50,5.6
+PO881593,2,Bayview,2025-12-25,Meridian Medical Supply,MS-1030,30,38.5
+PO881593,3,Bayview,2025-12-25,Meridian Medical Supply,MS-1010,100,2.15
+PO881598,1,Pine Hill,2026-07-22,Meridian Medical Supply,MS-1060,80,71.0
+PO881598,2,Pine Hill,2026-07-22,Meridian Medical Supply,MS-1081,30,3.1
+PO881598,3,Pine Hill,2026-07-22,Meridian Medical Supply,MS-1021,10,11.8
+PO881603,1,Northshore,2026-06-01,Meridian Medical Supply,MS-1050,80,44.0
+PO881603,2,Northshore,2026-06-01,Meridian Medical Supply,MS-1030,50,38.5
+PO881606,1,Bayview,2026-04-10,Meridian Medical Supply,MS-1090,10,12.4
+PO881606,2,Bayview,2026-04-10,Meridian Medical Supply,MS-1091,50,8.9
+PO881606,3,Bayview,2026-04-10,Meridian Medical Supply,MS-1040,10,62.0
+PO881609,1,Bayview,2026-02-20,Meridian Medical Supply,MS-1050,10,44.0
+PO881609,2,Bayview,2026-02-20,Meridian Medical Supply,MS-1041,10,7.2
+PO881609,3,Bayview,2026-02-20,Meridian Medical Supply,MS-1071,20,33.0
+PO881613,1,Northshore,2026-01-15,Meridian Medical Supply,MS-1081,30,3.1
+PO881613,2,Northshore,2026-01-15,Meridian Medical Supply,MS-1040,30,62.0
+PO881615,1,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1071,80,33.0
+PO881615,2,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1061,20,48.0
+PO881615,3,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1030,10,38.5
+PO881615,4,Lakeshore Main,2025-10-07,Meridian Medical Supply,MS-1001,10,6.4
+PO881617,1,Riverside,2025-11-29,Meridian Medical Supply,MS-1030,50,38.5
+PO881617,2,Riverside,2025-11-29,Meridian Medical Supply,MS-1041,30,7.2
+PO881617,3,Riverside,2025-11-29,Meridian Medical Supply,MS-1010,30,2.15
+PO881617,4,Riverside,2025-11-29,Meridian Medical Supply,MS-1040,100,62.0
+PO881619,1,Lakeshore Main,2025-10-08,Meridian Medical Supply,MS-1040,80,62.0
+PO881623,1,Westgate Children's,2025-12-12,Meridian Medical Supply,MS-1010,20,2.15
+PO881623,2,Westgate Children's,2025-12-12,Meridian Medical Supply,MS-1050,20,44.0
+PO881623,3,Westgate Children's,2025-12-12,Meridian Medical Supply,MS-1041,50,7.2
+PO881624,1,Bayview,2026-07-25,Meridian Medical Supply,MS-1061,80,48.0
+PO881624,2,Bayview,2026-07-25,Meridian Medical Supply,MS-1041,100,7.2
+PO881624,3,Bayview,2026-07-25,Meridian Medical Supply,MS-1070,80,9.8
+PO881629,1,Northshore,2025-12-08,Meridian Medical Supply,MS-1060,100,71.0
+PO881629,2,Northshore,2025-12-08,Meridian Medical Supply,MS-1070,80,9.8
+PO881629,3,Northshore,2025-12-08,Meridian Medical Supply,MS-1020,20,14.2
+PO881634,1,Westgate Children's,2026-08-10,Meridian Medical Supply,MS-1051,20,29.5
+PO881635,1,Westgate Children's,2026-01-09,Meridian Medical Supply,MS-1031,30,4.9
+PO881635,2,Westgate Children's,2026-01-09,Meridian Medical Supply,MS-1051,50,29.5
+PO881635,3,Westgate Children's,2026-01-09,Meridian Medical Supply,MS-1061,30,48.0
+PO881637,1,Riverside,2026-09-15,Meridian Medical Supply,MS-1091,10,8.9
+PO881637,2,Riverside,2026-09-15,Meridian Medical Supply,MS-1020,10,14.2
+PO881637,3,Riverside,2026-09-15,Meridian Medical Supply,MS-1051,10,29.5
+PO881637,4,Riverside,2026-09-15,Meridian Medical Supply,MS-1001,10,6.4
+PO881641,1,Pine Hill,2025-10-23,Meridian Medical Supply,MS-1002,10,6.4
+PO881645,1,Westgate Children's,2026-08-04,Meridian Medical Supply,MS-1020,30,13.63
+PO881650,1,Riverside,2026-06-14,Meridian Medical Supply,MS-1071,10,33.0
+PO881650,2,Riverside,2026-06-14,Meridian Medical Supply,MS-1061,10,48.0
+PO881650,3,Riverside,2026-06-14,Meridian Medical Supply,MS-1071,10,33.0
+PO881654,1,Lakeshore Main,2025-10-21,Meridian Medical Supply,MS-1020,50,14.2
+PO881654,2,Lakeshore Main,2025-10-21,Meridian Medical Supply,MS-1060,80,71.0
+PO881654,3,Lakeshore Main,2025-10-21,Meridian Medical Supply,MS-1011,10,41.0
+PO881654,4,Lakeshore Main,2025-10-21,Meridian Medical Supply,MS-1060,100,71.0
+PO881657,1,Northshore,2026-05-07,Meridian Medical Supply,MS-1061,50,48.0
+PO881657,2,Northshore,2026-05-07,Meridian Medical Supply,MS-1001,20,6.14
+PO881657,3,Northshore,2026-05-07,Meridian Medical Supply,MS-1051,100,29.5
+PO881660,1,Pine Hill,2026-06-06,Meridian Medical Supply,MS-1031,50,4.7
+PO881660,2,Pine Hill,2026-06-06,Meridian Medical Supply,MS-1091,20,8.9
+PO881664,1,Northshore,2026-08-14,Meridian Medical Supply,MS-1060,20,71.0
+PO881664,2,Northshore,2026-08-14,Meridian Medical Supply,MS-1010,10,2.06
+PO881664,3,Northshore,2026-08-14,Meridian Medical Supply,MS-1040,80,62.0
+PO881668,1,Bayview,2026-05-02,Meridian Medical Supply,MS-1011,100,41.0
+PO881668,2,Bayview,2026-05-02,Meridian Medical Supply,MS-1011,30,41.0
+PO881668,3,Bayview,2026-05-02,Meridian Medical Supply,MS-1081,10,3.1
+PO881673,1,Pine Hill,2026-07-28,Meridian Medical Supply,MS-1001,50,6.4
+PO881675,1,Northshore,2026-04-25,Meridian Medical Supply,MS-1041,50,7.2
+PO881675,2,Northshore,2026-04-25,Meridian Medical Supply,MS-1091,80,8.9
+PO881675,3,Northshore,2026-04-25,Meridian Medical Supply,MS-1051,30,29.5
+PO881676,1,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1040,20,62.0
+PO881676,2,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1030,20,38.5
+PO881680,1,Riverside,2026-03-13,Meridian Medical Supply,MS-1060,100,71.0
+PO881680,2,Riverside,2026-03-13,Meridian Medical Supply,MS-1090,100,12.4
+PO881680,3,Riverside,2026-03-13,Meridian Medical Supply,MS-1040,30,62.0
+PO881680,4,Riverside,2026-03-13,Meridian Medical Supply,MS-1010,80,2.15
+PO881682,1,Westgate Children's,2026-09-02,Meridian Medical Supply,MS-1061,100,48.0
+PO881682,2,Westgate Children's,2026-09-02,Meridian Medical Supply,MS-1041,80,7.2
+PO881682,3,Westgate Children's,2026-09-02,Meridian Medical Supply,MS-1002,50,6.14
+PO881684,1,Riverside,2026-05-25,Meridian Medical Supply,MS-1001,30,6.14
+PO881684,2,Riverside,2026-05-25,Meridian Medical Supply,MS-1091,10,8.9
+PO881684,3,Riverside,2026-05-25,Meridian Medical Supply,MS-1011,50,39.36
+PO881687,1,Lakeshore Main,2026-05-19,Meridian Medical Supply,MS-1090,100,12.4
+PO881687,2,Lakeshore Main,2026-05-19,Meridian Medical Supply,MS-1021,50,11.33
+PO881687,3,Lakeshore Main,2026-05-19,Meridian Medical Supply,MS-1061,30,48.0
+PO881689,1,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1070,30,9.8
+PO881689,2,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1031,100,4.7
+PO881689,3,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1020,100,13.63
+PO881689,4,Lakeshore Main,2026-06-27,Meridian Medical Supply,MS-1030,30,38.5
+PO881694,1,Northshore,2026-04-27,Meridian Medical Supply,MS-1080,20,5.6
+PO881694,2,Northshore,2026-04-27,Meridian Medical Supply,MS-1090,100,12.4
+PO881697,1,Lakeshore Main,2025-10-18,Meridian Medical Supply,MS-1031,50,4.9
+PO881697,2,Lakeshore Main,2025-10-18,Meridian Medical Supply,MS-1071,50,33.0
+PO881697,3,Lakeshore Main,2025-10-18,Meridian Medical Supply,MS-1090,100,12.4
+PO881697,4,Lakeshore Main,2025-10-18,Meridian Medical Supply,MS-1041,100,7.2
+PO881698,1,Pine Hill,2026-02-13,Meridian Medical Supply,MS-1040,30,62.0
+PO881698,2,Pine Hill,2026-02-13,Meridian Medical Supply,MS-1091,30,8.9
+PO881698,3,Pine Hill,2026-02-13,Meridian Medical Supply,MS-1040,50,62.0
+PO881699,1,Northshore,2026-04-11,Meridian Medical Supply,MS-1060,20,71.0
+PO881699,2,Northshore,2026-04-11,Meridian Medical Supply,MS-1080,100,5.6
+PO881699,3,Northshore,2026-04-11,Meridian Medical Supply,MS-1020,30,14.2
+PO881699,4,Northshore,2026-04-11,Meridian Medical Supply,MS-1080,30,5.6
+PO881702,1,Pine Hill,2026-08-15,Meridian Medical Supply,MS-1061,100,48.0
+PO881702,2,Pine Hill,2026-08-15,Meridian Medical Supply,MS-1011,30,39.36
+PO881702,3,Pine Hill,2026-08-15,Meridian Medical Supply,MS-1041,80,7.2
+PO881702,4,Pine Hill,2026-08-15,Meridian Medical Supply,MS-1020,20,13.63
+PO881707,1,Lakeshore Main,2026-03-23,Meridian Medical Supply,MS-1001,20,6.4
+PO881707,2,Lakeshore Main,2026-03-23,Meridian Medical Supply,MS-1021,30,11.8
+PO881710,1,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1040,50,62.0
+PO881710,2,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1060,10,71.0
+PO881710,3,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1080,30,5.6
+PO881710,4,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1041,20,7.2
+PO881712,1,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1091,50,8.9
+PO881712,2,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1040,20,62.0
+PO881712,3,Westgate Children's,2026-07-07,Meridian Medical Supply,MS-1010,10,2.15
+PO881715,1,Pine Hill,2026-09-03,Meridian Medical Supply,MS-1031,50,4.7
+PO881715,2,Pine Hill,2026-09-03,Meridian Medical Supply,MS-1061,10,48.0
+PO881715,3,Pine Hill,2026-09-03,Meridian Medical Supply,MS-1031,50,4.7
+PO881717,1,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1001,20,6.4
+PO881717,2,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1061,10,48.0
+PO881717,3,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1041,80,7.2
+PO881720,1,Bayview,2026-07-01,Meridian Medical Supply,MS-1020,30,13.63
+PO881720,2,Bayview,2026-07-01,Meridian Medical Supply,MS-1050,10,44.0
+PO881720,3,Bayview,2026-07-01,Meridian Medical Supply,MS-1002,10,6.14
+PO881720,4,Bayview,2026-07-01,Meridian Medical Supply,MS-1080,30,5.6
+PO881724,1,Pine Hill,2026-04-17,Meridian Medical Supply,MS-1010,20,2.15
+PO881725,1,Westgate Children's,2025-11-21,Meridian Medical Supply,MS-1071,100,33.0
+PO881725,2,Westgate Children's,2025-11-21,Meridian Medical Supply,MS-1030,50,38.5
+PO881725,3,Westgate Children's,2025-11-21,Meridian Medical Supply,MS-1061,10,48.0
+PO881729,1,Northshore,2026-07-11,Meridian Medical Supply,MS-1002,10,6.14
+PO881729,2,Northshore,2026-07-11,Meridian Medical Supply,MS-1041,50,7.2
+PO881730,1,Westgate Children's,2026-05-02,Meridian Medical Supply,MS-1040,30,62.0
+PO881730,2,Westgate Children's,2026-05-02,Meridian Medical Supply,MS-1071,80,33.0
+PO881730,3,Westgate Children's,2026-05-02,Meridian Medical Supply,MS-1030,80,38.5
+PO881733,1,Westgate Children's,2025-10-22,Meridian Medical Supply,MS-1070,50,9.8
+PO881733,2,Westgate Children's,2025-10-22,Meridian Medical Supply,MS-1021,20,11.8
+PO881733,3,Westgate Children's,2025-10-22,Meridian Medical Supply,MS-1011,50,41.0
+PO881736,1,Bayview,2026-01-28,Meridian Medical Supply,MS-1040,100,62.0
+PO881736,2,Bayview,2026-01-28,Meridian Medical Supply,MS-1041,100,7.2
+PO881736,3,Bayview,2026-01-28,Meridian Medical Supply,MS-1030,10,38.5
+PO881738,1,Bayview,2025-12-03,Meridian Medical Supply,MS-1010,20,2.15
+PO881738,2,Bayview,2025-12-03,Meridian Medical Supply,MS-1010,80,2.15
+PO881739,1,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1061,10,48.0
+PO881739,2,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1031,20,4.9
+PO881739,3,Pine Hill,2026-04-19,Meridian Medical Supply,MS-1070,20,9.8
+PO881742,1,Northshore,2025-12-04,Meridian Medical Supply,MS-1020,80,14.2
+PO881742,2,Northshore,2025-12-04,Meridian Medical Supply,MS-1091,80,8.9
+PO881742,3,Northshore,2025-12-04,Meridian Medical Supply,MS-1030,100,38.5
+PO881747,1,Bayview,2025-11-09,Meridian Medical Supply,MS-1021,50,11.8
+PO881747,2,Bayview,2025-11-09,Meridian Medical Supply,MS-1021,30,11.8
+PO881747,3,Bayview,2025-11-09,Meridian Medical Supply,MS-1011,80,41.0
+PO881747,4,Bayview,2025-11-09,Meridian Medical Supply,MS-1002,10,6.4
+PO881748,1,Northshore,2025-10-27,Meridian Medical Supply,MS-1002,30,6.4
+PO881748,2,Northshore,2025-10-27,Meridian Medical Supply,MS-1080,50,5.6
+PO881748,3,Northshore,2025-10-27,Meridian Medical Supply,MS-1050,100,44.0
+PO881748,4,Northshore,2025-10-27,Meridian Medical Supply,MS-1010,30,2.15
+PO881749,1,Westgate Children's,2026-04-29,Meridian Medical Supply,MS-1031,50,4.9
+PO881749,2,Westgate Children's,2026-04-29,Meridian Medical Supply,MS-1061,50,48.0
+PO881749,3,Westgate Children's,2026-04-29,Meridian Medical Supply,MS-1091,80,8.9
+PO881749,4,Westgate Children's,2026-04-29,Meridian Medical Supply,MS-1041,10,7.2
+PO881751,1,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1080,50,5.6
+PO881751,2,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1031,30,4.7
+PO881751,3,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1002,20,6.4
+PO881751,4,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1031,80,4.9
+PO881752,1,Riverside,2026-07-31,Meridian Medical Supply,MS-1050,50,44.0
+PO881757,1,Riverside,2026-02-15,Meridian Medical Supply,MS-1090,100,12.4
+PO881758,1,Westgate Children's,2026-05-03,Meridian Medical Supply,MS-1001,20,6.14
+PO881758,2,Westgate Children's,2026-05-03,Meridian Medical Supply,MS-1071,10,33.0
+PO881758,3,Westgate Children's,2026-05-03,Meridian Medical Supply,MS-1021,100,11.8
+PO881758,4,Westgate Children's,2026-05-03,Meridian Medical Supply,MS-1010,10,2.15
+PO881762,1,Lakeshore Main,2025-10-09,Meridian Medical Supply,MS-1051,30,29.5
+PO881762,2,Lakeshore Main,2025-10-09,Meridian Medical Supply,MS-1070,50,9.8
+PO881762,3,Lakeshore Main,2025-10-09,Meridian Medical Supply,MS-1090,80,12.4
+PO881765,1,Pine Hill,2026-05-29,Meridian Medical Supply,MS-1001,30,6.4
+PO881765,2,Pine Hill,2026-05-29,Meridian Medical Supply,MS-1021,10,11.33
+PO881768,1,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1020,30,14.2
+PO881769,1,Westgate Children's,2025-11-17,Meridian Medical Supply,MS-1070,10,9.8
+PO881771,1,Westgate Children's,2026-06-20,Meridian Medical Supply,MS-1041,50,7.2
+PO881775,1,Riverside,2026-04-16,Meridian Medical Supply,MS-1070,80,9.8
+PO881776,1,Northshore,2026-08-05,Meridian Medical Supply,MS-1041,10,7.2
+PO881776,2,Northshore,2026-08-05,Meridian Medical Supply,MS-1010,10,2.06
+PO881781,1,Lakeshore Main,2025-10-23,Meridian Medical Supply,MS-1080,10,5.6
+PO881781,2,Lakeshore Main,2025-10-23,Meridian Medical Supply,MS-1050,100,44.0
+PO881784,1,Northshore,2026-07-09,Meridian Medical Supply,MS-1051,10,29.5
+PO881784,2,Northshore,2026-07-09,Meridian Medical Supply,MS-1011,10,39.36
+PO881787,1,Riverside,2026-07-07,Meridian Medical Supply,MS-1081,100,3.1
+PO881787,2,Riverside,2026-07-07,Meridian Medical Supply,MS-1061,20,48.0
+PO881789,1,Riverside,2025-10-02,Meridian Medical Supply,MS-1020,10,14.2
+PO881789,2,Riverside,2025-10-02,Meridian Medical Supply,MS-1002,10,6.4
+PO881794,1,Riverside,2025-12-02,Meridian Medical Supply,MS-1041,30,7.2
+PO881794,2,Riverside,2025-12-02,Meridian Medical Supply,MS-1081,80,3.1
+PO881795,1,Westgate Children's,2026-06-24,Meridian Medical Supply,MS-1080,20,5.6
+PO881799,1,Northshore,2025-12-15,Meridian Medical Supply,MS-1060,30,71.0
+PO881804,1,Pine Hill,2026-01-21,Meridian Medical Supply,MS-1081,100,3.1
+PO881804,2,Pine Hill,2026-01-21,Meridian Medical Supply,MS-1050,20,44.0
+PO881806,1,Riverside,2026-02-20,Meridian Medical Supply,MS-1031,30,4.9
+PO881806,2,Riverside,2026-02-20,Meridian Medical Supply,MS-1040,50,62.0
+PO881806,3,Riverside,2026-02-20,Meridian Medical Supply,MS-1091,20,8.9
+PO881810,1,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1031,20,4.9
+PO881810,2,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1090,30,12.4
+PO881810,3,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1011,100,41.0
+PO881810,4,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1090,50,12.4
+PO881812,1,Bayview,2025-12-08,Meridian Medical Supply,MS-1090,100,12.4
+PO881812,2,Bayview,2025-12-08,Meridian Medical Supply,MS-1020,30,14.2
+PO881812,3,Bayview,2025-12-08,Meridian Medical Supply,MS-1071,20,33.0
+PO881813,1,Lakeshore Main,2026-06-06,Meridian Medical Supply,MS-1080,30,5.6
+PO881814,1,Lakeshore Main,2026-02-24,Meridian Medical Supply,MS-1051,30,29.5
+PO881814,2,Lakeshore Main,2026-02-24,Meridian Medical Supply,MS-1041,20,7.2
+PO881814,3,Lakeshore Main,2026-02-24,Meridian Medical Supply,MS-1040,80,62.0
+PO881814,4,Lakeshore Main,2026-02-24,Meridian Medical Supply,MS-1091,20,8.9
+PO881815,1,Bayview,2025-12-02,Meridian Medical Supply,MS-1060,20,71.0
+PO881815,2,Bayview,2025-12-02,Meridian Medical Supply,MS-1021,30,11.8
+PO881815,3,Bayview,2025-12-02,Meridian Medical Supply,MS-1090,50,12.4
+PO881815,4,Bayview,2025-12-02,Meridian Medical Supply,MS-1031,20,4.9
+PO881818,1,Pine Hill,2026-04-27,Meridian Medical Supply,MS-1080,10,5.6
+PO881818,2,Pine Hill,2026-04-27,Meridian Medical Supply,MS-1051,50,29.5
+PO881818,3,Pine Hill,2026-04-27,Meridian Medical Supply,MS-1061,100,48.0
+PO881818,4,Pine Hill,2026-04-27,Meridian Medical Supply,MS-1091,80,8.9
+PO881820,1,Lakeshore Main,2026-02-13,Meridian Medical Supply,MS-1002,50,6.4
+PO881820,2,Lakeshore Main,2026-02-13,Meridian Medical Supply,MS-1002,50,6.4
+PO881820,3,Lakeshore Main,2026-02-13,Meridian Medical Supply,MS-1030,20,38.5
+PO881825,1,Riverside,2026-03-02,Meridian Medical Supply,MS-1031,10,4.9
+PO881825,2,Riverside,2026-03-02,Meridian Medical Supply,MS-1081,10,3.1
+PO881825,3,Riverside,2026-03-02,Meridian Medical Supply,MS-1061,30,48.0
+PO881827,1,Northshore,2025-10-30,Meridian Medical Supply,MS-1001,100,6.4
+PO881827,2,Northshore,2025-10-30,Meridian Medical Supply,MS-1081,50,3.1
+PO881827,3,Northshore,2025-10-30,Meridian Medical Supply,MS-1002,10,6.4
+PO881827,4,Northshore,2025-10-30,Meridian Medical Supply,MS-1050,30,44.0
+PO881830,1,Pine Hill,2025-10-10,Meridian Medical Supply,MS-1002,20,6.4
+PO881830,2,Pine Hill,2025-10-10,Meridian Medical Supply,MS-1090,30,12.4
+PO881830,3,Pine Hill,2025-10-10,Meridian Medical Supply,MS-1021,10,11.8
+PO881831,1,Riverside,2026-02-11,Meridian Medical Supply,MS-1071,100,33.0
+PO881831,2,Riverside,2026-02-11,Meridian Medical Supply,MS-1041,80,7.2
+PO881831,3,Riverside,2026-02-11,Meridian Medical Supply,MS-1040,80,62.0
+PO881834,1,Pine Hill,2026-07-07,Meridian Medical Supply,MS-1002,20,6.14
+PO881834,2,Pine Hill,2026-07-07,Meridian Medical Supply,MS-1030,10,38.5
+PO881835,1,Westgate Children's,2026-03-28,Meridian Medical Supply,MS-1090,50,12.4
+PO881837,1,Lakeshore Main,2026-07-17,Meridian Medical Supply,MS-1070,30,9.8
+PO881840,1,Bayview,2026-03-21,Meridian Medical Supply,MS-1011,20,41.0
+PO881841,1,Pine Hill,2026-08-13,Meridian Medical Supply,MS-1051,50,29.5
+PO881841,2,Pine Hill,2026-08-13,Meridian Medical Supply,MS-1011,50,41.0
+PO881844,1,Lakeshore Main,2026-06-03,Meridian Medical Supply,MS-1021,30,11.8
+PO881844,2,Lakeshore Main,2026-06-03,Meridian Medical Supply,MS-1011,80,39.36
+PO881844,3,Lakeshore Main,2026-06-03,Meridian Medical Supply,MS-1031,10,4.9
+PO881846,1,Northshore,2026-07-08,Meridian Medical Supply,MS-1051,80,29.5
+PO881846,2,Northshore,2026-07-08,Meridian Medical Supply,MS-1080,30,5.6
+PO881846,3,Northshore,2026-07-08,Meridian Medical Supply,MS-1061,20,48.0
+PO881849,1,Northshore,2026-08-15,Meridian Medical Supply,MS-1041,30,7.2
+PO881849,2,Northshore,2026-08-15,Meridian Medical Supply,MS-1081,20,3.1
+PO881849,3,Northshore,2026-08-15,Meridian Medical Supply,MS-1040,100,62.0
+PO881849,4,Northshore,2026-08-15,Meridian Medical Supply,MS-1041,100,7.2
+PO881853,1,Lakeshore Main,2026-06-13,Meridian Medical Supply,MS-1041,30,7.2
+PO881853,2,Lakeshore Main,2026-06-13,Meridian Medical Supply,MS-1081,50,3.1
+PO881853,3,Lakeshore Main,2026-06-13,Meridian Medical Supply,MS-1060,100,71.0
+PO881853,4,Lakeshore Main,2026-06-13,Meridian Medical Supply,MS-1002,30,6.14
+PO881854,1,Westgate Children's,2025-12-30,Meridian Medical Supply,MS-1002,50,6.4
+PO881858,1,Bayview,2026-04-12,Meridian Medical Supply,MS-1011,10,41.0
+PO881859,1,Northshore,2025-10-21,Meridian Medical Supply,MS-1020,10,14.2
+PO881864,1,Pine Hill,2026-09-04,Meridian Medical Supply,MS-1061,80,48.0
+PO881864,2,Pine Hill,2026-09-04,Meridian Medical Supply,MS-1020,20,14.2
+PO881867,1,Bayview,2026-01-09,Meridian Medical Supply,MS-1080,50,5.6
+PO881867,2,Bayview,2026-01-09,Meridian Medical Supply,MS-1060,20,71.0
+PO881871,1,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1011,100,41.0
+PO881871,2,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1030,50,36.96
+PO881871,3,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1030,80,38.5
+PO881871,4,Pine Hill,2026-06-02,Meridian Medical Supply,MS-1060,10,71.0
+PO881872,1,Bayview,2026-02-16,Meridian Medical Supply,MS-1050,20,44.0
+PO881872,2,Bayview,2026-02-16,Meridian Medical Supply,MS-1040,100,62.0
+PO881872,3,Bayview,2026-02-16,Meridian Medical Supply,MS-1090,10,12.4
+PO881872,4,Bayview,2026-02-16,Meridian Medical Supply,MS-1070,20,9.8
+PO881874,1,Westgate Children's,2025-12-28,Meridian Medical Supply,MS-1020,80,14.2
+PO881874,2,Westgate Children's,2025-12-28,Meridian Medical Supply,MS-1090,80,12.4
+PO881874,3,Westgate Children's,2025-12-28,Meridian Medical Supply,MS-1040,20,62.0
+PO881874,4,Westgate Children's,2025-12-28,Meridian Medical Supply,MS-1031,50,4.9
+PO881879,1,Northshore,2026-03-16,Meridian Medical Supply,MS-1021,20,11.8
+PO881879,2,Northshore,2026-03-16,Meridian Medical Supply,MS-1070,20,9.8
+PO881879,3,Northshore,2026-03-16,Meridian Medical Supply,MS-1010,30,2.15
+PO881879,4,Northshore,2026-03-16,Meridian Medical Supply,MS-1021,20,11.8
+PO881882,1,Lakeshore Main,2026-07-26,Meridian Medical Supply,MS-1020,30,14.2
+PO881886,1,Northshore,2025-10-25,Meridian Medical Supply,MS-1080,30,5.6
+PO881886,2,Northshore,2025-10-25,Meridian Medical Supply,MS-1001,50,6.4
+PO881891,1,Riverside,2025-11-03,Meridian Medical Supply,MS-1001,10,6.4
+PO881891,2,Riverside,2025-11-03,Meridian Medical Supply,MS-1070,100,9.8
+PO881894,1,Pine Hill,2026-09-05,Meridian Medical Supply,MS-1051,80,29.5
+PO881894,2,Pine Hill,2026-09-05,Meridian Medical Supply,MS-1020,50,14.2
+PO881894,3,Pine Hill,2026-09-05,Meridian Medical Supply,MS-1061,80,48.0
+PO881894,4,Pine Hill,2026-09-05,Meridian Medical Supply,MS-1081,30,3.1
+PO881898,1,Northshore,2025-10-17,Meridian Medical Supply,MS-1081,80,3.1
+PO881901,1,Westgate Children's,2026-07-02,Meridian Medical Supply,MS-1081,30,3.1
+PO881901,2,Westgate Children's,2026-07-02,Meridian Medical Supply,MS-1070,50,9.8
+PO881901,3,Westgate Children's,2026-07-02,Meridian Medical Supply,MS-1030,30,38.5
+PO881901,4,Westgate Children's,2026-07-02,Meridian Medical Supply,MS-1020,80,14.2
+PO881905,1,Riverside,2026-03-15,Meridian Medical Supply,MS-1010,80,2.15
+PO881905,2,Riverside,2026-03-15,Meridian Medical Supply,MS-1021,100,11.8
+PO881905,3,Riverside,2026-03-15,Meridian Medical Supply,MS-1071,100,33.0
+PO881905,4,Riverside,2026-03-15,Meridian Medical Supply,MS-1011,30,41.0
+PO881909,1,Bayview,2025-12-12,Meridian Medical Supply,MS-1051,20,29.5
+PO881909,2,Bayview,2025-12-12,Meridian Medical Supply,MS-1091,50,8.9
+PO881909,3,Bayview,2025-12-12,Meridian Medical Supply,MS-1002,80,6.4
+PO881911,1,Lakeshore Main,2026-02-18,Meridian Medical Supply,MS-1030,10,38.5
+PO881916,1,Riverside,2026-02-17,Meridian Medical Supply,MS-1020,50,14.2
+PO881916,2,Riverside,2026-02-17,Meridian Medical Supply,MS-1080,10,5.6
+PO881919,1,Riverside,2026-04-04,Meridian Medical Supply,MS-1051,20,29.5
+PO881919,2,Riverside,2026-04-04,Meridian Medical Supply,MS-1020,50,14.2
+PO881919,3,Riverside,2026-04-04,Meridian Medical Supply,MS-1001,80,6.4
+PO881919,4,Riverside,2026-04-04,Meridian Medical Supply,MS-1071,80,33.0
+PO881921,1,Riverside,2026-01-18,Meridian Medical Supply,MS-1060,10,71.0
+PO881921,2,Riverside,2026-01-18,Meridian Medical Supply,MS-1030,50,38.5
+PO881921,3,Riverside,2026-01-18,Meridian Medical Supply,MS-1040,50,62.0
+PO881921,4,Riverside,2026-01-18,Meridian Medical Supply,MS-1091,50,8.9
+PO881925,1,Westgate Children's,2026-05-23,Meridian Medical Supply,MS-1041,50,7.2
+PO881927,1,Northshore,2026-04-18,Meridian Medical Supply,MS-1080,50,5.6
+PO881927,2,Northshore,2026-04-18,Meridian Medical Supply,MS-1071,10,33.0
+PO881929,1,Northshore,2026-03-30,Meridian Medical Supply,MS-1011,30,41.0
+PO881932,1,Riverside,2025-11-12,Meridian Medical Supply,MS-1011,20,41.0
+PO881932,2,Riverside,2025-11-12,Meridian Medical Supply,MS-1090,10,12.4
+PO881936,1,Bayview,2026-07-01,Meridian Medical Supply,MS-1051,80,29.5
+PO881936,2,Bayview,2026-07-01,Meridian Medical Supply,MS-1040,10,62.0
+PO881936,3,Bayview,2026-07-01,Meridian Medical Supply,MS-1041,80,7.2
+PO881938,1,Pine Hill,2025-11-11,Meridian Medical Supply,MS-1081,80,3.1
+PO881938,2,Pine Hill,2025-11-11,Meridian Medical Supply,MS-1091,50,8.9
+PO881938,3,Pine Hill,2025-11-11,Meridian Medical Supply,MS-1020,10,14.2
+PO881940,1,Bayview,2026-04-19,Meridian Medical Supply,MS-1060,10,71.0
+PO881941,1,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1061,20,48.0
+PO881941,2,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1071,10,33.0
+PO881941,3,Pine Hill,2026-08-30,Meridian Medical Supply,MS-1031,10,4.7
+PO881944,1,Pine Hill,2026-06-16,Meridian Medical Supply,MS-1060,10,71.0
+PO881944,2,Pine Hill,2026-06-16,Meridian Medical Supply,MS-1001,50,6.4
+PO881946,1,Bayview,2026-06-01,Meridian Medical Supply,MS-1031,30,4.7
+PO881946,2,Bayview,2026-06-01,Meridian Medical Supply,MS-1061,50,48.0
+PO881946,3,Bayview,2026-06-01,Meridian Medical Supply,MS-1030,10,36.96
+PO881950,1,Northshore,2026-02-22,Meridian Medical Supply,MS-1091,100,8.9
+PO881950,2,Northshore,2026-02-22,Meridian Medical Supply,MS-1091,100,8.9
+PO881951,1,Pine Hill,2026-01-12,Meridian Medical Supply,MS-1010,20,2.15
+PO881951,2,Pine Hill,2026-01-12,Meridian Medical Supply,MS-1001,100,6.4
+PO881951,3,Pine Hill,2026-01-12,Meridian Medical Supply,MS-1090,30,12.4
+PO881951,4,Pine Hill,2026-01-12,Meridian Medical Supply,MS-1081,100,3.1
+PO881955,1,Northshore,2026-07-06,Meridian Medical Supply,MS-1040,50,62.0
+PO881955,2,Northshore,2026-07-06,Meridian Medical Supply,MS-1051,10,29.5
+PO881955,3,Northshore,2026-07-06,Meridian Medical Supply,MS-1040,50,62.0
+PO881956,1,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1091,100,8.9
+PO881956,2,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1060,100,71.0
+PO881956,3,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1051,10,29.5
+PO881956,4,Lakeshore Main,2026-05-29,Meridian Medical Supply,MS-1021,20,11.33
+PO881958,1,Riverside,2025-12-05,Meridian Medical Supply,MS-1071,100,33.0
+PO881958,2,Riverside,2025-12-05,Meridian Medical Supply,MS-1031,100,4.9
+PO881960,1,Westgate Children's,2026-06-02,Meridian Medical Supply,MS-1051,80,29.5
+PO881960,2,Westgate Children's,2026-06-02,Meridian Medical Supply,MS-1081,30,3.1
+PO881964,1,Lakeshore Main,2026-05-15,Meridian Medical Supply,MS-1061,100,48.0
+PO881967,1,Riverside,2026-05-15,Meridian Medical Supply,MS-1031,30,4.9
+PO881967,2,Riverside,2026-05-15,Meridian Medical Supply,MS-1021,20,11.8
+PO881972,1,Pine Hill,2026-05-25,Meridian Medical Supply,MS-1091,100,8.9
+PO881972,2,Pine Hill,2026-05-25,Meridian Medical Supply,MS-1011,20,39.36
+PO881972,3,Pine Hill,2026-05-25,Meridian Medical Supply,MS-1080,20,5.6
+PO881972,4,Pine Hill,2026-05-25,Meridian Medical Supply,MS-1030,30,36.96
+PO881977,1,Lakeshore Main,2026-08-26,Meridian Medical Supply,MS-1031,80,4.9
+PO881977,2,Lakeshore Main,2026-08-26,Meridian Medical Supply,MS-1021,80,11.8
+PO881977,3,Lakeshore Main,2026-08-26,Meridian Medical Supply,MS-1051,80,29.5
+PO881981,1,Riverside,2026-07-10,Meridian Medical Supply,MS-1090,20,12.4
+PO881986,1,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1051,100,29.5
+PO881986,2,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1080,30,5.6
+PO881986,3,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1090,80,12.4
+PO881986,4,Lakeshore Main,2026-04-22,Meridian Medical Supply,MS-1030,10,38.5
+PO881988,1,Riverside,2025-11-04,Meridian Medical Supply,MS-1061,10,48.0
+PO881988,2,Riverside,2025-11-04,Meridian Medical Supply,MS-1020,100,14.2
+PO881988,3,Riverside,2025-11-04,Meridian Medical Supply,MS-1081,20,3.1
+PO881992,1,Bayview,2026-02-19,Meridian Medical Supply,MS-1051,80,29.5
+PO881993,1,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1070,80,9.8
+PO881993,2,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1031,20,4.9
+PO881993,3,Westgate Children's,2025-10-03,Meridian Medical Supply,MS-1061,30,48.0
+PO881995,1,Riverside,2026-06-21,Meridian Medical Supply,MS-1050,80,44.0
+PO881997,1,Pine Hill,2026-05-17,Meridian Medical Supply,MS-1050,80,44.0
+PO881997,2,Pine Hill,2026-05-17,Meridian Medical Supply,MS-1030,50,36.96
+PO881999,1,Bayview,2026-08-21,Meridian Medical Supply,MS-1011,100,39.36
+PO881999,2,Bayview,2026-08-21,Meridian Medical Supply,MS-1031,20,4.9
+PO881999,3,Bayview,2026-08-21,Meridian Medical Supply,MS-1071,50,33.0
+PO882000,1,Bayview,2026-04-14,Meridian Medical Supply,MS-1081,10,3.1
+PO882000,2,Bayview,2026-04-14,Meridian Medical Supply,MS-1090,20,12.4
+PO882000,3,Bayview,2026-04-14,Meridian Medical Supply,MS-1060,50,71.0
+PO882001,1,Westgate Children's,2026-08-03,Meridian Medical Supply,MS-1021,30,11.33
+PO882001,2,Westgate Children's,2026-08-03,Meridian Medical Supply,MS-1040,100,62.0
+PO882001,3,Westgate Children's,2026-08-03,Meridian Medical Supply,MS-1030,30,36.96
+PO882001,4,Westgate Children's,2026-08-03,Meridian Medical Supply,MS-1090,10,12.4
+PO882006,1,Lakeshore Main,2026-04-10,Meridian Medical Supply,MS-1071,100,33.0
+PO882007,1,Westgate Children's,2025-12-31,Meridian Medical Supply,MS-1001,50,6.4
+PO882007,2,Westgate Children's,2025-12-31,Meridian Medical Supply,MS-1090,20,12.4
+PO882008,1,Lakeshore Main,2025-12-12,Meridian Medical Supply,MS-1081,80,3.1
+PO882011,1,Lakeshore Main,2026-03-07,Meridian Medical Supply,MS-1020,30,14.2
+PO882011,2,Lakeshore Main,2026-03-07,Meridian Medical Supply,MS-1030,50,38.5
+PO882011,3,Lakeshore Main,2026-03-07,Meridian Medical Supply,MS-1090,80,12.4
+PO882012,1,Westgate Children's,2026-02-28,Meridian Medical Supply,MS-1050,10,44.0
+PO882012,2,Westgate Children's,2026-02-28,Meridian Medical Supply,MS-1041,20,7.2
+PO882012,3,Westgate Children's,2026-02-28,Meridian Medical Supply,MS-1061,10,48.0
+PO882012,4,Westgate Children's,2026-02-28,Meridian Medical Supply,MS-1030,10,38.5
+PO882017,1,Northshore,2026-05-15,Meridian Medical Supply,MS-1081,20,3.1
+PO882017,2,Northshore,2026-05-15,Meridian Medical Supply,MS-1001,10,6.4
+PO882017,3,Northshore,2026-05-15,Meridian Medical Supply,MS-1071,10,33.0
+PO882020,1,Westgate Children's,2026-05-11,Meridian Medical Supply,MS-1040,30,62.0
+PO882020,2,Westgate Children's,2026-05-11,Meridian Medical Supply,MS-1071,20,33.0
+PO882025,1,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1030,20,36.96
+PO882025,2,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1020,30,13.63
+PO882025,3,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1031,80,4.9
+PO882025,4,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1070,50,9.8
+PO882028,1,Northshore,2026-02-16,Meridian Medical Supply,MS-1011,30,41.0
+PO882031,1,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1060,20,71.0
+PO882031,2,Pine Hill,2026-02-26,Meridian Medical Supply,MS-1020,10,14.2
+PO882033,1,Pine Hill,2026-01-17,Meridian Medical Supply,MS-1020,100,14.2
+PO882033,2,Pine Hill,2026-01-17,Meridian Medical Supply,MS-1010,20,2.15
+PO882033,3,Pine Hill,2026-01-17,Meridian Medical Supply,MS-1002,100,6.4
+PO882037,1,Pine Hill,2026-03-30,Meridian Medical Supply,MS-1020,100,14.2
+PO882037,2,Pine Hill,2026-03-30,Meridian Medical Supply,MS-1020,10,14.2
+PO882038,1,Northshore,2026-02-07,Meridian Medical Supply,MS-1070,10,9.8
+PO882043,1,Westgate Children's,2026-04-15,Meridian Medical Supply,MS-1021,100,11.33
+PO882048,1,Westgate Children's,2025-10-26,Meridian Medical Supply,MS-1021,20,11.8
+PO882048,2,Westgate Children's,2025-10-26,Meridian Medical Supply,MS-1071,30,33.0
+PO882048,3,Westgate Children's,2025-10-26,Meridian Medical Supply,MS-1011,80,41.0
+PO882051,1,Lakeshore Main,2025-11-14,Meridian Medical Supply,MS-1070,30,9.8
+PO882051,2,Lakeshore Main,2025-11-14,Meridian Medical Supply,MS-1081,30,3.1
+PO882052,1,Lakeshore Main,2026-01-07,Meridian Medical Supply,MS-1010,10,2.15
+PO882052,2,Lakeshore Main,2026-01-07,Meridian Medical Supply,MS-1051,20,29.5
+PO882052,3,Lakeshore Main,2026-01-07,Meridian Medical Supply,MS-1061,50,48.0
+PO882053,1,Northshore,2026-03-28,Meridian Medical Supply,MS-1060,100,71.0
+PO882058,1,Lakeshore Main,2025-11-14,Meridian Medical Supply,MS-1060,10,71.0
+PO882061,1,Lakeshore Main,2026-04-16,Meridian Medical Supply,MS-1081,80,3.1
+PO882061,2,Lakeshore Main,2026-04-16,Meridian Medical Supply,MS-1061,20,48.0
+PO882061,3,Lakeshore Main,2026-04-16,Meridian Medical Supply,MS-1090,80,12.4
+PO882062,1,Pine Hill,2026-04-10,Meridian Medical Supply,MS-1080,30,5.6
+PO882067,1,Riverside,2026-02-18,Meridian Medical Supply,MS-1060,20,71.0
+PO882068,1,Bayview,2026-07-15,Meridian Medical Supply,MS-1081,80,3.1
+PO882068,2,Bayview,2026-07-15,Meridian Medical Supply,MS-1010,50,2.15
+PO882068,3,Bayview,2026-07-15,Meridian Medical Supply,MS-1080,30,5.6
+PO882073,1,Lakeshore Main,2026-08-24,Meridian Medical Supply,MS-1010,10,2.06
+PO882073,2,Lakeshore Main,2026-08-24,Meridian Medical Supply,MS-1081,50,3.1
+PO882073,3,Lakeshore Main,2026-08-24,Meridian Medical Supply,MS-1050,10,44.0
+PO882073,4,Lakeshore Main,2026-08-24,Meridian Medical Supply,MS-1030,80,38.5
+PO882074,1,Lakeshore Main,2026-05-06,Meridian Medical Supply,MS-1021,100,11.8
+PO882074,2,Lakeshore Main,2026-05-06,Meridian Medical Supply,MS-1030,50,38.5
+PO882074,3,Lakeshore Main,2026-05-06,Meridian Medical Supply,MS-1020,80,13.63
+PO882074,4,Lakeshore Main,2026-05-06,Meridian Medical Supply,MS-1010,30,2.15
+PO882078,1,Pine Hill,2025-11-20,Meridian Medical Supply,MS-1001,10,6.4
+PO882082,1,Northshore,2026-01-24,Meridian Medical Supply,MS-1081,20,3.1
+PO882085,1,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1031,80,4.7
+PO882085,2,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1040,50,62.0
+PO882085,3,Lakeshore Main,2026-05-05,Meridian Medical Supply,MS-1050,50,44.0
+PO882086,1,Pine Hill,2026-07-02,Meridian Medical Supply,MS-1040,50,62.0
+PO882088,1,Bayview,2026-05-17,Meridian Medical Supply,MS-1070,50,9.8
+PO882089,1,Riverside,2026-05-21,Meridian Medical Supply,MS-1070,100,9.8
+PO882089,2,Riverside,2026-05-21,Meridian Medical Supply,MS-1081,100,3.1
+PO882089,3,Riverside,2026-05-21,Meridian Medical Supply,MS-1002,80,6.14
+PO882089,4,Riverside,2026-05-21,Meridian Medical Supply,MS-1051,20,29.5
+PO882091,1,Bayview,2026-01-21,Meridian Medical Supply,MS-1070,30,9.8
+PO882091,2,Bayview,2026-01-21,Meridian Medical Supply,MS-1040,10,62.0
+PO882091,3,Bayview,2026-01-21,Meridian Medical Supply,MS-1040,100,62.0
+PO882091,4,Bayview,2026-01-21,Meridian Medical Supply,MS-1041,50,7.2
+PO882096,1,Bayview,2026-01-15,Meridian Medical Supply,MS-1010,100,2.15
+PO882101,1,Riverside,2026-04-20,Meridian Medical Supply,MS-1030,80,36.96
+PO882106,1,Pine Hill,2026-06-05,Meridian Medical Supply,MS-1001,20,6.4
+PO882106,2,Pine Hill,2026-06-05,Meridian Medical Supply,MS-1020,50,14.2
+PO882106,3,Pine Hill,2026-06-05,Meridian Medical Supply,MS-1081,30,3.1
+PO882107,1,Northshore,2026-09-05,Meridian Medical Supply,MS-1002,50,6.4
+PO882107,2,Northshore,2026-09-05,Meridian Medical Supply,MS-1051,10,29.5
+PO882107,3,Northshore,2026-09-05,Meridian Medical Supply,MS-1051,80,29.5
+PO882107,4,Northshore,2026-09-05,Meridian Medical Supply,MS-1030,10,38.5
+PO882109,1,Pine Hill,2026-03-16,Meridian Medical Supply,MS-1051,10,29.5
+PO882111,1,Bayview,2026-05-18,Meridian Medical Supply,MS-1071,80,33.0
+PO882116,1,Bayview,2026-03-20,Meridian Medical Supply,MS-1051,10,29.5
+PO882116,2,Bayview,2026-03-20,Meridian Medical Supply,MS-1091,100,8.9
+PO882120,1,Bayview,2026-02-12,Meridian Medical Supply,MS-1001,20,6.4
+PO882120,2,Bayview,2026-02-12,Meridian Medical Supply,MS-1031,30,4.9
+PO882120,3,Bayview,2026-02-12,Meridian Medical Supply,MS-1090,10,12.4
+PO882123,1,Lakeshore Main,2025-10-02,Meridian Medical Supply,MS-1020,20,14.2
+PO882123,2,Lakeshore Main,2025-10-02,Meridian Medical Supply,MS-1041,100,7.2
+PO882123,3,Lakeshore Main,2025-10-02,Meridian Medical Supply,MS-1061,30,48.0
+PO882127,1,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1001,10,6.4
+PO882127,2,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1081,30,3.1
+PO882127,3,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1020,10,13.63
+PO882127,4,Lakeshore Main,2026-06-14,Meridian Medical Supply,MS-1010,10,2.06
+PO882128,1,Northshore,2026-01-14,Meridian Medical Supply,MS-1041,100,7.2
+PO882128,2,Northshore,2026-01-14,Meridian Medical Supply,MS-1061,100,48.0
+PO882128,3,Northshore,2026-01-14,Meridian Medical Supply,MS-1040,80,62.0
+PO882128,4,Northshore,2026-01-14,Meridian Medical Supply,MS-1061,100,48.0
+PO882133,1,Westgate Children's,2026-06-02,Meridian Medical Supply,MS-1011,10,39.36
+PO882133,2,Westgate Children's,2026-06-02,Meridian Medical Supply,MS-1001,100,6.14
+PO882133,3,Westgate Children's,2026-06-02,Meridian Medical Supply,MS-1020,10,13.63
+PO882136,1,Riverside,2025-10-25,Meridian Medical Supply,MS-1080,10,5.6
+PO882136,2,Riverside,2025-10-25,Meridian Medical Supply,MS-1060,50,71.0
+PO882136,3,Riverside,2025-10-25,Meridian Medical Supply,MS-1090,10,12.4
+PO882136,4,Riverside,2025-10-25,Meridian Medical Supply,MS-1031,10,4.9
+PO882141,1,Pine Hill,2026-03-23,Meridian Medical Supply,MS-1021,30,11.8
+PO882141,2,Pine Hill,2026-03-23,Meridian Medical Supply,MS-1061,20,48.0
+PO882143,1,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1051,30,29.5
+PO882143,2,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1090,20,12.4
+PO882143,3,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1040,30,62.0
+PO882143,4,Westgate Children's,2026-07-08,Meridian Medical Supply,MS-1010,20,2.06
+PO882148,1,Northshore,2026-03-26,Meridian Medical Supply,MS-1091,100,8.9
+PO882148,2,Northshore,2026-03-26,Meridian Medical Supply,MS-1020,10,14.2
+PO882150,1,Riverside,2026-03-27,Meridian Medical Supply,MS-1020,100,14.2
+PO882150,2,Riverside,2026-03-27,Meridian Medical Supply,MS-1081,20,3.1
+PO882150,3,Riverside,2026-03-27,Meridian Medical Supply,MS-1050,20,44.0
+PO882155,1,Lakeshore Main,2026-08-21,Meridian Medical Supply,MS-1060,100,71.0
+PO882155,2,Lakeshore Main,2026-08-21,Meridian Medical Supply,MS-1071,80,33.0
+PO882155,3,Lakeshore Main,2026-08-21,Meridian Medical Supply,MS-1080,50,5.6
+PO882160,1,Lakeshore Main,2026-01-15,Meridian Medical Supply,MS-1021,100,11.8
+PO882162,1,Riverside,2025-10-02,Meridian Medical Supply,MS-1050,100,44.0
+PO882165,1,Bayview,2026-03-13,Meridian Medical Supply,MS-1011,20,41.0
+PO882165,2,Bayview,2026-03-13,Meridian Medical Supply,MS-1091,20,8.9
+PO882165,3,Bayview,2026-03-13,Meridian Medical Supply,MS-1001,10,6.4
+PO882170,1,Westgate Children's,2025-12-07,Meridian Medical Supply,MS-1002,80,6.4
+PO882173,1,Westgate Children's,2026-05-28,Meridian Medical Supply,MS-1041,20,7.2
+PO882173,2,Westgate Children's,2026-05-28,Meridian Medical Supply,MS-1061,80,48.0
+PO882173,3,Westgate Children's,2026-05-28,Meridian Medical Supply,MS-1050,10,44.0
+PO882173,4,Westgate Children's,2026-05-28,Meridian Medical Supply,MS-1001,80,6.14
+PO882176,1,Westgate Children's,2026-05-10,Meridian Medical Supply,MS-1011,80,39.36
+PO882180,1,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1090,100,12.4
+PO882180,2,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1061,50,48.0
+PO882180,3,Lakeshore Main,2025-10-22,Meridian Medical Supply,MS-1081,10,3.1
+PO882184,1,Riverside,2026-06-09,Meridian Medical Supply,MS-1011,10,41.0
+PO882184,2,Riverside,2026-06-09,Meridian Medical Supply,MS-1031,50,4.9
+PO882184,3,Riverside,2026-06-09,Meridian Medical Supply,MS-1060,30,71.0
+PO882187,1,Riverside,2026-08-11,Meridian Medical Supply,MS-1021,50,11.33
+PO882187,2,Riverside,2026-08-11,Meridian Medical Supply,MS-1011,20,41.0
+PO882187,3,Riverside,2026-08-11,Meridian Medical Supply,MS-1060,30,71.0
+PO882187,4,Riverside,2026-08-11,Meridian Medical Supply,MS-1051,100,29.5
+PO882188,1,Riverside,2025-12-15,Meridian Medical Supply,MS-1031,10,4.9
+PO882188,2,Riverside,2025-12-15,Meridian Medical Supply,MS-1050,50,44.0
+PO882192,1,Northshore,2026-04-02,Meridian Medical Supply,MS-1050,10,44.0
+PO882192,2,Northshore,2026-04-02,Meridian Medical Supply,MS-1002,50,6.4
+PO882192,3,Northshore,2026-04-02,Meridian Medical Supply,MS-1061,20,48.0
+PO882192,4,Northshore,2026-04-02,Meridian Medical Supply,MS-1040,30,62.0
+PO882195,1,Westgate Children's,2025-12-08,Meridian Medical Supply,MS-1091,30,8.9
+PO882196,1,Lakeshore Main,2025-10-31,Meridian Medical Supply,MS-1050,50,44.0
+PO882196,2,Lakeshore Main,2025-10-31,Meridian Medical Supply,MS-1061,10,48.0
+PO882198,1,Lakeshore Main,2026-06-01,Meridian Medical Supply,MS-1021,30,11.33
+PO882198,2,Lakeshore Main,2026-06-01,Meridian Medical Supply,MS-1040,20,62.0
+PO882203,1,Northshore,2025-12-20,Meridian Medical Supply,MS-1002,10,6.4
+PO882203,2,Northshore,2025-12-20,Meridian Medical Supply,MS-1041,20,7.2
+PO882203,3,Northshore,2025-12-20,Meridian Medical Supply,MS-1002,80,6.4
+PO882204,1,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1011,50,41.0
+PO882204,2,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1061,10,48.0
+PO882204,3,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1050,50,44.0
+PO882204,4,Westgate Children's,2025-11-06,Meridian Medical Supply,MS-1091,20,8.9
+PO882205,1,Northshore,2025-10-11,Meridian Medical Supply,MS-1071,30,33.0
+PO882205,2,Northshore,2025-10-11,Meridian Medical Supply,MS-1051,10,29.5
+PO882205,3,Northshore,2025-10-11,Meridian Medical Supply,MS-1051,20,29.5
+PO882207,1,Bayview,2026-01-24,Meridian Medical Supply,MS-1080,50,5.6
+PO882207,2,Bayview,2026-01-24,Meridian Medical Supply,MS-1090,100,12.4
+PO882207,3,Bayview,2026-01-24,Meridian Medical Supply,MS-1020,80,14.2
+PO882207,4,Bayview,2026-01-24,Meridian Medical Supply,MS-1041,100,7.2
+PO882210,1,Riverside,2026-04-25,Meridian Medical Supply,MS-1081,80,3.1
+PO882210,2,Riverside,2026-04-25,Meridian Medical Supply,MS-1011,10,41.0
+PO882213,1,Pine Hill,2026-05-28,Meridian Medical Supply,MS-1081,100,3.1
+PO882213,2,Pine Hill,2026-05-28,Meridian Medical Supply,MS-1010,30,2.15
+PO882213,3,Pine Hill,2026-05-28,Meridian Medical Supply,MS-1071,100,33.0
+PO882214,1,Westgate Children's,2026-05-09,Meridian Medical Supply,MS-1081,10,3.1
+PO882214,2,Westgate Children's,2026-05-09,Meridian Medical Supply,MS-1021,30,11.33
+PO882214,3,Westgate Children's,2026-05-09,Meridian Medical Supply,MS-1060,30,71.0
+PO882216,1,Pine Hill,2026-01-13,Meridian Medical Supply,MS-1010,50,2.15
+PO882220,1,Lakeshore Main,2026-08-12,Meridian Medical Supply,MS-1080,80,5.6
+PO882222,1,Westgate Children's,2025-11-07,Meridian Medical Supply,MS-1060,80,71.0
+PO882222,2,Westgate Children's,2025-11-07,Meridian Medical Supply,MS-1051,50,29.5
+PO882222,3,Westgate Children's,2025-11-07,Meridian Medical Supply,MS-1050,80,44.0
+PO882223,1,Bayview,2026-05-18,Meridian Medical Supply,MS-1041,100,7.2
+PO882223,2,Bayview,2026-05-18,Meridian Medical Supply,MS-1050,80,44.0
+PO882225,1,Lakeshore Main,2026-08-06,Meridian Medical Supply,MS-1061,10,48.0
+PO882230,1,Northshore,2026-04-28,Meridian Medical Supply,MS-1080,10,5.6
+PO882230,2,Northshore,2026-04-28,Meridian Medical Supply,MS-1051,30,29.5
+PO882230,3,Northshore,2026-04-28,Meridian Medical Supply,MS-1010,30,2.15
+PO882230,4,Northshore,2026-04-28,Meridian Medical Supply,MS-1010,10,2.15
+PO882233,1,Bayview,2026-05-22,Meridian Medical Supply,MS-1060,20,71.0
+PO882233,2,Bayview,2026-05-22,Meridian Medical Supply,MS-1021,30,11.33
+PO882233,3,Bayview,2026-05-22,Meridian Medical Supply,MS-1040,50,62.0
+PO882233,4,Bayview,2026-05-22,Meridian Medical Supply,MS-1081,20,3.1
+PO882235,1,Riverside,2026-09-12,Meridian Medical Supply,MS-1001,30,6.4
+PO882235,2,Riverside,2026-09-12,Meridian Medical Supply,MS-1091,10,8.9
+PO882235,3,Riverside,2026-09-12,Meridian Medical Supply,MS-1050,50,44.0
+PO882235,4,Riverside,2026-09-12,Meridian Medical Supply,MS-1002,80,6.4
+PO882240,1,Bayview,2026-08-01,Meridian Medical Supply,MS-1071,30,33.0
+PO882240,2,Bayview,2026-08-01,Meridian Medical Supply,MS-1020,100,13.63
+PO882240,3,Bayview,2026-08-01,Meridian Medical Supply,MS-1001,30,6.14
+PO882240,4,Bayview,2026-08-01,Meridian Medical Supply,MS-1002,20,6.4
+PO882244,1,Westgate Children's,2025-11-19,Meridian Medical Supply,MS-1002,50,6.4
+PO882247,1,Northshore,2025-11-01,Meridian Medical Supply,MS-1010,10,2.15
+PO882247,2,Northshore,2025-11-01,Meridian Medical Supply,MS-1040,20,62.0
+PO882251,1,Northshore,2026-07-21,Meridian Medical Supply,MS-1040,100,62.0
+PO882251,2,Northshore,2026-07-21,Meridian Medical Supply,MS-1041,50,7.2
+PO882251,3,Northshore,2026-07-21,Meridian Medical Supply,MS-1050,100,44.0
+PO882251,4,Northshore,2026-07-21,Meridian Medical Supply,MS-1081,80,3.1
+PO882253,1,Riverside,2026-01-20,Meridian Medical Supply,MS-1011,10,41.0
+PO882253,2,Riverside,2026-01-20,Meridian Medical Supply,MS-1041,100,7.2
+PO882257,1,Bayview,2026-02-27,Meridian Medical Supply,MS-1070,30,9.8
+PO882257,2,Bayview,2026-02-27,Meridian Medical Supply,MS-1051,80,29.5
+PO882257,3,Bayview,2026-02-27,Meridian Medical Supply,MS-1040,30,62.0
+PO882257,4,Bayview,2026-02-27,Meridian Medical Supply,MS-1060,100,71.0
+PO882262,1,Northshore,2026-02-25,Meridian Medical Supply,MS-1020,30,14.2
+PO882262,2,Northshore,2026-02-25,Meridian Medical Supply,MS-1002,10,6.4
+PO882267,1,Pine Hill,2026-04-25,Meridian Medical Supply,MS-1060,10,71.0
+PO882267,2,Pine Hill,2026-04-25,Meridian Medical Supply,MS-1070,80,9.8
+PO882267,3,Pine Hill,2026-04-25,Meridian Medical Supply,MS-1030,80,38.5
+PO882270,1,Riverside,2026-07-17,Meridian Medical Supply,MS-1030,100,38.5
+PO882270,2,Riverside,2026-07-17,Meridian Medical Supply,MS-1031,20,4.9
+PO882271,1,Westgate Children's,2025-11-16,Meridian Medical Supply,MS-1020,80,14.2
+PO882271,2,Westgate Children's,2025-11-16,Meridian Medical Supply,MS-1060,10,71.0
+PO882271,3,Westgate Children's,2025-11-16,Meridian Medical Supply,MS-1061,50,48.0
+PO882274,1,Riverside,2026-01-01,Meridian Medical Supply,MS-1010,20,2.15
+PO882274,2,Riverside,2026-01-01,Meridian Medical Supply,MS-1030,20,38.5
+PO882275,1,Bayview,2026-08-23,Meridian Medical Supply,MS-1051,10,29.5
+PO882275,2,Bayview,2026-08-23,Meridian Medical Supply,MS-1021,10,11.8
+PO882275,3,Bayview,2026-08-23,Meridian Medical Supply,MS-1091,10,8.9
+PO882275,4,Bayview,2026-08-23,Meridian Medical Supply,MS-1090,100,12.4
+PO882280,1,Lakeshore Main,2026-05-31,Meridian Medical Supply,MS-1070,30,9.8
+PO882280,2,Lakeshore Main,2026-05-31,Meridian Medical Supply,MS-1061,20,48.0
+PO882282,1,Northshore,2026-03-05,Meridian Medical Supply,MS-1031,10,4.9
+PO882282,2,Northshore,2026-03-05,Meridian Medical Supply,MS-1080,10,5.6
+PO882282,3,Northshore,2026-03-05,Meridian Medical Supply,MS-1050,10,44.0
+PO882282,4,Northshore,2026-03-05,Meridian Medical Supply,MS-1010,20,2.15
+PO882287,1,Northshore,2026-08-20,Meridian Medical Supply,MS-1050,20,44.0
+PO882287,2,Northshore,2026-08-20,Meridian Medical Supply,MS-1091,20,8.9
+PO882288,1,Pine Hill,2026-07-25,Meridian Medical Supply,MS-1010,30,2.06
+PO882288,2,Pine Hill,2026-07-25,Meridian Medical Supply,MS-1030,10,38.5
+PO882288,3,Pine Hill,2026-07-25,Meridian Medical Supply,MS-1081,80,3.1
+PO882290,1,Westgate Children's,2025-10-06,Meridian Medical Supply,MS-1041,10,7.2
+PO882290,2,Westgate Children's,2025-10-06,Meridian Medical Supply,MS-1010,10,2.15
+PO882290,3,Westgate Children's,2025-10-06,Meridian Medical Supply,MS-1091,30,8.9
+PO882290,4,Westgate Children's,2025-10-06,Meridian Medical Supply,MS-1040,50,62.0
+PO882292,1,Riverside,2025-11-27,Meridian Medical Supply,MS-1051,30,29.5
+PO882292,2,Riverside,2025-11-27,Meridian Medical Supply,MS-1061,20,48.0
+PO882292,3,Riverside,2025-11-27,Meridian Medical Supply,MS-1080,10,5.6
+PO882292,4,Riverside,2025-11-27,Meridian Medical Supply,MS-1090,30,12.4
+PO882293,1,Bayview,2026-03-23,Meridian Medical Supply,MS-1021,20,11.8
+PO882293,2,Bayview,2026-03-23,Meridian Medical Supply,MS-1091,100,8.9
+PO882293,3,Bayview,2026-03-23,Meridian Medical Supply,MS-1091,50,8.9
+PO882293,4,Bayview,2026-03-23,Meridian Medical Supply,MS-1011,50,41.0
+PO882295,1,Riverside,2025-12-04,Meridian Medical Supply,MS-1051,100,29.5
+PO882295,2,Riverside,2025-12-04,Meridian Medical Supply,MS-1002,80,6.4
+PO882299,1,Westgate Children's,2026-09-11,Meridian Medical Supply,MS-1021,10,11.8
+PO882299,2,Westgate Children's,2026-09-11,Meridian Medical Supply,MS-1070,80,9.8
+PO882302,1,Riverside,2026-03-18,Meridian Medical Supply,MS-1050,30,44.0
+PO882303,1,Bayview,2025-10-14,Meridian Medical Supply,MS-1041,20,7.2
+PO882303,2,Bayview,2025-10-14,Meridian Medical Supply,MS-1031,30,4.9
+PO882307,1,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1020,10,14.2
+PO882307,2,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1041,100,7.2
+PO882307,3,Pine Hill,2026-02-15,Meridian Medical Supply,MS-1090,100,12.4
+PO882309,1,Riverside,2026-01-01,Meridian Medical Supply,MS-1011,10,41.0
+PO882309,2,Riverside,2026-01-01,Meridian Medical Supply,MS-1021,30,11.8
+PO882314,1,Northshore,2026-01-23,Meridian Medical Supply,MS-1061,50,48.0
+PO882314,2,Northshore,2026-01-23,Meridian Medical Supply,MS-1060,20,71.0
+PO882314,3,Northshore,2026-01-23,Meridian Medical Supply,MS-1010,20,2.15
+PO882314,4,Northshore,2026-01-23,Meridian Medical Supply,MS-1081,20,3.1
+PO882318,1,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1030,30,38.5
+PO882318,2,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1081,100,3.1
+PO882318,3,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1061,30,48.0
+PO882318,4,Westgate Children's,2025-10-11,Meridian Medical Supply,MS-1010,80,2.15
+PO882321,1,Lakeshore Main,2026-06-05,Meridian Medical Supply,MS-1091,100,8.9
+PO882321,2,Lakeshore Main,2026-06-05,Meridian Medical Supply,MS-1021,50,11.8
+PO882321,3,Lakeshore Main,2026-06-05,Meridian Medical Supply,MS-1040,30,62.0
+PO882322,1,Northshore,2026-02-06,Meridian Medical Supply,MS-1011,10,41.0
+PO882322,2,Northshore,2026-02-06,Meridian Medical Supply,MS-1002,20,6.4
+PO882323,1,Lakeshore Main,2025-11-06,Meridian Medical Supply,MS-1090,30,12.4
+PO882323,2,Lakeshore Main,2025-11-06,Meridian Medical Supply,MS-1011,50,41.0
+PO882323,3,Lakeshore Main,2025-11-06,Meridian Medical Supply,MS-1091,50,8.9
+PO882323,4,Lakeshore Main,2025-11-06,Meridian Medical Supply,MS-1071,10,33.0
+PO882325,1,Pine Hill,2026-07-27,Meridian Medical Supply,MS-1020,50,14.2
+PO882325,2,Pine Hill,2026-07-27,Meridian Medical Supply,MS-1070,20,9.8
+PO882326,1,Westgate Children's,2026-08-18,Meridian Medical Supply,MS-1061,10,48.0
+PO882326,2,Westgate Children's,2026-08-18,Meridian Medical Supply,MS-1010,100,2.15
+PO882326,3,Westgate Children's,2026-08-18,Meridian Medical Supply,MS-1090,20,12.4
+PO882329,1,Northshore,2025-10-14,Meridian Medical Supply,MS-1040,80,62.0
+PO882329,2,Northshore,2025-10-14,Meridian Medical Supply,MS-1051,20,29.5
+PO882329,3,Northshore,2025-10-14,Meridian Medical Supply,MS-1020,80,14.2
+PO882334,1,Lakeshore Main,2026-07-19,Meridian Medical Supply,MS-1091,10,8.9
+PO882334,2,Lakeshore Main,2026-07-19,Meridian Medical Supply,MS-1091,50,8.9
+PO882334,3,Lakeshore Main,2026-07-19,Meridian Medical Supply,MS-1031,80,4.7
+PO882334,4,Lakeshore Main,2026-07-19,Meridian Medical Supply,MS-1071,100,33.0
+PO882335,1,Northshore,2025-11-13,Meridian Medical Supply,MS-1081,20,3.1
+PO882335,2,Northshore,2025-11-13,Meridian Medical Supply,MS-1031,100,4.9
+PO882335,3,Northshore,2025-11-13,Meridian Medical Supply,MS-1041,30,7.2
+PO882335,4,Northshore,2025-11-13,Meridian Medical Supply,MS-1011,50,41.0
+PO882336,1,Riverside,2025-10-19,Meridian Medical Supply,MS-1001,80,6.4
+PO882336,2,Riverside,2025-10-19,Meridian Medical Supply,MS-1090,10,12.4
+PO882336,3,Riverside,2025-10-19,Meridian Medical Supply,MS-1071,20,33.0
+PO882336,4,Riverside,2025-10-19,Meridian Medical Supply,MS-1060,10,71.0
+PO882338,1,Lakeshore Main,2026-04-16,Meridian Medical Supply,MS-1041,50,7.2
+PO882338,2,Lakeshore Main,2026-04-16,Meridian Medical Supply,MS-1051,30,29.5
+PO882339,1,Bayview,2026-01-19,Meridian Medical Supply,MS-1090,30,12.4
+PO882339,2,Bayview,2026-01-19,Meridian Medical Supply,MS-1001,50,6.4
+PO882339,3,Bayview,2026-01-19,Meridian Medical Supply,MS-1030,10,38.5
+PO882339,4,Bayview,2026-01-19,Meridian Medical Supply,MS-1071,10,33.0
+PO882342,1,Riverside,2025-10-06,Meridian Medical Supply,MS-1030,100,38.5
+PO882342,2,Riverside,2025-10-06,Meridian Medical Supply,MS-1002,10,6.4
+PO882342,3,Riverside,2025-10-06,Meridian Medical Supply,MS-1050,30,44.0
+PO882342,4,Riverside,2025-10-06,Meridian Medical Supply,MS-1001,50,6.4
+PO882344,1,Bayview,2026-02-05,Meridian Medical Supply,MS-1002,80,6.4
+PO882345,1,Lakeshore Main,2026-04-01,Meridian Medical Supply,MS-1020,100,14.2
+PO882345,2,Lakeshore Main,2026-04-01,Meridian Medical Supply,MS-1080,30,5.6
+PO882349,1,Riverside,2026-03-29,Meridian Medical Supply,MS-1051,20,29.5
+PO882349,2,Riverside,2026-03-29,Meridian Medical Supply,MS-1010,50,2.15
+PO882349,3,Riverside,2026-03-29,Meridian Medical Supply,MS-1070,100,9.8
+PO882352,1,Pine Hill,2026-07-31,Meridian Medical Supply,MS-1040,10,62.0
+PO882352,2,Pine Hill,2026-07-31,Meridian Medical Supply,MS-1001,30,6.14
+PO882352,3,Pine Hill,2026-07-31,Meridian Medical Supply,MS-1071,20,33.0
+PO882352,4,Pine Hill,2026-07-31,Meridian Medical Supply,MS-1011,100,39.36
+PO882355,1,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1051,30,29.5
+PO882355,2,Pine Hill,2026-06-28,Meridian Medical Supply,MS-1090,100,12.4
+PO882360,1,Northshore,2026-01-30,Meridian Medical Supply,MS-1020,30,14.2
+PO882360,2,Northshore,2026-01-30,Meridian Medical Supply,MS-1002,20,6.4
+PO882365,1,Bayview,2025-12-15,Meridian Medical Supply,MS-1002,20,6.4
+PO882365,2,Bayview,2025-12-15,Meridian Medical Supply,MS-1090,20,12.4
+PO882365,3,Bayview,2025-12-15,Meridian Medical Supply,MS-1070,80,9.8
+PO882370,1,Westgate Children's,2026-07-22,Meridian Medical Supply,MS-1070,50,9.8
+PO882372,1,Bayview,2025-10-23,Meridian Medical Supply,MS-1060,10,71.0
+PO882372,2,Bayview,2025-10-23,Meridian Medical Supply,MS-1040,100,62.0
+PO882377,1,Riverside,2026-04-08,Meridian Medical Supply,MS-1040,80,62.0
+PO882380,1,Northshore,2026-01-30,Meridian Medical Supply,MS-1002,20,6.4
+PO882380,2,Northshore,2026-01-30,Meridian Medical Supply,MS-1030,30,38.5
+PO882381,1,Westgate Children's,2026-06-08,Meridian Medical Supply,MS-1041,30,7.2
+PO882381,2,Westgate Children's,2026-06-08,Meridian Medical Supply,MS-1060,20,71.0
+PO882381,3,Westgate Children's,2026-06-08,Meridian Medical Supply,MS-1090,30,12.4
+PO882381,4,Westgate Children's,2026-06-08,Meridian Medical Supply,MS-1002,80,6.4
+PO882383,1,Northshore,2026-07-17,Meridian Medical Supply,MS-1050,10,44.0
+PO882384,1,Lakeshore Main,2026-01-03,Meridian Medical Supply,MS-1011,30,41.0
+PO882384,2,Lakeshore Main,2026-01-03,Meridian Medical Supply,MS-1080,80,5.6
+PO882384,3,Lakeshore Main,2026-01-03,Meridian Medical Supply,MS-1081,20,3.1
+PO882388,1,Lakeshore Main,2025-10-10,Meridian Medical Supply,MS-1011,80,41.0
+PO882388,2,Lakeshore Main,2025-10-10,Meridian Medical Supply,MS-1021,50,11.8
+PO882388,3,Lakeshore Main,2025-10-10,Meridian Medical Supply,MS-1051,20,29.5
+PO882389,1,Northshore,2026-04-29,Meridian Medical Supply,MS-1090,20,12.4
+PO882389,2,Northshore,2026-04-29,Meridian Medical Supply,MS-1020,80,14.2
+PO882393,1,Lakeshore Main,2026-08-31,Meridian Medical Supply,MS-1070,30,9.8
+PO882397,1,Northshore,2026-01-01,Meridian Medical Supply,MS-1070,50,9.8
+PO882397,2,Northshore,2026-01-01,Meridian Medical Supply,MS-1030,50,38.5
+PO882397,3,Northshore,2026-01-01,Meridian Medical Supply,MS-1040,100,62.0
+PO882397,4,Northshore,2026-01-01,Meridian Medical Supply,MS-1001,80,6.4
+PO882400,1,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1030,10,38.5
+PO882400,2,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1070,10,9.8
+PO882402,1,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1060,80,71.0
+PO882402,2,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1070,50,9.8
+PO882402,3,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1030,80,38.5
+PO882402,4,Westgate Children's,2026-04-27,Meridian Medical Supply,MS-1091,30,8.9
+PO882404,1,Northshore,2025-10-23,Meridian Medical Supply,MS-1091,10,8.9
+PO882404,2,Northshore,2025-10-23,Meridian Medical Supply,MS-1081,30,3.1
+PO882404,3,Northshore,2025-10-23,Meridian Medical Supply,MS-1081,100,3.1
+PO882407,1,Bayview,2026-08-15,Meridian Medical Supply,MS-1050,50,44.0
+PO882407,2,Bayview,2026-08-15,Meridian Medical Supply,MS-1081,50,3.1
+PO882411,1,Riverside,2026-02-08,Meridian Medical Supply,MS-1021,80,11.8
+PO882413,1,Pine Hill,2026-09-01,Meridian Medical Supply,MS-1090,30,12.4
+PO882413,2,Pine Hill,2026-09-01,Meridian Medical Supply,MS-1020,100,13.63
+PO882417,1,Westgate Children's,2026-04-13,Meridian Medical Supply,MS-1090,50,12.4
+PO882421,1,Riverside,2025-12-18,Meridian Medical Supply,MS-1021,50,11.8
+PO882421,2,Riverside,2025-12-18,Meridian Medical Supply,MS-1051,80,29.5
+PO882421,3,Riverside,2025-12-18,Meridian Medical Supply,MS-1031,30,4.9
+PO882425,1,Bayview,2026-05-28,Meridian Medical Supply,MS-1020,50,13.63
+PO882425,2,Bayview,2026-05-28,Meridian Medical Supply,MS-1081,80,3.1
+PO882425,3,Bayview,2026-05-28,Meridian Medical Supply,MS-1081,50,3.1
+PO882426,1,Pine Hill,2026-03-17,Meridian Medical Supply,MS-1061,10,48.0
+PO882429,1,Northshore,2026-09-03,Meridian Medical Supply,MS-1070,100,9.8
+PO882429,2,Northshore,2026-09-03,Meridian Medical Supply,MS-1041,100,7.2
+PO882429,3,Northshore,2026-09-03,Meridian Medical Supply,MS-1001,30,6.14
+PO882432,1,Pine Hill,2026-04-21,Meridian Medical Supply,MS-1040,100,62.0
+PO882432,2,Pine Hill,2026-04-21,Meridian Medical Supply,MS-1041,30,7.2
+PO882434,1,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1070,20,9.8
+PO882434,2,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1061,100,48.0
+PO882434,3,Lakeshore Main,2026-01-24,Meridian Medical Supply,MS-1091,10,8.9
+PO882438,1,Northshore,2025-10-24,Meridian Medical Supply,MS-1020,10,14.2
+PO882438,2,Northshore,2025-10-24,Meridian Medical Supply,MS-1051,20,29.5
+PO882440,1,Northshore,2026-08-16,Meridian Medical Supply,MS-1080,10,5.6
+PO882440,2,Northshore,2026-08-16,Meridian Medical Supply,MS-1070,30,9.8
+PO882440,3,Northshore,2026-08-16,Meridian Medical Supply,MS-1091,50,8.9
+PO882444,1,Lakeshore Main,2025-11-08,Meridian Medical Supply,MS-1020,30,14.2
+PO882448,1,Pine Hill,2025-10-02,Meridian Medical Supply,MS-1011,30,41.0
+PO882448,2,Pine Hill,2025-10-02,Meridian Medical Supply,MS-1010,80,2.15
+PO882448,3,Pine Hill,2025-10-02,Meridian Medical Supply,MS-1080,10,5.6
+PO882448,4,Pine Hill,2025-10-02,Meridian Medical Supply,MS-1091,100,8.9
+PO882451,1,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1071,80,33.0
+PO882451,2,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1002,80,6.14
+PO882451,3,Lakeshore Main,2026-06-04,Meridian Medical Supply,MS-1071,50,33.0
+PO882453,1,Lakeshore Main,2026-07-21,Meridian Medical Supply,MS-1040,80,62.0
+PO882456,1,Westgate Children's,2026-06-07,Meridian Medical Supply,MS-1060,20,71.0
+PO882456,2,Westgate Children's,2026-06-07,Meridian Medical Supply,MS-1002,100,6.4
+PO882456,3,Westgate Children's,2026-06-07,Meridian Medical Supply,MS-1020,10,14.2
+PO882456,4,Westgate Children's,2026-06-07,Meridian Medical Supply,MS-1050,30,44.0
+PO882460,1,Pine Hill,2025-10-27,Meridian Medical Supply,MS-1010,30,2.15
+PO882460,2,Pine Hill,2025-10-27,Meridian Medical Supply,MS-1041,80,7.2
+PO882460,3,Pine Hill,2025-10-27,Meridian Medical Supply,MS-1090,50,12.4
+PO882460,4,Pine Hill,2025-10-27,Meridian Medical Supply,MS-1021,30,11.8
+PO882463,1,Northshore,2025-10-05,Meridian Medical Supply,MS-1031,50,4.9
+PO882466,1,Lakeshore Main,2025-11-24,Meridian Medical Supply,MS-1001,10,6.4
+PO882467,1,Bayview,2026-08-04,Meridian Medical Supply,MS-1070,10,9.8
+PO882467,2,Bayview,2026-08-04,Meridian Medical Supply,MS-1030,80,36.96
+PO882467,3,Bayview,2026-08-04,Meridian Medical Supply,MS-1030,50,36.96
+PO882467,4,Bayview,2026-08-04,Meridian Medical Supply,MS-1011,20,41.0
+PO882470,1,Bayview,2026-08-23,Meridian Medical Supply,MS-1071,50,33.0
+PO882470,2,Bayview,2026-08-23,Meridian Medical Supply,MS-1081,80,3.1
+PO882472,1,Westgate Children's,2026-04-28,Meridian Medical Supply,MS-1041,100,7.2
+PO882472,2,Westgate Children's,2026-04-28,Meridian Medical Supply,MS-1071,100,33.0
+PO882472,3,Westgate Children's,2026-04-28,Meridian Medical Supply,MS-1010,50,2.06
+PO882472,4,Westgate Children's,2026-04-28,Meridian Medical Supply,MS-1041,80,7.2
+PO882475,1,Bayview,2026-06-08,Meridian Medical Supply,MS-1001,20,6.14
+PO882475,2,Bayview,2026-06-08,Meridian Medical Supply,MS-1030,20,38.5
+PO882480,1,Riverside,2026-08-06,Meridian Medical Supply,MS-1090,80,12.4
+PO882485,1,Westgate Children's,2026-01-24,Meridian Medical Supply,MS-1081,100,3.1
+PO882489,1,Riverside,2026-06-23,Meridian Medical Supply,MS-1002,10,6.4
+PO882489,2,Riverside,2026-06-23,Meridian Medical Supply,MS-1091,30,8.9
+PO882491,1,Northshore,2026-05-08,Meridian Medical Supply,MS-1061,30,48.0
+PO882491,2,Northshore,2026-05-08,Meridian Medical Supply,MS-1030,20,36.96
+PO882491,3,Northshore,2026-05-08,Meridian Medical Supply,MS-1071,20,33.0
+PO882493,1,Riverside,2026-07-23,Meridian Medical Supply,MS-1050,30,44.0
+PO882493,2,Riverside,2026-07-23,Meridian Medical Supply,MS-1030,100,36.96
+PO882493,3,Riverside,2026-07-23,Meridian Medical Supply,MS-1090,10,12.4
+PO882496,1,Bayview,2026-03-04,Meridian Medical Supply,MS-1050,30,44.0
+PO882496,2,Bayview,2026-03-04,Meridian Medical Supply,MS-1061,80,48.0
+PO882501,1,Lakeshore Main,2026-04-14,Meridian Medical Supply,MS-1001,100,6.4
+PO882504,1,Pine Hill,2025-11-19,Meridian Medical Supply,MS-1040,30,62.0
+PO882504,2,Pine Hill,2025-11-19,Meridian Medical Supply,MS-1011,10,41.0
+PO882504,3,Pine Hill,2025-11-19,Meridian Medical Supply,MS-1031,20,4.9
+PO882506,1,Pine Hill,2026-08-28,Meridian Medical Supply,MS-1001,100,6.4
+PO882506,2,Pine Hill,2026-08-28,Meridian Medical Supply,MS-1010,30,2.06
+PO882506,3,Pine Hill,2026-08-28,Meridian Medical Supply,MS-1040,30,62.0
+PO882511,1,Westgate Children's,2025-10-30,Meridian Medical Supply,MS-1080,10,5.6
+PO882511,2,Westgate Children's,2025-10-30,Meridian Medical Supply,MS-1091,100,8.9
+PO882514,1,Pine Hill,2026-06-05,Meridian Medical Supply,MS-1041,100,7.2
+PO882514,2,Pine Hill,2026-06-05,Meridian Medical Supply,MS-1050,30,44.0
+PO882516,1,Riverside,2026-09-01,Meridian Medical Supply,MS-1081,100,3.1
+PO882518,1,Northshore,2026-05-26,Meridian Medical Supply,MS-1002,10,6.14
+PO882518,2,Northshore,2026-05-26,Meridian Medical Supply,MS-1060,20,71.0
+PO882522,1,Riverside,2026-07-14,Meridian Medical Supply,MS-1091,10,8.9
+PO882522,2,Riverside,2026-07-14,Meridian Medical Supply,MS-1061,30,48.0
+PO882522,3,Riverside,2026-07-14,Meridian Medical Supply,MS-1051,80,29.5
+PO882523,1,Lakeshore Main,2026-02-16,Meridian Medical Supply,MS-1080,30,5.6
+PO882523,2,Lakeshore Main,2026-02-16,Meridian Medical Supply,MS-1090,10,12.4
+PO882527,1,Westgate Children's,2025-10-01,Meridian Medical Supply,MS-1030,20,38.5
+PO882528,1,Lakeshore Main,2026-01-07,Meridian Medical Supply,MS-1010,100,2.15
+PO882532,1,Lakeshore Main,2026-05-22,Meridian Medical Supply,MS-1021,10,11.8
+PO882532,2,Lakeshore Main,2026-05-22,Meridian Medical Supply,MS-1021,30,11.8
+PO882532,3,Lakeshore Main,2026-05-22,Meridian Medical Supply,MS-1080,100,5.6
+PO882532,4,Lakeshore Main,2026-05-22,Meridian Medical Supply,MS-1011,20,41.0
+PO882535,1,Westgate Children's,2025-10-10,Meridian Medical Supply,MS-1010,30,2.15
+PO882537,1,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1001,50,6.4
+PO882537,2,Lakeshore Main,2026-03-02,Meridian Medical Supply,MS-1001,50,6.4
+PO882542,1,Bayview,2026-02-28,Meridian Medical Supply,MS-1051,80,29.5
+PO882542,2,Bayview,2026-02-28,Meridian Medical Supply,MS-1030,100,38.5
+PO882542,3,Bayview,2026-02-28,Meridian Medical Supply,MS-1001,50,6.4
+PO882543,1,Riverside,2026-03-27,Meridian Medical Supply,MS-1031,10,4.9
+PO882548,1,Pine Hill,2026-08-29,Meridian Medical Supply,MS-1041,50,7.2
+PO882548,2,Pine Hill,2026-08-29,Meridian Medical Supply,MS-1061,10,48.0
+PO882548,3,Pine Hill,2026-08-29,Meridian Medical Supply,MS-1041,20,7.2
+PO882552,1,Pine Hill,2026-04-03,Meridian Medical Supply,MS-1001,20,6.4
+PO882552,2,Pine Hill,2026-04-03,Meridian Medical Supply,MS-1010,20,2.15
+PO882552,3,Pine Hill,2026-04-03,Meridian Medical Supply,MS-1030,10,36.96
+PO882556,1,Westgate Children's,2026-09-13,Meridian Medical Supply,MS-1061,50,48.0
+PO882556,2,Westgate Children's,2026-09-13,Meridian Medical Supply,MS-1091,30,8.9
+PO882561,1,Bayview,2026-03-08,Meridian Medical Supply,MS-1061,100,48.0
+PO882561,2,Bayview,2026-03-08,Meridian Medical Supply,MS-1051,50,29.5
+PO882561,3,Bayview,2026-03-08,Meridian Medical Supply,MS-1090,10,12.4
+PO882561,4,Bayview,2026-03-08,Meridian Medical Supply,MS-1050,10,44.0
+PO882565,1,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1081,50,3.1
+PO882565,2,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1001,10,6.4
+PO882565,3,Westgate Children's,2025-12-27,Meridian Medical Supply,MS-1070,10,9.8
+PO882567,1,Bayview,2025-10-13,Meridian Medical Supply,MS-1071,10,33.0
+PO882567,2,Bayview,2025-10-13,Meridian Medical Supply,MS-1031,50,4.9
+PO882567,3,Bayview,2025-10-13,Meridian Medical Supply,MS-1081,80,3.1
+PO882567,4,Bayview,2025-10-13,Meridian Medical Supply,MS-1050,80,44.0
+PO882572,1,Pine Hill,2026-06-01,Meridian Medical Supply,MS-1080,30,5.6
+PO882572,2,Pine Hill,2026-06-01,Meridian Medical Supply,MS-1010,50,2.15
+PO882572,3,Pine Hill,2026-06-01,Meridian Medical Supply,MS-1070,100,9.8
+PO882572,4,Pine Hill,2026-06-01,Meridian Medical Supply,MS-1001,80,6.4
+PO882574,1,Lakeshore Main,2026-03-25,Meridian Medical Supply,MS-1050,50,44.0
+PO882578,1,Lakeshore Main,2026-02-12,Meridian Medical Supply,MS-1090,50,12.4
+PO882578,2,Lakeshore Main,2026-02-12,Meridian Medical Supply,MS-1061,10,48.0
+PO882578,3,Lakeshore Main,2026-02-12,Meridian Medical Supply,MS-1011,20,41.0
+PO882578,4,Lakeshore Main,2026-02-12,Meridian Medical Supply,MS-1001,100,6.4
+PO882582,1,Pine Hill,2026-07-29,Meridian Medical Supply,MS-1071,100,33.0
+PO882587,1,Bayview,2026-09-11,Meridian Medical Supply,MS-1010,80,2.06
+PO882587,2,Bayview,2026-09-11,Meridian Medical Supply,MS-1020,100,13.63
+PO882589,1,Riverside,2026-02-23,Meridian Medical Supply,MS-1031,10,4.9
+PO882589,2,Riverside,2026-02-23,Meridian Medical Supply,MS-1002,20,6.4
+PO882593,1,Westgate Children's,2026-08-11,Meridian Medical Supply,MS-1002,100,6.14
+PO882593,2,Westgate Children's,2026-08-11,Meridian Medical Supply,MS-1021,30,11.8
+PO882597,1,Northshore,2025-12-07,Meridian Medical Supply,MS-1081,20,3.1
+PO882600,1,Riverside,2026-03-29,Meridian Medical Supply,MS-1050,30,44.0
+PO882600,2,Riverside,2026-03-29,Meridian Medical Supply,MS-1021,30,11.8
+PO882600,3,Riverside,2026-03-29,Meridian Medical Supply,MS-1040,20,62.0
+PO882601,1,Lakeshore Main,2026-01-16,Meridian Medical Supply,MS-1050,30,44.0
+PO882605,1,Riverside,2025-10-29,Meridian Medical Supply,MS-1051,30,29.5
+PO882607,1,Lakeshore Main,2025-10-08,Meridian Medical Supply,MS-1020,100,14.2
+PO882609,1,Lakeshore Main,2026-04-28,Meridian Medical Supply,MS-1070,80,9.8
+PO882609,2,Lakeshore Main,2026-04-28,Meridian Medical Supply,MS-1071,20,33.0
+PO882609,3,Lakeshore Main,2026-04-28,Meridian Medical Supply,MS-1091,20,8.9
+PO882609,4,Lakeshore Main,2026-04-28,Meridian Medical Supply,MS-1021,50,11.8
+PO882612,1,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1060,30,71.0
+PO882612,2,Westgate Children's,2026-02-02,Meridian Medical Supply,MS-1031,20,4.9
+PO882617,1,Bayview,2026-05-12,Meridian Medical Supply,MS-1020,100,14.2
+PO882621,1,Pine Hill,2025-11-11,Meridian Medical Supply,MS-1001,30,6.4
+PO882621,2,Pine Hill,2025-11-11,Meridian Medical Supply,MS-1021,80,11.8
+PO882626,1,Westgate Children's,2026-08-20,Meridian Medical Supply,MS-1040,100,62.0
+PO882626,2,Westgate Children's,2026-08-20,Meridian Medical Supply,MS-1002,50,6.14
+PO882626,3,Westgate Children's,2026-08-20,Meridian Medical Supply,MS-1020,30,14.2
+PO882626,4,Westgate Children's,2026-08-20,Meridian Medical Supply,MS-1031,10,4.9
+PO882629,1,Northshore,2026-02-05,Meridian Medical Supply,MS-1080,30,5.6
+PO882629,2,Northshore,2026-02-05,Meridian Medical Supply,MS-1070,80,9.8
+PO882629,3,Northshore,2026-02-05,Meridian Medical Supply,MS-1021,30,11.8
+PO882632,1,Lakeshore Main,2026-09-02,Meridian Medical Supply,MS-1061,20,48.0
+PO882632,2,Lakeshore Main,2026-09-02,Meridian Medical Supply,MS-1081,10,3.1
+PO882632,3,Lakeshore Main,2026-09-02,Meridian Medical Supply,MS-1021,100,11.33
+PO882632,4,Lakeshore Main,2026-09-02,Meridian Medical Supply,MS-1041,100,7.2
+PO882635,1,Westgate Children's,2025-12-07,Meridian Medical Supply,MS-1090,20,12.4
+PO882635,2,Westgate Children's,2025-12-07,Meridian Medical Supply,MS-1060,80,71.0
+PO882635,3,Westgate Children's,2025-12-07,Meridian Medical Supply,MS-1051,80,29.5
+PO882636,1,Riverside,2026-03-13,Meridian Medical Supply,MS-1021,80,11.8
+PO882639,1,Bayview,2026-02-08,Meridian Medical Supply,MS-1081,30,3.1
+PO882639,2,Bayview,2026-02-08,Meridian Medical Supply,MS-1060,100,71.0
+PO882639,3,Bayview,2026-02-08,Meridian Medical Supply,MS-1070,10,9.8
+PO882639,4,Bayview,2026-02-08,Meridian Medical Supply,MS-1020,50,14.2
+PO882644,1,Northshore,2026-03-29,Meridian Medical Supply,MS-1031,10,4.9
+PO882644,2,Northshore,2026-03-29,Meridian Medical Supply,MS-1001,80,6.4
+PO882644,3,Northshore,2026-03-29,Meridian Medical Supply,MS-1010,10,2.15
+PO882644,4,Northshore,2026-03-29,Meridian Medical Supply,MS-1020,100,14.2
+PO882646,1,Lakeshore Main,2026-07-08,Meridian Medical Supply,MS-1002,30,6.4
+PO882647,1,Bayview,2026-07-11,Meridian Medical Supply,MS-1051,20,29.5
+PO882648,1,Lakeshore Main,2026-08-09,Meridian Medical Supply,MS-1050,100,44.0
+PO882648,2,Lakeshore Main,2026-08-09,Meridian Medical Supply,MS-1021,50,11.8
+PO882649,1,Westgate Children's,2026-09-06,Meridian Medical Supply,MS-1041,50,7.2
+PO882649,2,Westgate Children's,2026-09-06,Meridian Medical Supply,MS-1070,10,9.8
+PO882651,1,Riverside,2026-01-16,Meridian Medical Supply,MS-1071,50,33.0
+PO882651,2,Riverside,2026-01-16,Meridian Medical Supply,MS-1060,100,71.0
+PO882651,3,Riverside,2026-01-16,Meridian Medical Supply,MS-1080,20,5.6
+PO882651,4,Riverside,2026-01-16,Meridian Medical Supply,MS-1041,20,7.2
+PO882655,1,Pine Hill,2026-06-25,Meridian Medical Supply,MS-1011,10,39.36
+PO882655,2,Pine Hill,2026-06-25,Meridian Medical Supply,MS-1030,100,38.5
+PO882657,1,Northshore,2025-11-26,Meridian Medical Supply,MS-1090,80,12.4
+PO882657,2,Northshore,2025-11-26,Meridian Medical Supply,MS-1001,100,6.4
+PO882657,3,Northshore,2025-11-26,Meridian Medical Supply,MS-1070,50,9.8
+PO882660,1,Riverside,2025-11-14,Meridian Medical Supply,MS-1090,10,12.4
+PO882660,2,Riverside,2025-11-14,Meridian Medical Supply,MS-1091,80,8.9
+PO882660,3,Riverside,2025-11-14,Meridian Medical Supply,MS-1021,100,11.8
+PO882660,4,Riverside,2025-11-14,Meridian Medical Supply,MS-1021,20,11.8
+PO882662,1,Westgate Children's,2025-12-25,Meridian Medical Supply,MS-1070,30,9.8
+PO882662,2,Westgate Children's,2025-12-25,Meridian Medical Supply,MS-1051,50,29.5
+PO882663,1,Lakeshore Main,2026-02-01,Meridian Medical Supply,MS-1091,80,8.9
+PO882663,2,Lakeshore Main,2026-02-01,Meridian Medical Supply,MS-1090,30,12.4

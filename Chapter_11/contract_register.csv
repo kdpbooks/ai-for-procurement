@@ -1,0 +1,81 @@
+contract_id,supplier,category,start_date,current_term_end,auto_renewal,renewal_term_months,notice_days,annual_value_usd,owner
+BW-2019-001,Frontier Group,Waste,2022-02-18,2027-02-17,Yes,36,30,363200.0,Procurement
+BW-2019-002,Silverline Logistics,Payment processing,2023-04-05,2025-04-04,No,,30,161100.0,
+BW-2019-003,Bayside Solutions,Telecom,2022-11-12,2026-11-11,No,,60,259700.0,Facilities
+BW-2019-004,Oakmont Systems,Store fixtures,2025-01-23,2029-01-22,Yes,12,60,165300.0,Facilities
+BW-2019-005,Maple Grove Logistics,Store fixtures,2022-09-02,2028-09-01,Yes,36,90,273000.0,Procurement
+BW-2019-006,Fairview Solutions,Uniforms,2025-02-04,2029-02-03,No,,60,30700.0,IT
+BW-2019-007,Westfield Logistics,Security services,2022-08-21,2023-08-20,No,,60,344800.0,Marketing
+BW-2019-008,Lowell Group,3PL,2025-06-17,2028-06-16,Yes,12,30,137400.0,IT
+BW-2019-009,Frontier Logistics,IT services,2024-10-23,2028-10-22,No,,30,2408700.0,Marketing
+BW-2019-010,Lowell Solutions,Marketing,2022-02-03,2027-02-02,Yes,12,60,284300.0,Logistics
+BW-2019-011,Ingram Group,Cleaning,2026-01-21,2030-01-20,No,,60,75100.0,IT
+BW-2019-012,Ashford Solutions,Cleaning,2023-04-18,2024-04-17,No,,60,336000.0,Facilities
+BW-2019-013,Fulton Group,IT software,2022-09-01,2026-08-31,No,,,59400.0,Procurement
+BW-2019-014,Riverbend Services,Store maintenance,2022-10-24,2027-10-23,Yes,36,180,178700.0,
+BW-2019-015,Brookside Supply,Uniforms,2026-04-29,2031-04-28,Yes,24,90,576500.0,Marketing
+BW-2019-016,Westfield Solutions,Marketing,2025-04-12,2027-04-11,Yes,12,30,24400.0,
+BW-2020-017,Summit Services,Store maintenance,2023-02-21,2028-02-20,Yes,36,120,214200.0,Facilities
+BW-2020-018,Colby Supply,Store fixtures,2023-11-14,2027-11-13,No,,,103600.0,Procurement
+BW-2020-019,Maple Grove Services,Uniforms,2023-04-09,2028-04-08,No,,30,108900.0,IT
+BW-2020-020,Whitman Supply,Store maintenance,2024-06-25,2027-06-24,No,,60,169800.0,Facilities
+BW-2020-021,Lakeview Partners,Insurance broker,2025-01-11,2028-01-10,No,,,493300.0,IT
+BW-2020-022,Westfield Systems,Freight,2024-04-29,2027-04-28,No,,30,111400.0,Marketing
+BW-2020-023,Dalton Supply,Freight,2026-01-06,2031-01-05,No,,30,303400.0,Facilities
+BW-2020-024,Brookside Logistics,Cleaning,2025-09-12,2027-09-11,Yes,12,30,515500.0,Facilities
+BW-2020-025,Jasper Services,Security services,2025-10-02,2027-10-01,No,,,113500.0,Facilities
+BW-2020-026,Kendall Systems,Cleaning,2025-04-15,2030-04-14,Yes,12,,138100.0,Logistics
+BW-2020-027,Brookside Partners,Security services,2023-11-27,2025-11-26,No,,30,216600.0,IT
+BW-2020-028,Sterling Partners,IT services,2024-05-31,2027-05-30,Yes,12,60,1217300.0,Marketing
+BW-2020-029,Tri-State Services,Insurance broker,2025-10-28,2027-10-27,No,,30,325800.0,
+BW-2020-030,Quincy Logistics,Cleaning,2025-08-17,2027-08-16,Yes,12,60,295900.0,Marketing
+BW-2020-031,Tri-State Logistics,Marketing,2023-03-29,2025-03-28,No,,,233400.0,Marketing
+BW-2020-032,Hale Logistics,IT services,2022-12-07,2027-12-06,Yes,36,180,185000.0,Facilities
+BW-2021-033,Ingram Services,Cleaning,2025-08-02,2030-08-01,No,,30,824300.0,Facilities
+BW-2021-034,Thornton Group,Telecom,2026-01-14,2027-01-13,No,,,203700.0,Procurement
+BW-2021-035,Allied Systems,Security services,2023-08-20,2026-08-19,No,,,123300.0,Finance
+BW-2021-036,Northwind Logistics,IT software,2022-08-06,2023-08-05,No,,,117700.0,Finance
+BW-2021-037,Evergreen Supply,Freight,2026-03-20,2031-03-19,No,,60,289800.0,
+BW-2021-038,Easton Partners,IT software,2023-08-08,2027-08-07,Yes,12,180,242500.0,Finance
+BW-2021-039,Ridge Solutions,Insurance broker,2024-02-15,2027-02-14,Yes,12,180,733300.0,Logistics
+BW-2021-040,Liberty Group,Uniforms,2023-02-08,2024-02-07,No,,60,364200.0,Facilities
+BW-2021-041,Thornbury Services,Uniforms,2026-04-11,2029-04-10,No,,30,328300.0,Marketing
+BW-2021-042,Fulton Logistics,Waste,2023-12-12,2027-12-11,Yes,12,180,135200.0,
+BW-2021-043,Maple Grove Systems,Freight,2023-07-11,2028-07-10,No,,,1183500.0,Procurement
+BW-2021-044,Pioneer Systems,Insurance broker,2024-07-31,2025-07-30,No,,30,76100.0,Procurement
+BW-2021-045,Vance Supply,Freight,2023-12-24,2026-12-23,Yes,12,60,80100.0,
+BW-2021-046,Easton Services,Payment processing,2025-09-08,2029-09-07,Yes,24,90,57400.0,
+BW-2021-047,Belmont Services,Packaging,2024-12-29,2026-12-28,Yes,12,60,1173100.0,Logistics
+BW-2021-048,Redstone Group,Store maintenance,2022-09-06,2028-09-05,Yes,24,,214300.0,Marketing
+BW-2022-049,Harbor Group,IT services,2024-02-13,2026-02-12,No,,30,424900.0,IT
+BW-2022-050,Colby Group,Store fixtures,2025-05-01,2030-04-30,No,,,1729700.0,Facilities
+BW-2022-051,Ingram Logistics,Freight,2023-03-26,2028-03-25,Yes,24,90,133100.0,Procurement
+BW-2022-052,Union Group,Cleaning,2026-04-09,2031-04-08,Yes,12,60,52400.0,Facilities
+BW-2022-053,Kendall Logistics,Packaging,2024-08-03,2027-08-02,No,,30,191700.0,IT
+BW-2022-054,Highland Partners,Store maintenance,2022-10-25,2027-10-24,Yes,24,60,659300.0,Finance
+BW-2022-055,Thornton Logistics,Consulting,2024-10-12,2029-10-11,No,,30,245700.0,Logistics
+BW-2022-056,Vance Systems,Telecom,2024-04-28,2026-04-27,No,,,58100.0,Facilities
+BW-2022-057,Jasper Systems,Marketing,2022-07-05,2025-07-04,No,,60,415900.0,Procurement
+BW-2022-058,Whitman Partners,Marketing,2022-04-12,2025-04-11,No,,30,283100.0,
+BW-2022-059,Yardley Group,Payment processing,2022-01-21,2024-01-20,No,,,130000.0,Finance
+BW-2022-060,Marlow Systems,IT software,2024-10-08,2027-10-07,No,,,149400.0,Facilities
+BW-2022-061,Stonebridge Supply,Marketing,2022-07-21,2027-07-20,Yes,24,90,93400.0,Marketing
+BW-2022-062,Fairview Logistics,Waste,2022-11-17,2028-11-16,Yes,36,30,100500.0,IT
+BW-2022-063,Lakeview Logistics,IT services,2022-04-02,2025-04-01,No,,60,105600.0,Marketing
+BW-2022-064,Kingsley Partners,Waste,2025-09-14,2028-09-13,Yes,12,,178000.0,Finance
+BW-2023-065,Vance Services,Payment processing,2022-10-13,2025-10-12,No,,,170800.0,IT
+BW-2023-066,Lakeview Supply,Store fixtures,2024-07-03,2029-07-02,Yes,36,60,107900.0,Finance
+BW-2023-067,Fairview Systems,Consulting,2024-08-12,2027-08-11,No,,60,127900.0,Finance
+BW-2023-068,Hollis Supply,Freight,2022-07-15,2025-07-14,No,,,236400.0,IT
+BW-2023-069,Allied Partners,Packaging,2025-06-23,2029-06-22,No,,30,530900.0,IT
+BW-2023-070,Thornbury Group,Marketing,2024-01-09,2027-01-08,Yes,12,90,616000.0,
+BW-2023-071,Arden Services,Insurance broker,2022-12-07,2025-12-06,No,,60,99800.0,Logistics
+BW-2023-072,Colby Solutions,Insurance broker,2025-07-09,2027-07-08,No,,,266300.0,
+BW-2023-073,Westfield Services,3PL,2025-09-19,2029-09-18,Yes,12,90,150700.0,Procurement
+BW-2023-074,Eastgate Logistics,Waste,2024-03-07,2029-03-06,Yes,12,120,30300.0,Procurement
+BW-2023-075,Prescott Logistics,Cleaning,2022-04-22,2025-04-21,No,,,148400.0,Finance
+BW-2023-076,Granite Systems,Packaging,2025-06-01,2028-05-31,Yes,12,120,692700.0,Marketing
+BW-2023-077,Fairview Partners,Cleaning,2024-10-31,2025-10-30,No,,30,138200.0,Finance
+BW-2023-078,Brookside Group,Insurance broker,2025-01-21,2030-01-20,Yes,12,30,164900.0,IT
+BW-2023-079,Silverline Partners,Store maintenance,2022-07-31,2023-07-30,No,,,225200.0,Finance
+BW-2023-080,Belmont Group,Store fixtures,2025-02-09,2029-02-08,Yes,12,90,131800.0,Logistics

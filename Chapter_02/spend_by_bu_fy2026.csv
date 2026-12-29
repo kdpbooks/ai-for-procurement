@@ -1,0 +1,27 @@
+business_unit,category,period,amount,note
+Food Service,Packaging,FY2026,1237285.0,
+Food Service,Freight,FY2026,2124257.0,
+Food Service,MRO,FY2026,1926401.0,
+Food Service,Services,FY2026,887421.0,
+Food Service,IT,FY2026,992939.0,
+Food Service,Packaging,FY2026,-184000.0,Volume rebate
+Food Service,Subtotal,FY2026,7168303.0,
+Retail Brands,Packaging,FY2026,2046023.0,
+Retail Brands,Freight,FY2026,955247.0,
+Retail Brands,MRO,FY2026,1640024.0,
+Retail Brands,Services,FY2026,2160853.0,
+Retail Brands,IT,FY2026,438326.0,
+Retail Brands,Freight,FY2026,-62500.0,Carrier claim refund
+Retail Brands,Subtotal,FY2026,7240473.0,
+Private Label,Packaging,FY2026,752.1,USD thousands
+Private Label,Freight,FY2026,1131.4,USD thousands
+Private Label,MRO,FY2026,1433.4,USD thousands
+Private Label,Services,FY2026,1426.5,USD thousands
+Private Label,IT,FY2026,1368.7,USD thousands
+Private Label,Subtotal,FY2026,6112.1,USD thousands
+Ingredients Sales,Packaging,FY2026,2096058.0,
+Ingredients Sales,Freight,FY2026,1107623.0,
+Ingredients Sales,MRO,FY2026,196945.0,
+Ingredients Sales,Services,FY2026,1481041.0,
+Ingredients Sales,IT,FY2026,651747.0,
+Ingredients Sales,Subtotal,FY2026,5533414.0,

@@ -1,0 +1,49 @@
+supplier_id,supplier_name,category,annual_spend_usd,contract_end,on_time_pct,open_quality_issues,single_source
+S1001,Ramsey Systems,Software,292300.0,2027-02-20,92.9,4,False
+S1002,Frontier Trucking,Truckload,156600.0,2027-02-21,100.0,0,False
+S1003,Lowell Corrugated,Corrugated,653400.0,2027-12-23,90.9,0,False
+S1004,Keystone Milling Co.,Ingredients,500200.0,2028-02-18,85.6,4,False
+S1005,Stonebridge Trucking,Truckload,350200.0,2027-11-07,90.1,0,True
+S1006,Yardley Label Co.,Labels,160800.0,2028-01-18,94.5,1,False
+S1007,Kingsley Systems,Software,762300.0,2027-03-13,95.7,0,False
+S1008,Lowell Bearing & Drive,Spare parts,249400.0,2027-08-26,98.0,0,False
+S1009,Yardley Box Company,Corrugated,370900.0,2028-08-26,88.7,0,False
+S1010,Orland Workforce,Temporary labor,126500.0,2028-05-10,90.2,1,True
+S1011,Midland Ingredients,Ingredients,1323500.0,2027-05-28,86.3,2,False
+S1012,Heartland Industrial Supply,Spare parts,28700.0,2028-07-25,87.6,0,False
+S1013,Evergreen Software,Software,211300.0,2026-12-26,85.2,0,False
+S1014,Bayside Industrial Supply,Spare parts,210800.0,2028-07-20,90.9,3,False
+S1015,Carver Films Inc.,Flexible films,603300.0,2027-11-17,87.7,0,True
+S1016,Belmont Transport,Truckload,563500.0,2028-10-24,95.4,0,False
+S1017,Canyon Workforce,Temporary labor,866400.0,2027-07-02,89.6,1,False
+S1018,Fairview Milling Co.,Ingredients,542400.0,2027-10-08,89.6,0,False
+S1019,Union Corrugated,Corrugated,87000.0,2028-10-21,92.7,0,False
+S1020,Yardley Systems,Software,238900.0,2028-03-27,91.4,1,False
+S1021,Jasper Sanitation,Sanitation,928500.0,2028-03-21,94.5,1,False
+S1022,Belmont Trucking,Truckload,1004700.0,2028-07-17,92.8,2,False
+S1023,Frontier Flexible Packaging,Flexible films,360100.0,2026-12-22,81.2,2,False
+S1024,Central Corrugated,Corrugated,960700.0,2028-02-22,86.1,1,False
+S1025,Southport Label Co.,Labels,2051100.0,2026-12-06,89.8,0,False
+S1026,Redstone Workforce,Temporary labor,924600.0,2027-04-08,93.9,3,True
+S1027,Upton Printing,Labels,734600.0,2028-04-22,95.0,1,False
+S1028,Maple Grove Bearing & Drive,Spare parts,696900.0,2027-11-20,93.7,3,True
+S1029,Norris Industrial Supply,Spare parts,305000.0,2027-04-12,97.7,1,False
+S1030,Cedar Corrugated,Corrugated,208900.0,2027-11-06,92.6,0,False
+S1031,Quincy Ingredients,Ingredients,68200.0,2028-08-23,100.0,0,False
+S1032,Upton Box Company,Corrugated,247600.0,2028-09-19,100.0,4,True
+S1033,Eastgate Transport,Truckload,745700.0,2026-11-29,81.9,2,False
+S1034,Tri-State Corrugated,Corrugated,398700.0,2028-07-05,95.9,0,False
+S1035,North Systems,Software,132200.0,2028-01-06,91.2,0,False
+S1036,Yardley Transport,Truckload,70900.0,2027-07-26,95.3,2,False
+S1037,Jasper Trucking,Truckload,364600.0,2027-04-22,93.5,0,False
+S1038,Colby Corrugated,Corrugated,148200.0,2028-01-08,92.5,0,False
+S1039,Upton Software,Software,58800.0,2027-06-18,100.0,1,False
+S1040,Ramsey Transport,Truckload,651300.0,2027-12-08,100.0,0,False
+S1041,Highland Flexible Packaging,Flexible films,246200.0,2028-05-22,91.1,2,False
+S1042,Riverbend Ingredients,Ingredients,662800.0,2028-01-04,95.7,0,False
+S1043,Liberty Lubricants,Lubricants,126900.0,2026-12-12,92.7,2,False
+S1044,Kendall Box Company,Corrugated,282900.0,2028-06-08,91.1,0,False
+S1045,Vance Hygiene Services,Sanitation,948300.0,2028-10-26,90.4,0,False
+S1046,Thornton Systems,Software,351500.0,2028-01-11,90.7,0,False
+S1047,Westfield Staffing,Temporary labor,314600.0,2027-05-01,85.7,1,False
+S1048,Heartland Trucking,Truckload,705900.0,2028-06-26,91.1,2,False

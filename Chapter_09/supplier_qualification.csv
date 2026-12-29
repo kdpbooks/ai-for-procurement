@@ -1,0 +1,7 @@
+supplier,quality_audit_score,ppm_last_12m,on_time_last_12m,financial_risk,capacity_check,notes
+Ingram Machining,82,640,91,Low,OK,"Incumbent, 2 of 3 incumbents"
+Colby Precision,88,310,95,Low,OK,Incumbent
+Kendall Precision,90,,,Low,OK for shafts and flanges,"New, quotes 2 families only"
+Tri-Valle Mecanizados,76,,,Medium,OK,"New, Mexico, IATF 16949 certified"
+Hale Manufacturing,84,,,Low,Tight on housings,New
+Easton CNC,86,,,High,OK,New; lost largest customer in 2026

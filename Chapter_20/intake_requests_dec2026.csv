@@ -1,0 +1,29 @@
+request_id,department,request,estimated_value_usd,requester_urgency,existing_contract,date_submitted
+R-1201,Marketing,"New creative agency for spring campaign, 6 months",480000,High,No,2026-12-09
+R-1202,Store Ops,Replacement floor scrubbers for 12 stores,96000,Medium,No,2026-12-09
+R-1203,IT,Renewal of help desk software (current vendor),74000,Medium,Yes,2026-12-02
+R-1204,HR,Online training platform for store staff,38000,Low,No,2026-12-07
+R-1205,Store Ops,"Emergency HVAC repair, Phoenix store",18500,High,Yes,2026-12-07
+R-1206,Finance,Audit firm for internal controls review,120000,Medium,No,2026-12-07
+R-1207,Marketing,"Survey tool licenses, 5 users",2400,Low,No,2026-12-05
+R-1208,Logistics,Additional trailers rental for holiday peak,64000,High,Yes,2026-12-06
+R-1209,Store Ops,Holiday decoration kits for 140 stores,211000,High,No,2026-12-08
+R-1210,IT,"AI meeting assistant for the sales team, 60 users",21600,Medium,No,2026-12-02
+R-1211,Legal,Outside counsel for lease negotiations,90000,Medium,No,2026-12-09
+R-1212,Facilities,"Office chairs for HQ, 80 units",36000,Low,Yes,2026-12-01
+R-1213,Marketing,"Influencer campaign, 10 creators",150000,High,No,2026-12-07
+R-1214,HR,Background check provider for store hires,55000,Medium,Yes,2026-12-03
+R-1215,Store Ops,"Security cameras upgrade, 20 stores",340000,Medium,No,2026-12-03
+R-1216,Logistics,"Temporary warehouse labor, Reno DC, 8 weeks",230000,High,Yes,2026-12-06
+R-1217,IT,"Laptops for new hires, 25 units",31000,Medium,Yes,2026-12-03
+R-1218,Finance,Expense management software,48000,Medium,No,2026-12-09
+R-1219,Marketing,"Printing of in-store signage, Q1",82000,Medium,Yes,2026-12-02
+R-1220,Store Ops,Pest control service for 3 new stores,9600,Medium,Yes,2026-12-07
+R-1221,Customer Service,Chatbot vendor for website customer service,145000,Medium,No,2026-12-07
+R-1222,HR,"Team offsite venue, 40 people",14000,Low,No,2026-12-01
+R-1223,IT,Penetration test of e-commerce site,42000,High,No,2026-12-02
+R-1224,Store Ops,Uniforms for seasonal staff,19000,High,Yes,2026-12-07
+R-1225,Logistics,Pallet wrap and packaging supplies,27000,Medium,Yes,2026-12-09
+R-1226,Marketing,"Photo shoot for catalog, freelance photographer",8500,Medium,No,2026-12-08
+R-1227,Facilities,HQ cafeteria service provider,260000,Low,No,2026-12-07
+R-1228,Store Ops,Snow removal for 30 northern stores,175000,High,No,2026-11-30

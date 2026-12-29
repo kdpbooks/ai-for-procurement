@@ -1,0 +1,41 @@
+part_number,part_family,description,material,process,drawing_rev,annual_volume,critical_characteristics,current_price,current_supplier
+HP-41008,Shafts,Pump shaft 008,Steel 4140,CNC turning,D,1500,7,52.86,Colby Precision
+HP-41018,Shafts,Pump shaft 018,Steel 4140,CNC turning,D,4000,3,77.89,Ramsey Tool & Die
+HP-41033,Shafts,Pump shaft 033,Steel 4140,CNC turning,D,6000,6,45.14,Ramsey Tool & Die
+HP-41046,Shafts,Pump shaft 046,Steel 4140,CNC turning,F,6000,4,23.88,Ramsey Tool & Die
+HP-41060,Shafts,Pump shaft 060,Steel 4140,CNC turning,E,4000,2,36.85,Ingram Machining
+HP-41077,Shafts,Pump shaft 077,Steel 4140,CNC turning,F,2500,7,88.2,Colby Precision
+HP-41081,Shafts,Pump shaft 081,Steel 4140,CNC turning,D,800,7,63.47,Ramsey Tool & Die
+HP-41098,Shafts,Pump shaft 098,Steel 4140,CNC turning,E,4000,3,18.47,Colby Precision
+HP-41103,Housings,Bearing housing 103,"Ductile iron casting, machined",CNC milling,F,300,7,294.31,Ingram Machining
+HP-41118,Housings,Bearing housing 118,"Ductile iron casting, machined",CNC milling,E,1000,6,257.17,Ramsey Tool & Die
+HP-41128,Housings,Bearing housing 128,"Ductile iron casting, machined",CNC milling,D,200,5,106.22,Ramsey Tool & Die
+HP-41132,Housings,Bearing housing 132,"Ductile iron casting, machined",CNC milling,C,750,3,77.82,Colby Precision
+HP-41146,Housings,Bearing housing 146,"Ductile iron casting, machined",CNC milling,D,1000,7,145.42,Ingram Machining
+HP-41154,Housings,Bearing housing 154,"Ductile iron casting, machined",CNC milling,C,200,9,244.2,Ingram Machining
+HP-41166,Housings,Bearing housing 166,"Ductile iron casting, machined",CNC milling,E,1250,7,260.0,Ingram Machining
+HP-41178,Housings,Bearing housing 178,"Ductile iron casting, machined",CNC milling,F,200,5,214.02,Ingram Machining
+HP-41188,Flanges,Discharge flange 188,Steel A105,CNC turning and milling,D,3000,3,41.16,Ramsey Tool & Die
+HP-41204,Flanges,Discharge flange 204,Steel A105,CNC turning and milling,E,4000,6,97.46,Ingram Machining
+HP-41219,Flanges,Discharge flange 219,Steel A105,CNC turning and milling,E,6000,5,52.04,Ingram Machining
+HP-41224,Flanges,Discharge flange 224,Steel A105,CNC turning and milling,D,400,8,70.07,Colby Precision
+HP-41230,Flanges,Discharge flange 230,Steel A105,CNC turning and milling,C,3000,5,127.19,Colby Precision
+HP-41235,Flanges,Discharge flange 235,Steel A105,CNC turning and milling,F,6000,6,29.59,Ramsey Tool & Die
+HP-41241,Flanges,Discharge flange 241,Steel A105,CNC turning and milling,D,2500,7,92.49,Colby Precision
+HP-41246,Flanges,Discharge flange 246,Steel A105,CNC turning and milling,F,6000,7,33.05,Ingram Machining
+HP-41252,Impeller hubs,Impeller hub 252,Stainless 316,CNC turning,C,400,9,205.39,Ramsey Tool & Die
+HP-41257,Impeller hubs,Impeller hub 257,Stainless 316,CNC turning,F,1500,7,131.94,Colby Precision
+HP-41274,Impeller hubs,Impeller hub 274,Stainless 316,CNC turning,D,2500,5,72.25,Ingram Machining
+HP-41279,Impeller hubs,Impeller hub 279,Stainless 316,CNC turning,D,1200,6,94.8,Ingram Machining
+HP-41284,Impeller hubs,Impeller hub 284,Stainless 316,CNC turning,F,2500,4,147.82,Ingram Machining
+HP-41299,Impeller hubs,Impeller hub 299,Stainless 316,CNC turning,C,1500,3,144.49,Ramsey Tool & Die
+HP-41302,Impeller hubs,Impeller hub 302,Stainless 316,CNC turning,C,800,7,59.86,Ramsey Tool & Die
+HP-41317,Impeller hubs,Impeller hub 317,Stainless 316,CNC turning,D,6000,6,75.59,Ramsey Tool & Die
+HP-41329,Brackets,Mounting bracket 329,Aluminum 6061,CNC milling,D,1200,7,8.46,Ingram Machining
+HP-41346,Brackets,Mounting bracket 346,Aluminum 6061,CNC milling,C,600,8,37.09,Ramsey Tool & Die
+HP-41359,Brackets,Mounting bracket 359,Aluminum 6061,CNC milling,E,1200,6,40.76,Colby Precision
+HP-41370,Brackets,Mounting bracket 370,Aluminum 6061,CNC milling,D,6000,8,33.83,Colby Precision
+HP-41383,Brackets,Mounting bracket 383,Aluminum 6061,CNC milling,E,4000,9,9.84,Colby Precision
+HP-41386,Brackets,Mounting bracket 386,Aluminum 6061,CNC milling,E,4000,9,56.16,Colby Precision
+HP-41390,Brackets,Mounting bracket 390,Aluminum 6061,CNC milling,D,600,3,49.04,Ramsey Tool & Die
+HP-41403,Brackets,Mounting bracket 403,Aluminum 6061,CNC milling,C,2000,4,41.16,Ingram Machining

@@ -1,0 +1,11 @@
+INGRAM MACHINING - QUARTERLY BUSINESS REVIEW INPUTS (Halberd Industrial, prepared by the buyer, December 2026)
+
+Relationship: supplier since 2014. 2026 award (chapter 9): bearing housings only, about $1.0 million a year from April 2027.
+Flanges, impeller hubs, shafts and brackets move to other suppliers between April and June 2027 (net loss for Ingram: about $1.5 million a year).
+Open topics:
+- Transition: Ingram must keep supplying the transferring parts until the new suppliers' PPAP approval (planned May 2027). Risk: Ingram deprioritizes Halberd.
+- Quality: two customer escapes in 2026 (wrong thread on a flange, burr in a housing bore). Burr claims recurring since December 2025; 8D requested, still open.
+- Pricing: Ingram asked informally for +4% on housings citing scrap and energy. No formal request.
+- Tooling: Halberd owns the housing fixtures at Ingram (asset tags H-1102 to H-1109). Confirm condition and maintenance.
+- Engineering: Ingram proposed a design change on housing HP-41103 that removes one machining operation (estimated -6% cost). Not reviewed by Halberd engineering yet.
+Attendees planned: Ingram - CEO, quality manager, account manager. Halberd - purchasing manager, buyer, supplier quality engineer.

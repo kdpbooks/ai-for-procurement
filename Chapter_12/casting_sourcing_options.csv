@@ -1,0 +1,4 @@
+option,origin,unit_price_usd,freight_per_unit,duty_rate_pct,brokerage_per_unit,lead_time_weeks,moq,inventory_carrying_pct_per_year
+Domestic foundry (Ohio),US,48.6,1.1,0,0.0,6,200,20
+Mexican foundry,MX,41.2,2.4,0,0.35,9,500,20
+Asian foundry,Other,33.8,4.6,0,0.4,16,2000,20

@@ -1,0 +1,11 @@
+supplier,state,plant_distance_miles,healthcare_share_pct,healthcare_accreditation,capacity_lbs_week,free_capacity_lbs_week,rfid_tracking,backup_plant,years_in_healthcare,revenue_musd,healthcare_references
+Great Lakes Healthcare Linen,MI,45,95,HLAC,1800000,260000,Yes,Yes (2nd plant 80 mi),22,68,4
+Northwind Textile Services,WI,120,40,TRSA Hygienically Clean Healthcare,2400000,500000,Yes,Yes,9,140,3
+Crescent Laundry Co.,MI,30,15,None,600000,180000,No,No,3,18,2
+Midland Medical Linen,IN,95,100,HLAC,900000,120000,Partial,No,15,31,5
+Summit Linen Solutions,OH,210,70,HLAC,3000000,700000,Yes,Yes (3 plants),18,260,5
+Bayside Uniform & Linen,MI,25,20,None,450000,90000,No,No,2,12,1
+Heartland Hospital Laundry,IL,160,100,HLAC,1200000,300000,Yes,Yes,26,52,4
+Riverbend Textile Care,MI,60,55,TRSA Hygienically Clean Healthcare,1100000,210000,Yes,No,7,40,3
+Eastgate Linen Services,OH,140,35,None,1500000,400000,Partial,Yes,5,75,2
+Pioneer Health Textiles,MI,70,90,HLAC,700000,60000,Yes,No,11,24,3

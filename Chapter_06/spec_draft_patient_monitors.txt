@@ -1,0 +1,17 @@
+LAKESHORE HEALTH - DRAFT SPECIFICATION - BEDSIDE PATIENT MONITORS (MED-SURG UNITS)
+Prepared by: Clinical engineering and nursing informatics. Draft 2, for procurement review.
+
+1. Quantity: 180 bedside monitors for 6 hospitals, plus 12 central stations.
+2. Display: 15.6-inch color touchscreen, 1920 x 1080, with the manufacturer's "ClearView" waveform rendering.
+3. Parameters: ECG (3/5 lead), SpO2, non-invasive blood pressure, temperature, respiration rate.
+4. SpO2 technology: must use the "PulseTrue Signal Extraction" algorithm.
+5. Must be compatible with the existing central station model CS-9000 currently installed in 2 hospitals.
+6. Battery: minimum 4 hours of operation.
+7. Weight: no more than 4.8 kg (10.6 lb).
+8. Network: wired and wireless; HL7 interface to the electronic health record.
+9. Alarms: configurable, compliant with applicable standards for medical electrical equipment alarm systems.
+10. Cables and sensors: reusable SpO2 sensors of the "PulseTrue" range only.
+11. Service: 5-year warranty, on-site service within 4 hours, loaner units.
+12. Training: on-site training for 1,200 nurses.
+13. The supplier must have been the incumbent supplier of patient monitors to an academic medical center in the state for at least 5 years.
+14. Delivery: all units within 60 days of order.

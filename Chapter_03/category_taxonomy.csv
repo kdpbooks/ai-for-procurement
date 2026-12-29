@@ -1,0 +1,31 @@
+l1,l2,l3,category_code
+Direct materials,Ingredients,Grains and flours,DM-ING-01
+Direct materials,Ingredients,Sweeteners,DM-ING-02
+Direct materials,Ingredients,Oils and fats,DM-ING-03
+Direct materials,Ingredients,Dairy and eggs,DM-ING-04
+Direct materials,Ingredients,"Nuts, fruits and inclusions",DM-ING-05
+Direct materials,Ingredients,Flavors and minor ingredients,DM-ING-06
+Direct materials,Packaging,Flexible films,DM-PKG-01
+Direct materials,Packaging,Corrugated,DM-PKG-02
+Direct materials,Packaging,Folding cartons,DM-PKG-03
+Direct materials,Packaging,Labels,DM-PKG-04
+Logistics,Freight,Truckload,IND-LOG-01
+Logistics,Freight,LTL and parcel,IND-LOG-02
+Logistics,Warehousing,Third-party warehousing,IND-LOG-03
+Indirect,MRO,Spare parts and bearings,IND-MRO-01
+Indirect,MRO,Lubricants and chemicals,IND-MRO-02
+Indirect,MRO,PPE and safety,IND-MRO-03
+Indirect,Facilities,Sanitation services,IND-FAC-01
+Indirect,Facilities,Pest control,IND-FAC-02
+Indirect,Facilities,Waste and recycling,IND-FAC-03
+Indirect,Energy,Electricity,IND-ENE-01
+Indirect,Energy,Natural gas,IND-ENE-02
+Indirect,IT,Software and SaaS,IND-IT-01
+Indirect,IT,Hardware,IND-IT-02
+Indirect,IT,Telecom,IND-IT-03
+Indirect,Professional services,Consulting,IND-PRO-01
+Indirect,Professional services,Legal,IND-PRO-02
+Indirect,Professional services,Temporary labor,IND-PRO-03
+Indirect,Marketing,Agencies and media,IND-MKT-01
+Indirect,Travel and events,Travel and events,IND-TRV-01
+Indirect,Office,Office supplies and services,IND-OFF-01

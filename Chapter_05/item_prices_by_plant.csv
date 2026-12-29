@@ -1,0 +1,204 @@
+item_code,description,plant,uom,unit_price,annual_qty
+MRO-0001,Bearing 6205-2RS,Fresno,EA,65.31,1072
+MRO-0001,Bearing 6205-2RS,Macon,EA,79.33,295
+MRO-0001,Bearing 6205-2RS,Joliet,EA,78.57,101
+MRO-0002,Bearing 6206-2RS,Dayton,EA,89.74,30
+MRO-0002,Bearing 6206-2RS,Fresno,EA,105.66,624
+MRO-0002,Bearing 6206-2RS,Macon,EA,96.41,48
+MRO-0002,Bearing 6206-2RS,Joliet,EA,92.65,49
+MRO-0003,Bearing 6305-ZZ,Fresno,EA,152.5,66
+MRO-0003,Bearing 6305-ZZ,Macon,EA,153.66,74
+MRO-0003,Bearing 6305-ZZ,Joliet,EA,131.0,229
+MRO-0004,Pillow block bearing 1 in,Dayton,EA,23.34,333
+MRO-0004,Pillow block bearing 1 in,Macon,EA,21.96,448
+MRO-0005,V-belt B52,Dayton,EA,14.21,223
+MRO-0005,V-belt B52,Fresno,EA,13.93,956
+MRO-0005,V-belt B52,Joliet,EA,15.76,38
+MRO-0006,V-belt A42,Dayton,EA,33.35,39
+MRO-0006,V-belt A42,Macon,EA,37.11,162
+MRO-0006,V-belt A42,Joliet,EA,35.86,871
+MRO-0007,V-belt 3VX500,Fresno,EA,20.17,96
+MRO-0007,V-belt 3VX500,Macon,EA,15.89,83
+MRO-0007,V-belt 3VX500,Joliet,EA,18.61,36
+MRO-0008,Timing belt 450H,Dayton,EA,118.66,179
+MRO-0008,Timing belt 450H,Macon,EA,115.16,263
+MRO-0008,Timing belt 450H,Joliet,EA,121.68,85
+MRO-0009,"Nitrile gloves blue, box of 1000",Dayton,EA,94.78,86
+MRO-0009,"Nitrile gloves blue, box of 1000",Fresno,EA,100.2,74
+MRO-0009,"Nitrile gloves blue, box of 1000",Macon,EA,91.01,153
+MRO-0009,"Nitrile gloves blue, box of 1000",Joliet,CS,962.7,7
+MRO-0010,"Vinyl gloves, case 1000",Dayton,EA,35.95,485
+MRO-0010,"Vinyl gloves, case 1000",Fresno,EA,34.22,19
+MRO-0010,"Vinyl gloves, case 1000",Macon,EA,31.82,189
+MRO-0010,"Vinyl gloves, case 1000",Joliet,EA,37.24,166
+MRO-0011,"Cut-resistant gloves, pair",Dayton,EA,20.64,402
+MRO-0011,"Cut-resistant gloves, pair",Macon,EA,16.62,82
+MRO-0011,"Cut-resistant gloves, pair",Joliet,EA,16.92,57
+MRO-0012,"Hairnets, box of 1000",Dayton,EA,19.79,253
+MRO-0012,"Hairnets, box of 1000",Fresno,EA,22.07,465
+MRO-0012,"Hairnets, box of 1000",Macon,EA,19.55,96
+MRO-0012,"Hairnets, box of 1000",Joliet,CS,221.7,12
+MRO-0013,"Beard nets, case 1000",Fresno,EA,19.89,108
+MRO-0013,"Beard nets, case 1000",Macon,EA,22.07,110
+MRO-0014,"Ear plugs, box 200",Dayton,EA,34.4,117
+MRO-0014,"Ear plugs, box 200",Fresno,EA,32.41,322
+MRO-0014,"Ear plugs, box 200",Joliet,EA,28.38,625
+MRO-0015,"Safety glasses, clear",Dayton,EA,27.5,410
+MRO-0015,"Safety glasses, clear",Fresno,EA,26.91,138
+MRO-0015,"Safety glasses, clear",Joliet,EA,25.97,252
+MRO-0016,Face shield,Dayton,EA,14.28,85
+MRO-0016,Face shield,Fresno,EA,13.86,16
+MRO-0016,Face shield,Macon,EA,16.66,93
+MRO-0016,Face shield,Joliet,EA,14.45,399
+MRO-0017,"Food-grade lubricant H1, 5 gal",Dayton,EA,23.91,70
+MRO-0017,"Food-grade lubricant H1, 5 gal",Fresno,EA,20.19,316
+MRO-0017,"Food-grade lubricant H1, 5 gal",Macon,EA,24.22,64
+MRO-0017,"Food-grade lubricant H1, 5 gal",Joliet,EA,22.12,77
+MRO-0018,"Food-grade grease H1, tube",Dayton,EA,23.43,207
+MRO-0018,"Food-grade grease H1, tube",Macon,EA,20.61,37
+MRO-0018,"Food-grade grease H1, tube",Joliet,EA,25.41,181
+MRO-0019,"Degreaser, 5 gal",Dayton,EA,224.11,83
+MRO-0019,"Degreaser, 5 gal",Fresno,EA,222.39,192
+MRO-0019,"Degreaser, 5 gal",Joliet,EA,242.98,100
+MRO-0020,"Sanitizer quat, 5 gal",Dayton,EA,17.56,32
+MRO-0020,"Sanitizer quat, 5 gal",Macon,EA,16.58,24
+MRO-0020,"Sanitizer quat, 5 gal",Joliet,EA,14.18,1679
+MRO-0021,"Hand soap, case",Dayton,EA,40.74,165
+MRO-0021,"Hand soap, case",Fresno,EA,38.01,145
+MRO-0021,"Hand soap, case",Macon,EA,32.26,139
+MRO-0022,Proximity sensor M18,Dayton,EA,26.12,231
+MRO-0022,Proximity sensor M18,Fresno,EA,24.24,57
+MRO-0022,Proximity sensor M18,Macon,EA,23.16,384
+MRO-0022,Proximity sensor M18,Joliet,EA,29.72,424
+MRO-0023,Photoelectric sensor,Dayton,EA,83.26,657
+MRO-0023,Photoelectric sensor,Fresno,EA,84.16,125
+MRO-0023,Photoelectric sensor,Macon,EA,68.73,18
+MRO-0023,Photoelectric sensor,Joliet,EA,72.36,48
+MRO-0024,Limit switch,Dayton,EA,63.97,49
+MRO-0024,Limit switch,Fresno,EA,50.0,321
+MRO-0024,Limit switch,Macon,EA,60.08,145
+MRO-0024,Limit switch,Joliet,EA,50.25,146
+MRO-0025,Pneumatic cylinder 2x6,Dayton,EA,94.14,57
+MRO-0025,Pneumatic cylinder 2x6,Fresno,EA,111.48,329
+MRO-0025,Pneumatic cylinder 2x6,Macon,EA,92.16,39
+MRO-0025,Pneumatic cylinder 2x6,Joliet,EA,95.53,1408
+MRO-0026,Solenoid valve 1/4 in,Dayton,EA,66.54,374
+MRO-0026,Solenoid valve 1/4 in,Fresno,EA,64.68,30
+MRO-0026,Solenoid valve 1/4 in,Macon,EA,68.98,115
+MRO-0026,Solenoid valve 1/4 in,Joliet,EA,64.28,212
+MRO-0027,Air filter regulator,Dayton,EA,34.36,450
+MRO-0027,Air filter regulator,Fresno,EA,33.28,137
+MRO-0028,"Chain #60, 10 ft",Dayton,EA,9.53,378
+MRO-0028,"Chain #60, 10 ft",Fresno,EA,9.98,171
+MRO-0028,"Chain #60, 10 ft",Macon,EA,10.35,167
+MRO-0028,"Chain #60, 10 ft",Joliet,EA,8.35,72
+MRO-0029,"Chain #40, 10 ft",Fresno,EA,21.32,285
+MRO-0029,"Chain #40, 10 ft",Macon,EA,22.32,294
+MRO-0029,"Chain #40, 10 ft",Joliet,EA,21.8,85
+MRO-0030,Sprocket 60B15,Dayton,EA,6.89,663
+MRO-0030,Sprocket 60B15,Fresno,EA,6.86,133
+MRO-0030,Sprocket 60B15,Joliet,EA,7.09,31
+MRO-0031,"Seal kit, mixer",Dayton,EA,10.0,40
+MRO-0031,"Seal kit, mixer",Fresno,EA,9.27,353
+MRO-0031,"Seal kit, mixer",Macon,EA,9.09,309
+MRO-0031,"Seal kit, mixer",Joliet,EA,7.86,328
+MRO-0032,O-ring kit,Dayton,EA,27.24,214
+MRO-0032,O-ring kit,Fresno,EA,25.47,1459
+MRO-0032,O-ring kit,Macon,EA,26.42,113
+MRO-0032,O-ring kit,Joliet,EA,26.74,334
+MRO-0033,Gear motor 1/2 HP,Dayton,EA,23.53,60
+MRO-0033,Gear motor 1/2 HP,Macon,EA,25.64,151
+MRO-0033,Gear motor 1/2 HP,Joliet,EA,19.73,183
+MRO-0034,"Motor 1 HP, 3-phase",Dayton,EA,10.0,189
+MRO-0034,"Motor 1 HP, 3-phase",Fresno,EA,9.62,85
+MRO-0034,"Motor 1 HP, 3-phase",Macon,EA,9.42,43
+MRO-0034,"Motor 1 HP, 3-phase",Joliet,EA,11.15,216
+MRO-0035,VFD 2 HP,Dayton,EA,9.29,287
+MRO-0035,VFD 2 HP,Fresno,EA,8.92,44
+MRO-0035,VFD 2 HP,Joliet,EA,8.02,125
+MRO-0036,Contactor 25 A,Dayton,EA,43.27,237
+MRO-0036,Contactor 25 A,Fresno,EA,47.25,197
+MRO-0036,Contactor 25 A,Macon,EA,37.36,714
+MRO-0036,Contactor 25 A,Joliet,EA,36.63,150
+MRO-0037,"Fuse 30 A, box 10",Dayton,EA,107.83,479
+MRO-0037,"Fuse 30 A, box 10",Fresno,EA,105.33,266
+MRO-0037,"Fuse 30 A, box 10",Joliet,EA,101.74,471
+MRO-0038,Relay 24 V,Dayton,EA,15.61,142
+MRO-0038,Relay 24 V,Fresno,EA,15.84,101
+MRO-0038,Relay 24 V,Macon,EA,17.28,107
+MRO-0038,Relay 24 V,Joliet,EA,13.82,200
+MRO-0039,"Conveyor belt 24 in, per ft",Dayton,EA,19.87,40
+MRO-0039,"Conveyor belt 24 in, per ft",Fresno,EA,21.17,36
+MRO-0039,"Conveyor belt 24 in, per ft",Macon,EA,19.43,179
+MRO-0039,"Conveyor belt 24 in, per ft",Joliet,EA,20.03,163
+MRO-0040,Conveyor roller 1.9 in,Dayton,EA,4.29,19
+MRO-0040,Conveyor roller 1.9 in,Fresno,EA,3.55,224
+MRO-0040,Conveyor roller 1.9 in,Macon,EA,3.84,168
+MRO-0041,"Hose 3/4 in, 50 ft",Macon,EA,27.46,101
+MRO-0041,"Hose 3/4 in, 50 ft",Joliet,EA,27.24,159
+MRO-0042,"Hose clamp, box 50",Dayton,EA,10.1,448
+MRO-0042,"Hose clamp, box 50",Fresno,EA,11.34,736
+MRO-0042,"Hose clamp, box 50",Macon,EA,10.49,442
+MRO-0042,"Hose clamp, box 50",Joliet,EA,11.33,375
+MRO-0043,Quick coupler 1/2 in,Dayton,EA,12.82,69
+MRO-0043,Quick coupler 1/2 in,Macon,EA,12.48,62
+MRO-0043,Quick coupler 1/2 in,Joliet,EA,12.01,72
+MRO-0044,Stainless bolt kit,Dayton,EA,26.61,220
+MRO-0044,Stainless bolt kit,Fresno,EA,27.62,1076
+MRO-0044,Stainless bolt kit,Macon,EA,28.15,98
+MRO-0044,Stainless bolt kit,Joliet,EA,24.71,496
+MRO-0045,"Anchor bolts, box 50",Dayton,EA,10.68,192
+MRO-0045,"Anchor bolts, box 50",Fresno,EA,11.93,243
+MRO-0045,"Anchor bolts, box 50",Macon,EA,12.42,522
+MRO-0045,"Anchor bolts, box 50",Joliet,EA,10.49,17
+MRO-0046,Thread sealant,Dayton,EA,12.07,111
+MRO-0046,Thread sealant,Fresno,EA,12.94,546
+MRO-0046,Thread sealant,Macon,EA,12.35,198
+MRO-0046,Thread sealant,Joliet,EA,14.54,774
+MRO-0047,"Zip ties, bag 1000",Dayton,EA,30.26,272
+MRO-0047,"Zip ties, bag 1000",Fresno,EA,27.93,181
+MRO-0047,"Zip ties, bag 1000",Macon,EA,24.93,39
+MRO-0048,"Electrical tape, 10 rolls",Dayton,EA,12.68,144
+MRO-0048,"Electrical tape, 10 rolls",Fresno,EA,13.81,98
+MRO-0048,"Electrical tape, 10 rolls",Macon,EA,13.65,65
+MRO-0049,LED tube 4 ft,Dayton,EA,14.13,58
+MRO-0049,LED tube 4 ft,Fresno,EA,12.29,179
+MRO-0049,LED tube 4 ft,Macon,EA,14.77,139
+MRO-0050,"Battery AA, box 24",Fresno,EA,114.63,191
+MRO-0050,"Battery AA, box 24",Joliet,EA,117.0,425
+MRO-0051,Extension cord 50 ft,Dayton,EA,21.95,93
+MRO-0051,Extension cord 50 ft,Fresno,EA,18.4,61
+MRO-0051,Extension cord 50 ft,Macon,EA,17.86,308
+MRO-0051,Extension cord 50 ft,Joliet,EA,22.8,113
+MRO-0052,"Mop heads, case",Dayton,EA,5.57,16
+MRO-0052,"Mop heads, case",Fresno,EA,6.53,543
+MRO-0052,"Mop heads, case",Macon,EA,6.88,229
+MRO-0052,"Mop heads, case",Joliet,EA,5.69,222
+MRO-0053,Floor squeegee 24 in,Fresno,EA,77.83,160
+MRO-0053,Floor squeegee 24 in,Macon,EA,71.78,378
+MRO-0053,Floor squeegee 24 in,Joliet,EA,75.29,71
+MRO-0054,"Trash liners, box",Dayton,EA,23.79,86
+MRO-0054,"Trash liners, box",Fresno,EA,21.85,68
+MRO-0054,"Trash liners, box",Macon,EA,21.54,1149
+MRO-0054,"Trash liners, box",Joliet,CS,228.0,12
+MRO-0055,"Shop towels, box",Dayton,EA,70.84,101
+MRO-0055,"Shop towels, box",Fresno,EA,71.58,53
+MRO-0055,"Shop towels, box",Macon,EA,68.44,115
+MRO-0055,"Shop towels, box",Joliet,EA,74.09,167
+MRO-0056,Spill kit,Dayton,EA,37.61,216
+MRO-0056,Spill kit,Fresno,EA,39.9,846
+MRO-0056,Spill kit,Macon,EA,32.04,181
+MRO-0056,Spill kit,Joliet,EA,39.56,11
+MRO-0057,Label printer ribbon,Dayton,EA,4.97,56
+MRO-0057,Label printer ribbon,Fresno,EA,6.32,214
+MRO-0057,Label printer ribbon,Macon,EA,5.01,39
+MRO-0057,Label printer ribbon,Joliet,EA,6.34,239
+MRO-0058,Stretch wrap 18 in roll,Fresno,EA,110.74,184
+MRO-0058,Stretch wrap 18 in roll,Joliet,EA,132.49,156
+MRO-0059,Pallet jack wheel,Dayton,EA,9.8,231
+MRO-0059,Pallet jack wheel,Fresno,EA,11.14,1904
+MRO-0059,Pallet jack wheel,Macon,EA,10.68,146
+MRO-0059,Pallet jack wheel,Joliet,EA,9.25,123
+MRO-0060,Caster 4 in,Dayton,EA,13.14,200
+MRO-0060,Caster 4 in,Fresno,EA,13.13,90
+MRO-0060,Caster 4 in,Joliet,EA,13.81,116

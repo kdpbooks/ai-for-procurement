@@ -1,0 +1,13 @@
+NORRIS ELECTRIC MOTORS - QUALITY DEPARTMENT - December 2, 2026
+To: Halberd Industrial, Supplier Quality and Purchasing
+
+Subject: Your claims QC-261778, QC-261827, QC-261878 (winding failures)
+
+We have analyzed the 4 motors returned under the three claims above. Our findings:
+- No manufacturing defect was found in the windings of 3 motors. Insulation resistance and surge tests are within specification.
+- 1 motor shows insulation damage consistent with overvoltage or incorrect drive settings at the customer site.
+We therefore reject the three claims and will not issue credit notes. We consider these failures to be caused by application conditions at Halberd or at Halberd's customers.
+Return freight for the 4 motors ($760) will be invoiced to Halberd.
+
+Regards,
+Quality Manager, Norris Electric Motors

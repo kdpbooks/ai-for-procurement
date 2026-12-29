@@ -1,0 +1,41 @@
+product,product_revenue_musd,component,supplier,qualified_alternative
+Pump P-200,28.0,Motor,Norris Electric Motors,None qualified
+Pump P-200,28.0,Bearing housing,Ingram Machining,Easton CNC (requote pending)
+Pump P-200,28.0,Pump shaft,Tri-Valle Mecanizados,Kendall Precision
+Pump P-200,28.0,"Casting, volute",Granite Foundry,None qualified
+Pump P-200,28.0,Motor winding kit,Saigon Electric Coils,"Norris Electric Motors (in-house, +40% cost)"
+Pump P-200,28.0,Seal kit,Shelby Seals & Gaskets,Northern Polymer
+Pump P-200,28.0,Bearings,Upton Bearings,Distributor stock
+Pump P-200,28.0,Coating,Whitman Coatings,None qualified
+Pump P-400,41.0,Motor,Norris Electric Motors,None qualified
+Pump P-400,41.0,Bearing housing,Ingram Machining,Easton CNC (requote pending)
+Pump P-400,41.0,Pump shaft,Tri-Valle Mecanizados,Kendall Precision
+Pump P-400,41.0,"Casting, volute",Granite Foundry,None qualified
+Pump P-400,41.0,Motor winding kit,Saigon Electric Coils,"Norris Electric Motors (in-house, +40% cost)"
+Pump P-400,41.0,Seal kit,Shelby Seals & Gaskets,Northern Polymer
+Pump P-400,41.0,Bearings,Upton Bearings,Distributor stock
+Pump P-400,41.0,Coating,Whitman Coatings,None qualified
+Compressor C-75,33.0,Motor,Norris Electric Motors,None qualified
+Compressor C-75,33.0,Control board,Carver Controls,None qualified
+Compressor C-75,33.0,Bearing housing,Ingram Machining,Easton CNC (requote pending)
+Compressor C-75,33.0,Pump shaft,Tri-Valle Mecanizados,Kendall Precision
+Compressor C-75,33.0,Hydraulic valve block,Rhein Hydraulik GmbH,None qualified
+Compressor C-75,33.0,Motor winding kit,Saigon Electric Coils,"Norris Electric Motors (in-house, +40% cost)"
+Compressor C-75,33.0,Seal kit,Shelby Seals & Gaskets,Northern Polymer
+Compressor C-75,33.0,Bearings,Upton Bearings,Distributor stock
+Compressor C-75,33.0,Coating,Whitman Coatings,None qualified
+Compressor C-150,22.0,Motor,Norris Electric Motors,None qualified
+Compressor C-150,22.0,Control board,Carver Controls,None qualified
+Compressor C-150,22.0,Bearing housing,Ingram Machining,Easton CNC (requote pending)
+Compressor C-150,22.0,Pump shaft,Tri-Valle Mecanizados,Kendall Precision
+Compressor C-150,22.0,Hydraulic valve block,Rhein Hydraulik GmbH,None qualified
+Compressor C-150,22.0,Motor winding kit,Saigon Electric Coils,"Norris Electric Motors (in-house, +40% cost)"
+Compressor C-150,22.0,Seal kit,Shelby Seals & Gaskets,Northern Polymer
+Compressor C-150,22.0,Bearings,Upton Bearings,Distributor stock
+Compressor C-150,22.0,Coating,Whitman Coatings,None qualified
+Booster B-10,9.0,Motor,Norris Electric Motors,None qualified
+Booster B-10,9.0,Control board,Carver Controls,None qualified
+Booster B-10,9.0,Bearing housing,Ingram Machining,Easton CNC (requote pending)
+Booster B-10,9.0,Pump shaft,Tri-Valle Mecanizados,Kendall Precision
+Booster B-10,9.0,Seal kit,Shelby Seals & Gaskets,Northern Polymer
+Booster B-10,9.0,Bearings,Upton Bearings,Distributor stock

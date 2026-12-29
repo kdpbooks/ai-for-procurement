@@ -1,0 +1,49 @@
+supplier_id,supplier_name,contact_name,contact_email,contact_phone,category,annual_spend_usd,negotiated_discount_pct,payment_terms
+S1001,Ramsey Systems,Marcus Becker,marcus.becker@ramsey.example,(555) 468-4340,Software,292300.0,4.5,Net 45
+S1002,Frontier Trucking,Ana Novak,ana.novak@frontier.example,(555) 382-2208,Truckload,156600.0,13.9,Net 45
+S1003,Lowell Corrugated,Marcus Novak,marcus.novak@lowell.example,(555) 273-7697,Corrugated,653400.0,6.4,Net 45
+S1004,Keystone Milling Co.,Grace Novak,grace.novak@keystone.example,(555) 299-2888,Ingredients,500200.0,6.3,Net 60
+S1005,Stonebridge Trucking,Mia Ortiz,mia.ortiz@stonebridge.example,(555) 725-4378,Truckload,350200.0,3.9,Net 60
+S1006,Yardley Label Co.,Marcus Grant,marcus.grant@yardley.example,(555) 430-5482,Labels,160800.0,12.5,Net 30
+S1007,Kingsley Systems,Hannah Ruiz,hannah.ruiz@kingsley.example,(555) 726-3786,Software,762300.0,10.5,Net 45
+S1008,Lowell Bearing & Drive,Priya Kim,priya.kim@lowell.example,(555) 629-1268,Spare parts,249400.0,5.7,Net 30
+S1009,Yardley Box Company,Omar Moreno,omar.moreno@yardley.example,(555) 972-7928,Corrugated,370900.0,8.5,Net 30
+S1010,Orland Workforce,Dana Kim,dana.kim@orland.example,(555) 585-9841,Temporary labor,126500.0,5.3,Net 45
+S1011,Midland Ingredients,Marcus Brooks,marcus.brooks@midland.example,(555) 477-6611,Ingredients,1323500.0,12.1,Net 60
+S1012,Heartland Industrial Supply,Grace Kim,grace.kim@heartland.example,(555) 770-5934,Spare parts,28700.0,10.0,Net 45
+S1013,Evergreen Software,Kevin Ruiz,kevin.ruiz@evergreen.example,(555) 980-4162,Software,211300.0,10.7,Net 30
+S1014,Bayside Industrial Supply,Dana Patel,dana.patel@bayside.example,(555) 279-2691,Spare parts,210800.0,9.4,2/10 Net 30
+S1015,Carver Films Inc.,Mia Kim,mia.kim@carver.example,(555) 405-5555,Flexible films,603300.0,5.0,2/10 Net 30
+S1016,Belmont Transport,Raj Haddad,raj.haddad@belmont.example,(555) 301-4707,Truckload,563500.0,11.3,Net 45
+S1017,Canyon Workforce,Julia Moreno,julia.moreno@canyon.example,(555) 426-8277,Temporary labor,866400.0,10.8,2/10 Net 30
+S1018,Fairview Milling Co.,Luis Moreno,luis.moreno@fairview.example,(555) 388-1506,Ingredients,542400.0,11.8,Net 30
+S1019,Union Corrugated,Tom Becker,tom.becker@union.example,(555) 589-4805,Corrugated,87000.0,4.8,Net 30
+S1020,Yardley Systems,Omar Whitfield,omar.whitfield@yardley.example,(555) 280-7054,Software,238900.0,12.4,Net 30
+S1021,Jasper Sanitation,Priya Novak,priya.novak@jasper.example,(555) 985-7255,Sanitation,928500.0,6.5,Net 45
+S1022,Belmont Trucking,Kevin Iyer,kevin.iyer@belmont.example,(555) 999-9532,Truckload,1004700.0,5.1,2/10 Net 30
+S1023,Frontier Flexible Packaging,John Ruiz,john.ruiz@frontier.example,(555) 264-1371,Flexible films,360100.0,3.6,Net 60
+S1024,Central Corrugated,Hannah Novak,hannah.novak@central.example,(555) 962-2762,Corrugated,960700.0,5.7,Net 30
+S1025,Southport Label Co.,Grace Brooks,grace.brooks@southport.example,(555) 600-1902,Labels,2051100.0,7.7,Net 30
+S1026,Redstone Workforce,Raj Kim,raj.kim@redstone.example,(555) 449-1498,Temporary labor,924600.0,12.8,Net 30
+S1027,Upton Printing,Ana Chen,ana.chen@upton.example,(555) 490-8751,Labels,734600.0,7.9,Net 60
+S1028,Maple Grove Bearing & Drive,Ana Brooks,ana.brooks@maple.example,(555) 761-2612,Spare parts,696900.0,7.2,2/10 Net 30
+S1029,Norris Industrial Supply,Omar Kim,omar.kim@norris.example,(555) 554-7811,Spare parts,305000.0,12.3,2/10 Net 30
+S1030,Cedar Corrugated,Kevin Foster,kevin.foster@cedar.example,(555) 828-3051,Corrugated,208900.0,6.1,Net 60
+S1031,Quincy Ingredients,Grace Ortiz,grace.ortiz@quincy.example,(555) 795-9351,Ingredients,68200.0,5.9,Net 30
+S1032,Upton Box Company,Luis Ruiz,luis.ruiz@upton.example,(555) 537-9367,Corrugated,247600.0,3.8,Net 60
+S1033,Eastgate Transport,Raj Brooks,raj.brooks@eastgate.example,(555) 485-1608,Truckload,745700.0,14.0,Net 45
+S1034,Tri-State Corrugated,Marcus Moreno,marcus.moreno@tri-state.example,(555) 890-9595,Corrugated,398700.0,5.7,Net 30
+S1035,North Systems,Dana Lindqvist,dana.lindqvist@north.example,(555) 883-2815,Software,132200.0,8.7,Net 45
+S1036,Yardley Transport,Luis Becker,luis.becker@yardley.example,(555) 495-2311,Truckload,70900.0,8.9,2/10 Net 30
+S1037,Jasper Trucking,Kevin Brooks,kevin.brooks@jasper.example,(555) 749-1264,Truckload,364600.0,8.7,Net 60
+S1038,Colby Corrugated,Luis Lindqvist,luis.lindqvist@colby.example,(555) 510-2004,Corrugated,148200.0,6.3,Net 30
+S1039,Upton Software,Grace Ruiz,grace.ruiz@upton.example,(555) 380-8252,Software,58800.0,3.8,Net 60
+S1040,Ramsey Transport,Lena Kim,lena.kim@ramsey.example,(555) 875-6489,Truckload,651300.0,9.7,Net 45
+S1041,Highland Flexible Packaging,Omar Whitfield,omar.whitfield@highland.example,(555) 827-5573,Flexible films,246200.0,8.8,2/10 Net 30
+S1042,Riverbend Ingredients,Ana Lindqvist,ana.lindqvist@riverbend.example,(555) 437-7600,Ingredients,662800.0,10.2,Net 60
+S1043,Liberty Lubricants,Mia Grant,mia.grant@liberty.example,(555) 782-5711,Lubricants,126900.0,13.0,Net 45
+S1044,Kendall Box Company,Omar Ruiz,omar.ruiz@kendall.example,(555) 942-1546,Corrugated,282900.0,10.6,Net 60
+S1045,Vance Hygiene Services,Tom Becker,tom.becker@vance.example,(555) 758-2888,Sanitation,948300.0,11.1,2/10 Net 30
+S1046,Thornton Systems,Marcus Foster,marcus.foster@thornton.example,(555) 326-4910,Software,351500.0,2.6,2/10 Net 30
+S1047,Westfield Staffing,Marcus Novak,marcus.novak@westfield.example,(555) 633-7697,Temporary labor,314600.0,4.9,Net 45
+S1048,Heartland Trucking,Ana Haddad,ana.haddad@heartland.example,(555) 359-8112,Truckload,705900.0,8.6,2/10 Net 30

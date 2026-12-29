@@ -1,0 +1,23 @@
+BRIGHTWAY STORES - PROCUREMENT POLICY (extract, version 4.2, effective March 1, 2025)
+
+3. SCOPE. This policy applies to all purchases of goods and services by Brightway Stores, Inc. and its subsidiaries, with the exception of merchandise for resale, real estate leases, payroll, taxes and intercompany transactions, which are governed by separate policies.
+
+4. PRINCIPLES. All purchases shall be made in a manner that ensures fair competition, value for money, transparency and compliance with applicable laws and company policies, including the Code of Business Conduct and the Information Security Policy.
+
+5. AUTHORITY. Only employees holding delegated purchasing authority under the Delegation of Authority Matrix (Appendix A) may commit the company. Commitments made without authority may be the personal responsibility of the employee concerned.
+
+6. THRESHOLDS. Purchases shall follow the following procedures, based on the total estimated value over the contract term including options and renewals:
+6.1 Below $10,000: purchase by corporate card or catalog where available; one quote sufficient.
+6.2 $10,000 to $99,999: a minimum of three written quotes, documented in the procurement system, unless an existing contract applies.
+6.3 $100,000 and above: competitive sourcing managed by Procurement, unless a sole-source justification is approved by the CFO.
+6.4 Splitting purchases to avoid thresholds is prohibited.
+
+7. PURCHASE ORDERS. A purchase order shall be issued before any commitment to a supplier, except for purchases by corporate card within the card limits and for emergencies as defined in section 9. Invoices without a valid purchase order will not be paid until regularized and may be reported to the Finance Committee.
+
+8. CONTRACTS. Any agreement for services, software, or with a total value above $25,000 requires a written contract reviewed by Procurement. Contracts involving personal data, access to company systems, or software shall be reviewed by Information Security before signature. Legal review is required for all contracts above $250,000 or deviating from the standard terms.
+
+9. EMERGENCIES. In case of an emergency affecting the safety of persons, the security of assets or the continuity of store operations, the Store Operations Director or above may authorize a purchase without prior purchase order. A purchase order shall be issued within two business days, with a written justification.
+
+10. CONFLICTS OF INTEREST AND GIFTS. Employees shall declare any conflict of interest. Gifts and hospitality from suppliers exceeding $100 in value per year per supplier shall be declared and approved by the employee's manager. Gifts in cash or cash equivalents are prohibited.
+
+11. SUPPLIER ONBOARDING. New suppliers shall be registered by Procurement after verification of tax identification, banking details, insurance certificates and, where applicable, the Information Security questionnaire. Employees shall not request new suppliers to start work before registration is complete.

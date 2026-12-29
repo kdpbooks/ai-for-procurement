@@ -1,0 +1,82 @@
+person,role,current_ai_use,willingness_1to5,main_concern,task,hours_per_week
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Supplier emails and follow-ups,5.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Bid comparison,3.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Spend and savings reports,0.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,RFQ documents,2.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Contract review,1.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Supplier performance reviews,4.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Price increase analysis,0.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Claims and 8D follow-up,0.0
+P01,"Senior buyer, machined parts",Weekly,4,Afraid of confidential drawings leaking,Internal requests,1.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Supplier emails and follow-ups,7.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Bid comparison,2.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Spend and savings reports,1.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,RFQ documents,0.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Contract review,4.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Supplier performance reviews,1.5
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Price increase analysis,2.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Claims and 8D follow-up,1.0
+P02,"Buyer, castings",Never,2,Does not trust the numbers it gives,Internal requests,0.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Supplier emails and follow-ups,7.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Bid comparison,2.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Spend and savings reports,1.5
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",RFQ documents,3.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Contract review,0.5
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Supplier performance reviews,0.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Price increase analysis,1.5
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Claims and 8D follow-up,1.0
+P03,"Buyer, electrical",Daily,5,"None, uses it at home already",Internal requests,1.5
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Supplier emails and follow-ups,5.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Bid comparison,2.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Spend and savings reports,2.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,RFQ documents,3.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Contract review,1.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Supplier performance reviews,3.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Price increase analysis,0.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Claims and 8D follow-up,3.0
+P04,"Buyer, MRO and indirect",Monthly,3,No time to learn,Internal requests,1.5
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Supplier emails and follow-ups,1.5
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Bid comparison,1.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Spend and savings reports,3.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,RFQ documents,1.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Contract review,1.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Supplier performance reviews,2.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Price increase analysis,1.5
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Claims and 8D follow-up,0.0
+P05,"Category manager, metals",Weekly,4,Wants approved tool for supplier data,Internal requests,0.5
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Supplier emails and follow-ups,4.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Bid comparison,0.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Spend and savings reports,9.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,RFQ documents,3.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Contract review,2.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Supplier performance reviews,2.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Price increase analysis,3.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Claims and 8D follow-up,0.0
+P06,Procurement analyst,Daily,5,Wants to automate spend reports,Internal requests,1.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Supplier emails and follow-ups,4.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Bid comparison,1.5
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Spend and savings reports,0.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,RFQ documents,2.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Contract review,4.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Supplier performance reviews,3.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Price increase analysis,0.5
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Claims and 8D follow-up,10.0
+P07,Supplier quality engineer,Never,2,Thinks AI will write bad 8D answers for suppliers,Internal requests,1.5
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Supplier emails and follow-ups,0.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Bid comparison,4.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Spend and savings reports,4.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,RFQ documents,1.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Contract review,12.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Supplier performance reviews,1.5
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Price increase analysis,1.5
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Claims and 8D follow-up,0.0
+P08,Contract administrator,Monthly,3,Worried about legal mistakes,Internal requests,1.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Supplier emails and follow-ups,7.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Bid comparison,3.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Spend and savings reports,3.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,RFQ documents,0.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Contract review,0.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Supplier performance reviews,0.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Price increase analysis,4.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Claims and 8D follow-up,0.0
+P09,Junior buyer,Weekly,4,Not sure what is allowed,Internal requests,0.5

@@ -1,0 +1,19 @@
+question_id,received,supplier,question
+Q01,2026-10-05,Kendall Precision,Drawing HP-41046 shows rev D but the part list says rev E. Which revision should we quote?
+Q02,2026-10-05,Tri-Valle Mecanizados,Can we quote FOB our plant in Monterrey instead of delivered?
+Q03,2026-10-06,Arden Machine Works,What is the current price for the housings? We want to be competitive.
+Q04,2026-10-06,Kendall Precision,Is the annual volume guaranteed?
+Q05,2026-10-07,Hale Manufacturing,Do you accept alternative materials for the brackets (6063 instead of 6061)?
+Q06,2026-10-07,Arden Machine Works,Can we have a two-week extension? Our estimator is on vacation.
+Q07,2026-10-08,Easton CNC,Which surface finish applies to the shaft bearing seats? The drawing note is illegible on page 2.
+Q08,2026-10-08,Tri-Valle Mecanizados,Who supplies the castings for the housings: you or us?
+Q09,2026-10-08,Hale Manufacturing,Is the annual volume guaranteed?
+Q10,2026-10-09,Easton CNC,Do you require PPAP level 3 for all parts?
+Q11,2026-10-09,Kendall Precision,Can we quote only the shafts and flanges?
+Q12,2026-10-12,Ingram Machining,"As the current supplier, should we include the tooling we already own?"
+Q13,2026-10-12,Arden Machine Works,Who else is bidding?
+Q14,2026-10-13,Easton CNC,What are the payment terms?
+Q15,2026-10-13,Hale Manufacturing,Will you consider a price per 100 pieces for small parts?
+Q16,2026-10-14,Tri-Valle Mecanizados,Can we visit your plant before quoting?
+Q17,2026-10-14,Ingram Machining,Is there a target price?
+Q18,2026-10-15,Easton CNC,Drawing HP-41204: the tolerance on the bore is +0.000/-0.001 in. Is this correct? It is unusually tight for this part.

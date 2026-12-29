@@ -1,0 +1,59 @@
+EMAIL 1
+From: Dana Whitfield, Account Manager, Granite Box Company
+Subject: RE: PO4512238 - delivery update
+Body: Hi, the 44 ECT cases for Macon are delayed by one week because of a corrugator breakdown. New ship date is Thursday the 19th. We can split the order and send 40% this Friday if that helps. Let me know by Wednesday noon.
+
+EMAIL 2
+From: accounts.receivable@keystonemilling.example
+Subject: Statement of account - November
+Body: Please find attached your statement. Invoices INV-88213 and INV-88240 are 45 days past due. Kindly arrange payment or let us know of any dispute.
+
+EMAIL 3
+From: Raj Patel, Sales Director, Clearwater Films Inc.
+Subject: Price adjustment effective January 1
+Body: Due to continued increases in resin and energy costs, we will apply a 7.5% price increase on all film SKUs effective January 1. Our updated price list is attached. We value our partnership.
+
+EMAIL 4
+From: Lena Ortiz, Plant Manager Fresno (internal)
+Subject: Need a new sanitation contractor ASAP
+Body: Our current night crew is not meeting our audit standard. Two findings last week. Can procurement start looking for an alternative? We have an SQF audit in March.
+
+EMAIL 5
+From: newsletter@packagingdigest.example
+Subject: This week in packaging: 10 trends for 2027
+Body: Read our weekly roundup...
+
+EMAIL 6
+From: Tom Becker, Evergreen Logistics
+Subject: Rate confirmation lane Dayton - Atlanta
+Body: Confirming our rate of $2,180 all-in for the Dayton to Atlanta lane for Q1. Fuel surcharge per the DOE table. Please countersign the attached rate confirmation by Friday.
+
+EMAIL 7
+From: Supplier Portal (automatic)
+Subject: Certificate of insurance expiring
+Body: The certificate of insurance for Orland Recycling expires on November 30. Request an updated certificate.
+
+EMAIL 8
+From: Mia Chen, Finance (internal)
+Subject: Q4 savings figure for the board deck
+Body: I need your confirmed Q4 savings number and the method by Thursday 5 pm. Last quarter's figure was challenged by the CFO, so please include the baseline.
+
+EMAIL 9
+From: Kingsley Spice Co.
+Subject: Allergen statement update
+Body: Our cinnamon is now processed on a line that also handles tree nuts. Updated allergen statement attached. Please update your records.
+
+EMAIL 10
+From: John Ruiz, Union Milling Co.
+Subject: Invitation - customer appreciation dinner
+Body: We'd love to host you and your team for dinner at Chef's Table on the 12th. Please RSVP.
+
+EMAIL 11
+From: Heartland Staffing LLC
+Subject: Invoice for week 46 - overtime
+Body: Attached is our invoice for week 46 including 214 overtime hours at Dayton. Overtime was approved verbally by the shift lead.
+
+EMAIL 12
+From: Quincy Cloud
+Subject: Your subscription renews automatically on Jan 15
+Body: Your 250-user subscription will renew for 36 months at the current list price unless canceled 30 days before the renewal date.

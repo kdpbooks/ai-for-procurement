@@ -1,0 +1,4 @@
+offer,purchase_price,monthly_lease,maintenance_per_year,battery_replacement_year4,energy_per_year,residual_value_year5,uptime_guarantee_pct,lease_includes
+"A - Buy, premium brand",38500,0,2100,7000,1150,9000,97,-
+"B - Buy, value brand",34900,0,2600,7500,1300,6000,94,-
+"C - Full-service lease, premium brand",0,1195,0,0,1150,0,97,"maintenance, battery, replacement truck if down > 24 h"

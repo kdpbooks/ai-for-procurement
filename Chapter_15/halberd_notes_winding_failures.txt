@@ -1,0 +1,6 @@
+HALBERD INTERNAL NOTES ON NORRIS WINDING FAILURES (supplier quality engineer, December 2026)
+- 32 winding failure claims in fiscal 2026, all on motors of the 7.5 kW range, none on other ranges.
+- Failures occur at Halberd's test bench (final test of the pump) in 70% of cases, i.e. before any customer use.
+- Halberd's test bench uses the drive settings specified in Norris's own application note AN-75 (rev C).
+- Norris changed its winding wire supplier in March 2026 (mentioned at the June business review). Failures were already 1 to 4 a month before the change and stayed in that range after it: the change does not explain the problem on its own.
+- Three of the four motors returned under the last three claims failed at Halberd's test bench, one in the field after 2 months.

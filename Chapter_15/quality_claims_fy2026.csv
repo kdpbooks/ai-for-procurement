@@ -1,0 +1,745 @@
+claim_id,supplier,family,po_line,opened,defect,qty_rejected,part_value_usd,sorting_rework_cost_usd,line_stop_hours,status,closed
+QC-260003,Ramsey Tool & Die,Machined parts,7705087-30,2025-10-01,Surface finish,2,280.0,103.0,0,Closed,2025-11-14
+QC-260007,Shelby Seals & Gaskets,Seals,7719303-20,2025-10-04,Wrong material certificate,2,16.0,3.0,0,Open,
+QC-260008,Carver Controls,Electrical controls,7716482-10,2025-10-08,Solder defect,1,180.0,269.0,0,Closed,2025-12-27
+QC-260011,Shelby Seals & Gaskets,Seals,7717899-10,2025-10-10,Dimension out of tolerance,1,8.0,2.0,0,Open,
+QC-260014,Norris Electric Motors,Motors,7715395-20,2025-10-08,Noise / vibration,1,420.0,660.0,0,Closed,2026-01-01
+QC-260018,Shelby Seals & Gaskets,Seals,7717855-20,2025-10-06,Dimension out of tolerance,1,8.0,602.0,0,Closed,2025-11-29
+QC-260020,Ramsey Tool & Die,Machined parts,7705023-30,2025-10-07,Surface finish,1,140.0,37.0,0,Closed,2025-10-25
+QC-260021,Prescott Steel Service,Steel bar and plate,7710933-10,2025-10-12,Certificate missing,1,210.0,72.0,0,Closed,2025-10-18
+QC-260023,Whitman Coatings,Painting and coating,7725124-20,2025-10-10,Coating thickness,1,60.0,13.0,0,Closed,2026-01-07
+QC-260026,Whitman Coatings,Painting and coating,7725437-10,2025-10-08,Adhesion failure,1,60.0,17.0,0,Closed,2026-01-03
+QC-260029,Ingram Machining,Machined parts,7702512-20,2025-10-13,Surface finish,1,140.0,27.0,0,Open,
+QC-260032,Granite Foundry,Castings,7708086-20,2025-10-14,Dimension out of tolerance,1,95.0,16.0,4,Open,
+QC-260035,Colby Precision,Machined parts,7703666-20,2025-10-10,Burr,2,280.0,85.0,0,Open,
+QC-260037,Granite Foundry,Castings,7707849-10,2025-10-09,Porosity,1,95.0,32.0,1,Open,
+QC-260039,Ingram Machining,Machined parts,7701793-10,2025-10-13,Wrong thread,1,140.0,45.0,0,Closed,2025-12-21
+QC-260042,Prescott Steel Service,Steel bar and plate,7710956-20,2025-10-08,Certificate missing,1,210.0,280.0,0,Closed,2025-10-17
+QC-260045,Whitman Coatings,Painting and coating,7725743-30,2025-10-21,Adhesion failure,1,60.0,20.0,0,Open,
+QC-260046,Whitman Coatings,Painting and coating,7725785-30,2025-10-16,Adhesion failure,2,120.0,46.0,0,Closed,2025-12-21
+QC-260048,Granite Foundry,Castings,7707478-30,2025-10-14,Porosity,1,95.0,21.0,2,Closed,2025-11-03
+QC-260050,Granite Foundry,Castings,7708511-10,2025-10-14,Sand inclusion,1,95.0,610.0,0,Closed,2025-10-24
+QC-260053,Whitman Coatings,Painting and coating,7725827-10,2025-10-16,Coating thickness,1,60.0,615.0,0,Open,
+QC-260054,Ingram Machining,Machined parts,7702274-30,2025-10-13,Dimension out of tolerance,1,140.0,643.0,0,Closed,2025-12-16
+QC-260058,Whitman Coatings,Painting and coating,7725345-30,2025-10-17,Adhesion failure,1,60.0,265.0,0,Closed,2026-01-02
+QC-260062,Granite Foundry,Castings,7708350-20,2025-10-18,Porosity,5,475.0,348.0,8,Closed,2025-10-27
+QC-260066,Granite Foundry,Castings,7707988-10,2025-10-19,Porosity,1,95.0,612.0,0,Closed,2025-11-26
+QC-260068,Prescott Steel Service,Steel bar and plate,7712066-30,2025-10-12,Certificate missing,1,210.0,63.0,0,Closed,2026-01-01
+QC-260070,Prescott Steel Service,Steel bar and plate,7712079-10,2025-10-18,Certificate missing,1,210.0,61.0,0,Closed,2025-11-26
+QC-260073,Belhaven Castings,Castings,7708884-10,2025-10-19,Porosity,2,190.0,309.0,1,Open,
+QC-260075,Ingram Machining,Machined parts,7700201-10,2025-10-13,Dimension out of tolerance,1,140.0,50.0,0,Open,
+QC-260077,Belhaven Castings,Castings,7708588-10,2025-10-21,Sand inclusion,1,95.0,20.0,0,Closed,2025-11-06
+QC-260079,Ingram Machining,Machined parts,7701872-30,2025-11-03,Dimension out of tolerance,1,140.0,45.0,0,Open,
+QC-260080,Colby Precision,Machined parts,7702990-10,2025-10-16,Dimension out of tolerance,1,140.0,37.0,0,Open,
+QC-260084,Prescott Steel Service,Steel bar and plate,7710926-10,2025-10-24,Certificate missing,1,210.0,31.0,0,Closed,2025-12-12
+QC-260087,Ingram Machining,Machined parts,7700278-20,2025-10-22,Wrong thread,1,140.0,41.0,0,Closed,2025-12-18
+QC-260090,Prescott Steel Service,Steel bar and plate,7710612-20,2025-10-19,Certificate missing,1,210.0,75.0,0,Closed,2025-12-21
+QC-260094,Granite Foundry,Castings,7707961-20,2025-10-20,Porosity,2,190.0,34.0,0,Closed,2025-11-12
+QC-260098,Whitman Coatings,Painting and coating,7725518-10,2025-10-21,Adhesion failure,1,60.0,615.0,0,Closed,2025-11-24
+QC-260099,Granite Foundry,Castings,7707806-10,2025-10-31,Dimension out of tolerance,1,95.0,24.0,0,Closed,2025-12-20
+QC-260100,Whitman Coatings,Painting and coating,7725086-30,2025-10-29,Color mismatch,1,60.0,9.0,0,Closed,2025-11-14
+QC-260102,Whitman Coatings,Painting and coating,7725103-30,2025-10-28,Adhesion failure,1,60.0,256.0,0,Closed,2025-11-19
+QC-260103,Liberty Metals,Steel bar and plate,7712944-20,2025-10-21,Certificate missing,1,210.0,64.0,0,Closed,2025-12-22
+QC-260104,Kendall Precision,Machined parts,7706892-20,2025-10-26,Surface finish,1,140.0,56.0,0,Closed,2026-01-10
+QC-260107,Ingram Machining,Machined parts,7700353-20,2025-10-26,Wrong thread,1,140.0,278.0,0,Open,
+QC-260110,Dalton Fasteners,Fasteners,7722522-20,2025-10-27,Wrong grade,1,0.6,250.0,0,Closed,2026-01-03
+QC-260111,Ramsey Tool & Die,Machined parts,7705392-10,2025-10-23,Burr,1,140.0,46.0,0,Closed,2025-12-28
+QC-260115,Granite Foundry,Castings,7707285-20,2025-11-05,Porosity,1,95.0,18.0,0,Closed,2025-11-15
+QC-260117,Ingram Machining,Machined parts,7702138-30,2025-10-29,Surface finish,1,140.0,645.0,0,Closed,2026-01-23
+QC-260118,Granite Foundry,Castings,7707271-20,2025-11-03,Porosity,1,95.0,632.0,0,Closed,2026-01-03
+QC-260122,Ingram Machining,Machined parts,7700988-30,2025-10-26,Dimension out of tolerance,1,140.0,276.0,0,Closed,2025-11-25
+QC-260123,Shelby Seals & Gaskets,Seals,7718176-20,2025-10-30,Dimension out of tolerance,1,8.0,1.0,0,Closed,2025-11-28
+QC-260125,Liberty Metals,Steel bar and plate,7712821-20,2025-10-28,Certificate missing,1,210.0,33.0,0,Closed,2025-11-09
+QC-260126,Whitman Coatings,Painting and coating,7725528-20,2025-10-31,Adhesion failure,1,60.0,15.0,0,Closed,2025-12-04
+QC-260130,Whitman Coatings,Painting and coating,7725671-10,2025-10-25,Adhesion failure,2,120.0,29.0,0,Closed,2025-12-26
+QC-260131,Dalton Fasteners,Fasteners,7722447-20,2025-10-27,Wrong grade,1,0.6,250.0,0,Closed,2025-11-05
+QC-260135,Colby Precision,Machined parts,7703137-10,2025-10-31,Dimension out of tolerance,1,140.0,299.0,0,Open,
+QC-260139,Ramsey Tool & Die,Machined parts,7705219-20,2025-10-27,Surface finish,1,140.0,266.0,0,Closed,2025-11-23
+QC-260143,Ingram Machining,Machined parts,7700984-30,2025-10-29,Dimension out of tolerance,1,140.0,653.0,0,Open,
+QC-260147,Ingram Machining,Machined parts,7700308-10,2025-11-03,Wrong thread,2,280.0,686.0,0,Closed,2026-01-10
+QC-260148,Colby Precision,Machined parts,7703818-30,2025-11-05,Wrong thread,1,140.0,291.0,0,Open,
+QC-260149,Dalton Fasteners,Fasteners,7724583-30,2025-11-09,Wrong grade,1,0.6,0.0,0,Closed,2025-11-21
+QC-260151,Belhaven Castings,Castings,7709366-20,2025-11-12,Porosity,1,95.0,13.0,0,Closed,2026-01-30
+QC-260152,Colby Precision,Machined parts,7703769-30,2025-11-09,Wrong thread,1,140.0,29.0,0,Closed,2026-01-11
+QC-260154,Granite Foundry,Castings,7707252-30,2025-11-07,Porosity,4,380.0,141.0,0,Open,
+QC-260158,Norris Electric Motors,Motors,7714843-10,2025-11-08,Winding failure,1,420.0,677.0,0,Open,
+QC-260161,Ingram Machining,Machined parts,7702554-20,2025-11-06,Dimension out of tolerance,1,140.0,617.0,0,Open,
+QC-260163,Prescott Steel Service,Steel bar and plate,7712123-30,2025-11-07,Certificate missing,1,210.0,54.0,0,Closed,2025-11-15
+QC-260165,Granite Foundry,Castings,7708048-20,2025-11-09,Porosity,2,190.0,626.0,0,Open,
+QC-260167,Colby Precision,Machined parts,7703550-10,2025-11-06,Wrong thread,1,140.0,647.0,0,Open,
+QC-260169,Prescott Steel Service,Steel bar and plate,7710622-10,2025-11-12,Certificate missing,1,210.0,45.0,0,Closed,2025-12-26
+QC-260171,Belhaven Castings,Castings,7708757-30,2025-11-13,Dimension out of tolerance,1,95.0,269.0,0,Closed,2025-12-11
+QC-260174,Granite Foundry,Castings,7708135-30,2025-11-28,Sand inclusion,1,95.0,282.0,0,Closed,2025-12-15
+QC-260178,Whitman Coatings,Painting and coating,7725531-30,2025-11-14,Adhesion failure,1,60.0,272.0,0,Closed,2025-11-21
+QC-260181,Whitman Coatings,Painting and coating,7725485-20,2025-11-11,Adhesion failure,1,60.0,616.0,0,Closed,2026-01-27
+QC-260185,Ingram Machining,Machined parts,7700589-30,2025-11-15,Surface finish,2,280.0,335.0,0,Closed,2026-01-09
+QC-260188,Granite Foundry,Castings,7708076-20,2025-11-12,Porosity,3,285.0,55.0,0,Closed,2025-11-30
+QC-260189,Liberty Metals,Steel bar and plate,7713517-10,2025-11-15,Certificate missing,1,210.0,271.0,0,Closed,2026-01-11
+QC-260192,Belhaven Castings,Castings,7709688-10,2025-11-11,Dimension out of tolerance,1,95.0,17.0,2,Open,
+QC-260194,Belhaven Castings,Castings,7709295-10,2025-11-15,Sand inclusion,1,95.0,636.0,8,Closed,2026-01-30
+QC-260197,Whitman Coatings,Painting and coating,7725648-10,2025-11-13,Adhesion failure,4,240.0,50.0,0,Closed,2025-12-28
+QC-260201,Ramsey Tool & Die,Machined parts,7705179-10,2025-11-20,Surface finish,1,140.0,55.0,0,Closed,2026-02-09
+QC-260205,Ramsey Tool & Die,Machined parts,7706547-30,2025-11-15,Surface finish,1,140.0,266.0,0,Open,
+QC-260208,Norris Electric Motors,Motors,7715284-10,2025-11-15,Winding failure,1,420.0,408.0,0,Closed,2026-02-09
+QC-260212,Ingram Machining,Machined parts,7702271-30,2025-11-17,Wrong thread,1,140.0,635.0,0,Closed,2026-02-05
+QC-260216,Norris Electric Motors,Motors,7715323-20,2025-11-21,Winding failure,1,420.0,744.0,0,Closed,2026-01-28
+QC-260220,Ramsey Tool & Die,Machined parts,7705053-20,2025-11-21,Burr,1,140.0,639.0,0,Closed,2026-01-15
+QC-260224,Belhaven Castings,Castings,7709421-20,2025-11-18,Dimension out of tolerance,1,95.0,633.0,0,Closed,2025-12-02
+QC-260228,Ramsey Tool & Die,Machined parts,7706422-20,2025-11-21,Wrong thread,1,140.0,269.0,0,Open,
+QC-260230,Liberty Metals,Steel bar and plate,7713408-30,2025-11-21,Certificate missing,1,210.0,32.0,0,Closed,2025-12-22
+QC-260233,Prescott Steel Service,Steel bar and plate,7710421-10,2025-11-21,Certificate missing,1,210.0,289.0,0,Closed,2026-02-03
+QC-260235,Granite Foundry,Castings,7707361-20,2025-11-16,Porosity,3,285.0,31.0,0,Open,
+QC-260239,Granite Foundry,Castings,7707944-10,2025-11-18,Sand inclusion,1,95.0,288.0,0,Closed,2026-02-12
+QC-260242,Ingram Machining,Machined parts,7702117-30,2025-11-19,Surface finish,1,140.0,54.0,0,Closed,2026-01-11
+QC-260244,Shelby Seals & Gaskets,Seals,7718541-20,2025-12-03,Dimension out of tolerance,1,8.0,2.0,0,Closed,2026-01-15
+QC-260247,Ingram Machining,Machined parts,7700955-30,2025-12-04,Burr,3,420.0,332.0,0,Open,
+QC-260248,Granite Foundry,Castings,7707434-20,2025-11-22,Porosity,1,95.0,633.0,0,Closed,2026-01-02
+QC-260250,Ingram Machining,Machined parts,7702209-30,2025-11-28,Wrong thread,1,140.0,46.0,0,Closed,2026-01-08
+QC-260254,Ramsey Tool & Die,Machined parts,7706682-30,2025-12-12,Wrong thread,2,280.0,326.0,0,Closed,2026-02-03
+QC-260257,Shelby Seals & Gaskets,Seals,7718261-30,2025-11-27,Dimension out of tolerance,1,8.0,2.0,0,Closed,2025-12-09
+QC-260260,Ramsey Tool & Die,Machined parts,7705382-10,2025-11-25,Wrong thread,2,280.0,101.0,0,Closed,2026-02-20
+QC-260262,Belhaven Castings,Castings,7709180-20,2025-11-21,Porosity,2,190.0,324.0,0,Closed,2025-12-12
+QC-260265,Prescott Steel Service,Steel bar and plate,7710988-10,2025-11-25,Certificate missing,1,210.0,660.0,0,Closed,2026-01-23
+QC-260268,Shelby Seals & Gaskets,Seals,7717976-20,2025-11-25,Wrong material certificate,1,8.0,1.0,0,Closed,2025-12-05
+QC-260270,Ingram Machining,Machined parts,7702546-20,2025-11-28,Wrong thread,1,140.0,271.0,0,Closed,2026-02-08
+QC-260272,Ramsey Tool & Die,Machined parts,7705608-20,2025-11-24,Dimension out of tolerance,1,140.0,35.0,0,Closed,2026-01-29
+QC-260276,Dalton Fasteners,Fasteners,7723523-10,2025-11-26,Wrong grade,1,0.6,250.0,0,Closed,2025-12-30
+QC-260277,Ramsey Tool & Die,Machined parts,7705692-20,2025-12-01,Wrong thread,1,140.0,30.0,0,Closed,2026-01-12
+QC-260281,Granite Foundry,Castings,7707376-30,2025-12-20,Porosity,2,190.0,655.0,0,Closed,2025-12-31
+QC-260284,Norris Electric Motors,Motors,7714883-30,2025-12-01,Winding failure,1,420.0,336.0,0,Closed,2026-02-16
+QC-260288,Colby Precision,Machined parts,7704029-20,2025-11-28,Burr,3,420.0,121.0,0,Closed,2026-02-11
+QC-260289,Belhaven Castings,Castings,7709500-30,2025-11-28,Porosity,1,95.0,22.0,2,Open,
+QC-260292,Granite Foundry,Castings,7708503-20,2025-12-06,Porosity,3,285.0,84.0,0,Open,
+QC-260293,Granite Foundry,Castings,7708220-20,2025-12-01,Dimension out of tolerance,4,380.0,90.0,0,Closed,2025-12-21
+QC-260295,Norris Electric Motors,Motors,7715537-30,2025-11-30,Winding failure,1,420.0,370.0,0,Closed,2026-01-10
+QC-260297,Whitman Coatings,Painting and coating,7724969-30,2025-11-29,Adhesion failure,1,60.0,619.0,0,Closed,2025-12-08
+QC-260301,Liberty Metals,Steel bar and plate,7714048-30,2025-12-02,Certificate missing,1,210.0,295.0,0,Closed,2025-12-17
+QC-260303,Whitman Coatings,Painting and coating,7725635-20,2025-12-07,Coating thickness,2,120.0,39.0,0,Open,
+QC-260305,Whitman Coatings,Painting and coating,7725644-10,2025-11-30,Color mismatch,1,60.0,6.0,0,Open,
+QC-260307,Colby Precision,Machined parts,7702765-30,2025-12-03,Surface finish,2,280.0,86.0,0,Closed,2026-01-29
+QC-260309,Ramsey Tool & Die,Machined parts,7705502-30,2025-12-01,Burr,1,140.0,15.0,0,Closed,2025-12-25
+QC-260312,Whitman Coatings,Painting and coating,7725504-10,2025-12-04,Adhesion failure,1,60.0,609.0,0,Closed,2026-01-08
+QC-260313,Ramsey Tool & Die,Machined parts,7705777-30,2025-12-09,Dimension out of tolerance,1,140.0,616.0,0,Closed,2026-02-28
+QC-260315,Ramsey Tool & Die,Machined parts,7705693-10,2025-12-07,Burr,1,140.0,50.0,0,Closed,2025-12-16
+QC-260318,Belhaven Castings,Castings,7709107-30,2025-12-09,Dimension out of tolerance,2,190.0,669.0,4,Closed,2026-02-22
+QC-260319,Granite Foundry,Castings,7707768-30,2025-12-10,Porosity,1,95.0,273.0,0,Closed,2026-01-12
+QC-260322,Ingram Machining,Machined parts,7700119-30,2025-12-06,Wrong thread,1,140.0,31.0,0,Open,
+QC-260324,Belhaven Castings,Castings,7708599-20,2025-12-09,Dimension out of tolerance,1,95.0,632.0,0,Closed,2026-01-18
+QC-260326,Ingram Machining,Machined parts,7702000-30,2025-12-06,Burr,1,140.0,24.0,0,Open,
+QC-260328,Shelby Seals & Gaskets,Seals,7718557-30,2025-12-07,Dimension out of tolerance,1,8.0,2.0,0,Closed,2025-12-22
+QC-260331,Ramsey Tool & Die,Machined parts,7706010-20,2025-12-08,Dimension out of tolerance,2,280.0,662.0,0,Closed,2025-12-17
+QC-260333,Shelby Seals & Gaskets,Seals,7718756-20,2025-12-05,Dimension out of tolerance,1,8.0,2.0,0,Closed,2026-02-28
+QC-260336,Belhaven Castings,Castings,7709610-10,2025-12-11,Porosity,2,190.0,42.0,0,Closed,2026-02-15
+QC-260340,Granite Foundry,Castings,7707980-30,2025-12-05,Sand inclusion,1,95.0,23.0,0,Closed,2025-12-18
+QC-260341,Ingram Machining,Machined parts,7700418-20,2025-12-12,Wrong thread,1,140.0,632.0,0,Closed,2026-01-29
+QC-260345,Granite Foundry,Castings,7708157-30,2025-12-08,Porosity,3,285.0,91.0,0,Closed,2026-01-06
+QC-260346,Norris Electric Motors,Motors,7715895-20,2025-12-09,Winding failure,2,840.0,717.0,0,Closed,2026-01-16
+QC-260347,Carver Controls,Electrical controls,7716978-10,2025-12-14,Solder defect,1,180.0,26.0,0,Closed,2026-02-11
+QC-260348,Ingram Machining,Machined parts,7701201-30,2025-12-13,Wrong thread,1,140.0,38.0,0,Open,
+QC-260351,Granite Foundry,Castings,7708261-10,2025-12-17,Porosity,2,190.0,320.0,1,Closed,2026-02-06
+QC-260353,Ingram Machining,Machined parts,7700272-30,2025-12-13,Surface finish,1,140.0,615.0,0,Closed,2026-01-30
+QC-260355,Norris Electric Motors,Motors,7715493-30,2025-12-12,Winding failure,1,420.0,761.0,0,Closed,2026-01-14
+QC-260358,Granite Foundry,Castings,7707723-30,2025-12-16,Porosity,2,190.0,279.0,0,Open,
+QC-260362,Shelby Seals & Gaskets,Seals,7718314-30,2025-12-09,Wrong material certificate,1,8.0,252.0,0,Closed,2025-12-14
+QC-260363,Belhaven Castings,Castings,7709651-10,2025-12-08,Porosity,1,95.0,25.0,8,Closed,2025-12-26
+QC-260366,Ramsey Tool & Die,Machined parts,7706715-20,2025-12-11,Dimension out of tolerance,1,140.0,21.0,0,Closed,2026-01-22
+QC-260368,Ramsey Tool & Die,Machined parts,7705727-20,2025-12-14,Surface finish,2,280.0,66.0,0,Closed,2026-02-26
+QC-260370,Belhaven Castings,Castings,7709249-10,2025-12-13,Sand inclusion,3,285.0,93.0,0,Closed,2026-02-04
+QC-260371,Granite Foundry,Castings,7707596-10,2025-12-16,Dimension out of tolerance,1,95.0,286.0,0,Open,
+QC-260372,Whitman Coatings,Painting and coating,7725284-20,2025-12-13,Coating thickness,1,60.0,610.0,0,Closed,2026-02-14
+QC-260376,Granite Foundry,Castings,7707451-20,2025-12-13,Porosity,2,190.0,659.0,0,Open,
+QC-260379,Ingram Machining,Machined parts,7702449-10,2025-12-16,Burr,1,140.0,296.0,0,Open,
+QC-260380,Whitman Coatings,Painting and coating,7725253-30,2025-12-19,Adhesion failure,1,60.0,268.0,0,Closed,2026-03-18
+QC-260383,Ramsey Tool & Die,Machined parts,7706221-10,2025-12-23,Wrong thread,2,280.0,356.0,0,Open,
+QC-260385,Belhaven Castings,Castings,7708577-10,2025-12-17,Sand inclusion,2,190.0,657.0,0,Open,
+QC-260389,Ingram Machining,Machined parts,7700403-30,2025-12-20,Burr,1,140.0,267.0,0,Open,
+QC-260393,Carver Controls,Electrical controls,7716473-30,2025-12-22,Firmware version,1,180.0,29.0,0,Closed,2026-03-13
+QC-260397,Ingram Machining,Machined parts,7702185-20,2025-12-19,Burr,1,140.0,28.0,0,Open,
+QC-260399,Shelby Seals & Gaskets,Seals,7717772-30,2025-12-21,Dimension out of tolerance,1,8.0,253.0,0,Closed,2026-01-19
+QC-260402,Prescott Steel Service,Steel bar and plate,7712514-30,2025-12-16,Certificate missing,1,210.0,41.0,0,Open,
+QC-260405,Shelby Seals & Gaskets,Seals,7718948-10,2025-12-21,Dimension out of tolerance,2,16.0,6.0,0,Closed,2026-03-03
+QC-260407,Ramsey Tool & Die,Machined parts,7704979-10,2025-12-24,Surface finish,1,140.0,636.0,0,Closed,2026-03-20
+QC-260411,Prescott Steel Service,Steel bar and plate,7711756-20,2025-12-20,Certificate missing,1,210.0,276.0,0,Closed,2026-01-30
+QC-260413,Granite Foundry,Castings,7707585-10,2025-12-22,Porosity,2,190.0,299.0,0,Closed,2026-02-03
+QC-260417,Norris Electric Motors,Motors,7715290-10,2025-12-22,Winding failure,1,420.0,296.0,0,Closed,2026-02-15
+QC-260419,Shelby Seals & Gaskets,Seals,7717374-10,2025-12-30,Dimension out of tolerance,1,8.0,1.0,0,Open,
+QC-260420,Granite Foundry,Castings,7707324-10,2025-12-29,Sand inclusion,2,190.0,45.0,4,Closed,2026-02-23
+QC-260424,Belhaven Castings,Castings,7708635-10,2025-12-27,Sand inclusion,1,95.0,621.0,1,Closed,2026-02-04
+QC-260427,Granite Foundry,Castings,7707600-20,2025-12-27,Porosity,2,190.0,655.0,0,Closed,2026-01-06
+QC-260428,Ingram Machining,Machined parts,7701269-10,2025-12-30,Burr,3,420.0,93.0,0,Open,
+QC-260431,Shelby Seals & Gaskets,Seals,7719218-20,2025-12-24,Wrong material certificate,1,8.0,251.0,0,Closed,2026-03-18
+QC-260435,Ramsey Tool & Die,Machined parts,7706172-30,2025-12-30,Burr,1,140.0,34.0,0,Open,
+QC-260437,Ingram Machining,Machined parts,7702222-20,2025-12-29,Wrong thread,1,140.0,54.0,0,Open,
+QC-260439,Shelby Seals & Gaskets,Seals,7717208-20,2025-12-30,Wrong material certificate,1,8.0,601.0,0,Closed,2026-03-11
+QC-260441,Whitman Coatings,Painting and coating,7725677-20,2025-12-28,Adhesion failure,1,60.0,258.0,0,Closed,2026-01-16
+QC-260444,Carver Controls,Electrical controls,7716138-20,2025-12-29,Firmware version,1,180.0,310.0,0,Closed,2026-03-28
+QC-260448,Carver Controls,Electrical controls,7716082-20,2025-12-30,Firmware version,1,180.0,274.0,0,Closed,2026-01-18
+QC-260451,Ingram Machining,Machined parts,7701402-30,2026-01-10,Dimension out of tolerance,1,140.0,50.0,0,Closed,2026-03-24
+QC-260452,Shelby Seals & Gaskets,Seals,7717244-20,2025-12-31,Wrong material certificate,1,8.0,1.0,0,Closed,2026-02-14
+QC-260453,Colby Precision,Machined parts,7704146-30,2025-12-28,Wrong thread,1,140.0,21.0,0,Open,
+QC-260457,Dalton Fasteners,Fasteners,7721610-30,2026-01-04,Wrong grade,1,0.6,600.0,0,Closed,2026-03-21
+QC-260461,Ramsey Tool & Die,Machined parts,7706306-30,2025-12-26,Dimension out of tolerance,1,140.0,21.0,0,Closed,2026-01-02
+QC-260464,Ramsey Tool & Die,Machined parts,7705451-20,2026-01-03,Burr,1,140.0,634.0,0,Closed,2026-03-08
+QC-260468,Ramsey Tool & Die,Machined parts,7705713-30,2026-01-08,Burr,1,140.0,291.0,0,Open,
+QC-260469,Liberty Metals,Steel bar and plate,7713839-10,2026-01-03,Certificate missing,1,210.0,57.0,0,Closed,2026-02-07
+QC-260473,Ingram Machining,Machined parts,7702457-30,2025-12-29,Burr,1,140.0,620.0,0,Open,
+QC-260476,Shelby Seals & Gaskets,Seals,7718868-30,2026-01-06,Wrong material certificate,1,8.0,2.0,0,Closed,2026-02-14
+QC-260480,Upton Bearings,Bearings,7719718-30,2026-01-02,Corrosion,1,22.0,3.0,0,Closed,2026-01-29
+QC-260482,Carver Controls,Electrical controls,7716802-30,2026-01-08,Solder defect,1,180.0,65.0,0,Closed,2026-02-01
+QC-260484,Belhaven Castings,Castings,7709647-10,2026-01-03,Dimension out of tolerance,1,95.0,36.0,2,Open,
+QC-260487,Ramsey Tool & Die,Machined parts,7706331-20,2026-01-07,Dimension out of tolerance,1,140.0,283.0,0,Closed,2026-02-10
+QC-260489,Granite Foundry,Castings,7708549-30,2026-01-08,Porosity,1,95.0,626.0,0,Closed,2026-02-26
+QC-260490,Ramsey Tool & Die,Machined parts,7706592-10,2026-01-07,Burr,1,140.0,297.0,0,Closed,2026-02-07
+QC-260493,Norris Electric Motors,Motors,7715124-30,2026-01-05,Noise / vibration,1,420.0,139.0,0,Closed,2026-03-14
+QC-260496,Ramsey Tool & Die,Machined parts,7705122-20,2026-01-06,Dimension out of tolerance,2,280.0,654.0,0,Closed,2026-01-28
+QC-260499,Belhaven Castings,Castings,7709605-20,2026-01-06,Porosity,1,95.0,634.0,4,Open,
+QC-260503,Whitman Coatings,Painting and coating,7725361-20,2026-01-06,Adhesion failure,1,60.0,610.0,0,Closed,2026-04-06
+QC-260504,Colby Precision,Machined parts,7703672-10,2026-01-07,Burr,1,140.0,19.0,0,Closed,2026-03-10
+QC-260506,Belhaven Castings,Castings,7708831-30,2026-01-08,Sand inclusion,1,95.0,260.0,0,Closed,2026-01-20
+QC-260508,Kendall Precision,Machined parts,7707038-20,2026-01-09,Wrong thread,2,280.0,87.0,0,Closed,2026-02-15
+QC-260512,Granite Foundry,Castings,7708174-20,2026-01-06,Porosity,1,95.0,287.0,1,Closed,2026-02-22
+QC-260516,Ingram Machining,Machined parts,7701964-20,2026-01-30,Surface finish,1,140.0,646.0,0,Closed,2026-02-06
+QC-260518,Norris Electric Motors,Motors,7715398-20,2026-01-08,Winding failure,2,840.0,123.0,4,Closed,2026-03-17
+QC-260520,Ramsey Tool & Die,Machined parts,7705018-20,2026-01-07,Dimension out of tolerance,1,140.0,286.0,0,Closed,2026-01-15
+QC-260522,Norris Electric Motors,Motors,7715810-30,2026-01-07,Winding failure,1,420.0,82.0,8,Closed,2026-03-17
+QC-260524,Belhaven Castings,Castings,7709575-20,2026-01-14,Sand inclusion,1,95.0,16.0,4,Open,
+QC-260525,Ramsey Tool & Die,Machined parts,7705604-20,2026-01-14,Wrong thread,2,280.0,34.0,0,Closed,2026-01-31
+QC-260526,Prescott Steel Service,Steel bar and plate,7710220-10,2026-01-13,Certificate missing,2,420.0,163.0,0,Open,
+QC-260527,Belhaven Castings,Castings,7709002-20,2026-01-13,Dimension out of tolerance,2,190.0,319.0,1,Closed,2026-02-01
+QC-260531,Ramsey Tool & Die,Machined parts,7704971-30,2026-01-09,Surface finish,1,140.0,283.0,0,Closed,2026-03-04
+QC-260534,Ramsey Tool & Die,Machined parts,7704845-30,2026-01-12,Burr,1,140.0,284.0,0,Closed,2026-02-23
+QC-260538,Liberty Metals,Steel bar and plate,7713560-30,2026-01-11,Certificate missing,1,210.0,280.0,0,Open,
+QC-260539,Belhaven Castings,Castings,7709200-30,2026-01-18,Dimension out of tolerance,1,95.0,37.0,4,Open,
+QC-260540,Norris Electric Motors,Motors,7715684-10,2026-01-23,Winding failure,1,420.0,360.0,0,Closed,2026-02-22
+QC-260544,Granite Foundry,Castings,7707408-20,2026-01-17,Porosity,2,190.0,67.0,1,Closed,2026-02-04
+QC-260548,Ramsey Tool & Die,Machined parts,7704883-30,2026-01-20,Wrong thread,1,140.0,288.0,0,Closed,2026-03-12
+QC-260551,Granite Foundry,Castings,7707273-20,2026-01-16,Porosity,1,95.0,37.0,0,Closed,2026-02-23
+QC-260553,Granite Foundry,Castings,7707900-30,2026-01-29,Porosity,2,190.0,45.0,0,Closed,2026-04-09
+QC-260555,Ingram Machining,Machined parts,7701558-10,2026-01-15,Wrong thread,1,140.0,279.0,0,Closed,2026-03-11
+QC-260557,Shelby Seals & Gaskets,Seals,7717286-30,2026-01-22,Dimension out of tolerance,1,8.0,3.0,0,Closed,2026-02-19
+QC-260559,Granite Foundry,Castings,7707733-10,2026-01-18,Porosity,2,190.0,20.0,1,Closed,2026-03-05
+QC-260562,Ramsey Tool & Die,Machined parts,7704841-10,2026-01-19,Burr,1,140.0,625.0,0,Closed,2026-03-26
+QC-260563,Shelby Seals & Gaskets,Seals,7718018-10,2026-01-24,Dimension out of tolerance,2,16.0,602.0,0,Closed,2026-02-01
+QC-260565,Whitman Coatings,Painting and coating,7725822-20,2026-01-19,Coating thickness,1,60.0,7.0,0,Closed,2026-03-02
+QC-260566,Upton Bearings,Bearings,7721354-30,2026-01-24,Corrosion,1,22.0,4.0,0,Closed,2026-04-09
+QC-260568,Granite Foundry,Castings,7707342-30,2026-01-22,Porosity,1,95.0,18.0,0,Closed,2026-03-07
+QC-260571,Granite Foundry,Castings,7707720-20,2026-01-19,Porosity,1,95.0,617.0,2,Closed,2026-03-08
+QC-260574,Norris Electric Motors,Motors,7714638-20,2026-01-23,Winding failure,1,420.0,667.0,0,Closed,2026-02-11
+QC-260577,Kendall Precision,Machined parts,7706742-20,2026-01-27,Burr,1,140.0,21.0,0,Closed,2026-03-10
+QC-260579,Ramsey Tool & Die,Machined parts,7705338-30,2026-01-21,Surface finish,1,140.0,28.0,0,Closed,2026-02-27
+QC-260581,Carver Controls,Electrical controls,7716254-30,2026-01-27,Firmware version,1,180.0,40.0,0,Closed,2026-02-17
+QC-260585,Carver Controls,Electrical controls,7716236-30,2026-01-29,Solder defect,1,180.0,67.0,4,Closed,2026-04-08
+QC-260589,Ingram Machining,Machined parts,7700702-20,2026-01-29,Dimension out of tolerance,1,140.0,18.0,0,Closed,2026-02-28
+QC-260593,Ramsey Tool & Die,Machined parts,7706620-20,2026-01-26,Burr,1,140.0,33.0,0,Closed,2026-02-06
+QC-260595,Shelby Seals & Gaskets,Seals,7718748-20,2026-02-07,Wrong material certificate,1,8.0,603.0,0,Open,
+QC-260596,Granite Foundry,Castings,7708065-20,2026-02-02,Porosity,3,285.0,656.0,0,Open,
+QC-260600,Whitman Coatings,Painting and coating,7725716-20,2026-01-29,Adhesion failure,1,60.0,12.0,0,Open,
+QC-260604,Dalton Fasteners,Fasteners,7723563-20,2026-01-25,Wrong grade,1,0.6,0.0,0,Closed,2026-02-15
+QC-260605,Whitman Coatings,Painting and coating,7725266-30,2026-01-31,Adhesion failure,1,60.0,609.0,0,Open,
+QC-260606,Prescott Steel Service,Steel bar and plate,7711464-20,2026-01-29,Certificate missing,1,210.0,54.0,0,Closed,2026-04-25
+QC-260610,Ingram Machining,Machined parts,7700468-30,2026-01-27,Dimension out of tolerance,2,280.0,643.0,0,Open,
+QC-260614,Shelby Seals & Gaskets,Seals,7719320-20,2026-01-31,Dimension out of tolerance,1,8.0,253.0,0,Closed,2026-02-21
+QC-260616,Prescott Steel Service,Steel bar and plate,7710909-30,2026-01-29,Certificate missing,1,210.0,640.0,0,Closed,2026-04-03
+QC-260619,Granite Foundry,Castings,7708306-20,2026-02-17,Porosity,1,95.0,634.0,0,Closed,2026-03-22
+QC-260621,Ingram Machining,Machined parts,7702010-20,2026-02-02,Wrong thread,1,140.0,27.0,0,Open,
+QC-260625,Carver Controls,Electrical controls,7716905-20,2026-01-28,Firmware version,1,180.0,69.0,0,Closed,2026-02-10
+QC-260629,Liberty Metals,Steel bar and plate,7712845-30,2026-01-31,Certificate missing,1,210.0,64.0,0,Closed,2026-03-01
+QC-260632,Ingram Machining,Machined parts,7702075-30,2026-02-03,Burr,1,140.0,19.0,0,Open,
+QC-260634,Granite Foundry,Castings,7708121-20,2026-02-01,Porosity,1,95.0,11.0,0,Closed,2026-04-26
+QC-260636,Colby Precision,Machined parts,7703469-10,2026-02-03,Dimension out of tolerance,1,140.0,292.0,0,Closed,2026-02-22
+QC-260637,Belhaven Castings,Castings,7709040-10,2026-02-04,Porosity,1,95.0,28.0,4,Closed,2026-04-14
+QC-260640,Liberty Metals,Steel bar and plate,7712992-20,2026-02-06,Certificate missing,1,210.0,31.0,0,Open,
+QC-260641,Colby Precision,Machined parts,7704010-20,2026-01-31,Dimension out of tolerance,1,140.0,26.0,0,Open,
+QC-260645,Ramsey Tool & Die,Machined parts,7705459-20,2026-02-04,Wrong thread,1,140.0,641.0,0,Closed,2026-04-03
+QC-260649,Ingram Machining,Machined parts,7700636-20,2026-02-05,Wrong thread,1,140.0,294.0,0,Closed,2026-03-05
+QC-260653,Granite Foundry,Castings,7707104-10,2026-02-11,Porosity,2,190.0,289.0,2,Open,
+QC-260657,Belhaven Castings,Castings,7708592-30,2026-02-08,Dimension out of tolerance,1,95.0,24.0,1,Closed,2026-03-16
+QC-260660,Colby Precision,Machined parts,7703205-10,2026-02-11,Surface finish,1,140.0,269.0,0,Closed,2026-04-13
+QC-260663,Granite Foundry,Castings,7707701-10,2026-02-07,Porosity,1,95.0,263.0,0,Open,
+QC-260666,Granite Foundry,Castings,7707212-20,2026-02-08,Porosity,1,95.0,28.0,0,Open,
+QC-260667,Colby Precision,Machined parts,7703297-30,2026-02-09,Burr,1,140.0,284.0,0,Closed,2026-03-08
+QC-260670,Belhaven Castings,Castings,7708683-10,2026-02-12,Dimension out of tolerance,1,95.0,35.0,2,Closed,2026-04-10
+QC-260672,Carver Controls,Electrical controls,7716344-30,2026-02-15,Firmware version,1,180.0,305.0,2,Closed,2026-03-04
+QC-260673,Norris Electric Motors,Motors,7715213-20,2026-02-11,Noise / vibration,1,420.0,123.0,2,Closed,2026-02-26
+QC-260674,Dalton Fasteners,Fasteners,7724433-20,2026-02-13,Wrong grade,1,0.6,0.0,0,Closed,2026-04-13
+QC-260677,Whitman Coatings,Painting and coating,7725576-20,2026-02-14,Color mismatch,2,120.0,637.0,0,Closed,2026-03-07
+QC-260680,Prescott Steel Service,Steel bar and plate,7711944-30,2026-02-17,Certificate missing,1,210.0,69.0,0,Closed,2026-03-27
+QC-260682,Ramsey Tool & Die,Machined parts,7706443-20,2026-02-15,Dimension out of tolerance,1,140.0,285.0,0,Closed,2026-04-12
+QC-260683,Shelby Seals & Gaskets,Seals,7719422-30,2026-02-15,Wrong material certificate,1,8.0,601.0,0,Closed,2026-03-24
+QC-260686,Ingram Machining,Machined parts,7700396-20,2026-02-20,Wrong thread,1,140.0,34.0,0,Closed,2026-03-04
+QC-260690,Belhaven Castings,Castings,7709171-30,2026-02-17,Dimension out of tolerance,1,95.0,263.0,0,Closed,2026-04-24
+QC-260693,Upton Bearings,Bearings,7721216-20,2026-02-19,Corrosion,1,22.0,8.0,0,Closed,2026-03-16
+QC-260695,Kendall Precision,Machined parts,7707027-10,2026-02-18,Dimension out of tolerance,2,280.0,91.0,0,Closed,2026-05-09
+QC-260696,Granite Foundry,Castings,7707667-30,2026-02-20,Porosity,1,95.0,614.0,1,Closed,2026-03-12
+QC-260698,Granite Foundry,Castings,7707543-10,2026-02-21,Porosity,1,95.0,260.0,4,Closed,2026-04-01
+QC-260702,Belhaven Castings,Castings,7708734-30,2026-02-21,Sand inclusion,2,190.0,48.0,0,Closed,2026-04-22
+QC-260703,Norris Electric Motors,Motors,7715833-10,2026-02-15,Winding failure,1,420.0,56.0,0,Closed,2026-03-02
+QC-260704,Whitman Coatings,Painting and coating,7725692-30,2026-02-20,Adhesion failure,1,60.0,613.0,0,Closed,2026-04-30
+QC-260707,Norris Electric Motors,Motors,7715691-10,2026-02-20,Noise / vibration,1,420.0,743.0,0,Open,
+QC-260711,Whitman Coatings,Painting and coating,7725879-10,2026-02-21,Adhesion failure,1,60.0,273.0,0,Closed,2026-03-28
+QC-260712,Belhaven Castings,Castings,7709123-10,2026-02-16,Dimension out of tolerance,1,95.0,37.0,0,Closed,2026-02-22
+QC-260713,Kendall Precision,Machined parts,7706754-10,2026-02-22,Wrong thread,1,140.0,279.0,0,Closed,2026-05-18
+QC-260715,Granite Foundry,Castings,7707415-10,2026-02-23,Porosity,1,95.0,616.0,0,Closed,2026-05-22
+QC-260719,Ingram Machining,Machined parts,7702067-20,2026-02-28,Surface finish,2,280.0,51.0,0,Closed,2026-04-17
+QC-260721,Prescott Steel Service,Steel bar and plate,7711896-30,2026-02-21,Certificate missing,1,210.0,63.0,0,Closed,2026-04-19
+QC-260723,Norris Electric Motors,Motors,7715200-10,2026-02-25,Winding failure,1,420.0,60.0,8,Closed,2026-05-24
+QC-260727,Dalton Fasteners,Fasteners,7722979-30,2026-02-24,Wrong grade,1,0.6,0.0,0,Closed,2026-04-02
+QC-260731,Shelby Seals & Gaskets,Seals,7719297-20,2026-02-22,Dimension out of tolerance,1,8.0,602.0,0,Closed,2026-04-07
+QC-260732,Colby Precision,Machined parts,7703370-10,2026-02-26,Surface finish,1,140.0,616.0,0,Closed,2026-03-20
+QC-260734,Prescott Steel Service,Steel bar and plate,7709872-20,2026-02-26,Certificate missing,1,210.0,293.0,0,Open,
+QC-260736,Colby Precision,Machined parts,7702848-10,2026-02-25,Wrong thread,1,140.0,288.0,0,Closed,2026-03-04
+QC-260738,Carver Controls,Electrical controls,7716042-30,2026-03-01,Solder defect,1,180.0,278.0,4,Closed,2026-04-12
+QC-260740,Shelby Seals & Gaskets,Seals,7718839-30,2026-02-28,Dimension out of tolerance,1,8.0,601.0,0,Open,
+QC-260742,Shelby Seals & Gaskets,Seals,7718817-20,2026-02-24,Wrong material certificate,1,8.0,1.0,0,Closed,2026-03-19
+QC-260744,Colby Precision,Machined parts,7703249-10,2026-02-24,Wrong thread,1,140.0,293.0,0,Open,
+QC-260747,Shelby Seals & Gaskets,Seals,7717653-10,2026-03-02,Dimension out of tolerance,1,8.0,251.0,0,Closed,2026-03-27
+QC-260751,Ingram Machining,Machined parts,7700709-20,2026-03-01,Burr,1,140.0,628.0,0,Open,
+QC-260754,Ramsey Tool & Die,Machined parts,7706367-30,2026-03-10,Burr,2,280.0,315.0,0,Closed,2026-05-02
+QC-260756,Ramsey Tool & Die,Machined parts,7705979-20,2026-03-08,Surface finish,1,140.0,278.0,0,Closed,2026-04-13
+QC-260758,Granite Foundry,Castings,7707152-20,2026-03-05,Porosity,4,380.0,293.0,0,Closed,2026-03-13
+QC-260762,Colby Precision,Machined parts,7704573-20,2026-02-28,Wrong thread,1,140.0,42.0,0,Closed,2026-04-04
+QC-260763,Granite Foundry,Castings,7707867-10,2026-02-28,Porosity,1,95.0,277.0,0,Closed,2026-05-12
+QC-260765,Dalton Fasteners,Fasteners,7723816-30,2026-03-02,Wrong grade,1,0.6,0.0,0,Closed,2026-05-26
+QC-260767,Ramsey Tool & Die,Machined parts,7705756-20,2026-03-04,Dimension out of tolerance,1,140.0,282.0,0,Closed,2026-05-13
+QC-260771,Ingram Machining,Machined parts,7701869-20,2026-03-02,Dimension out of tolerance,1,140.0,25.0,0,Closed,2026-03-07
+QC-260775,Whitman Coatings,Painting and coating,7725513-20,2026-03-02,Adhesion failure,1,60.0,11.0,0,Closed,2026-04-26
+QC-260779,Dalton Fasteners,Fasteners,7724665-30,2026-03-01,Wrong grade,1,0.6,250.0,0,Closed,2026-03-19
+QC-260780,Ramsey Tool & Die,Machined parts,7706709-20,2026-03-05,Burr,1,140.0,25.0,0,Open,
+QC-260783,Ingram Machining,Machined parts,7701893-20,2026-03-09,Dimension out of tolerance,1,140.0,18.0,0,Closed,2026-06-03
+QC-260787,Shelby Seals & Gaskets,Seals,7717401-30,2026-03-11,Dimension out of tolerance,1,8.0,253.0,0,Open,
+QC-260788,Granite Foundry,Castings,7707172-10,2026-03-13,Porosity,4,380.0,398.0,4,Open,
+QC-260792,Granite Foundry,Castings,7707214-20,2026-03-12,Porosity,1,95.0,638.0,0,Closed,2026-04-18
+QC-260794,Whitman Coatings,Painting and coating,7725473-30,2026-03-15,Coating thickness,2,120.0,636.0,0,Open,
+QC-260798,Carver Controls,Electrical controls,7716915-10,2026-03-15,Solder defect,1,180.0,667.0,0,Closed,2026-05-07
+QC-260800,Colby Precision,Machined parts,7702857-20,2026-03-11,Burr,1,140.0,17.0,0,Open,
+QC-260804,Granite Foundry,Castings,7707548-10,2026-03-16,Porosity,1,95.0,288.0,0,Closed,2026-04-26
+QC-260805,Whitman Coatings,Painting and coating,7725512-10,2026-03-13,Adhesion failure,1,60.0,616.0,0,Closed,2026-05-25
+QC-260806,Ingram Machining,Machined parts,7700384-10,2026-03-16,Wrong thread,1,140.0,38.0,0,Closed,2026-05-17
+QC-260807,Granite Foundry,Castings,7707358-30,2026-03-23,Dimension out of tolerance,1,95.0,25.0,0,Closed,2026-05-27
+QC-260809,Ramsey Tool & Die,Machined parts,7704849-30,2026-03-15,Surface finish,1,140.0,41.0,0,Closed,2026-04-15
+QC-260813,Liberty Metals,Steel bar and plate,7714154-10,2026-03-20,Certificate missing,1,210.0,317.0,0,Closed,2026-06-04
+QC-260817,Dalton Fasteners,Fasteners,7721977-30,2026-03-16,Wrong grade,1,0.6,600.0,0,Closed,2026-05-22
+QC-260820,Ingram Machining,Machined parts,7702223-30,2026-03-19,Wrong thread,1,140.0,626.0,0,Closed,2026-06-09
+QC-260824,Granite Foundry,Castings,7708062-10,2026-03-15,Porosity,1,95.0,18.0,0,Closed,2026-04-07
+QC-260828,Belhaven Castings,Castings,7709096-30,2026-03-25,Porosity,1,95.0,31.0,0,Closed,2026-05-01
+QC-260832,Norris Electric Motors,Motors,7714596-10,2026-03-25,Winding failure,1,420.0,106.0,0,Closed,2026-05-16
+QC-260834,Granite Foundry,Castings,7708283-20,2026-03-22,Dimension out of tolerance,1,95.0,617.0,2,Closed,2026-04-03
+QC-260838,Colby Precision,Machined parts,7702806-30,2026-03-23,Wrong thread,1,140.0,617.0,0,Closed,2026-03-31
+QC-260842,Shelby Seals & Gaskets,Seals,7717368-10,2026-03-20,Dimension out of tolerance,1,8.0,2.0,0,Closed,2026-06-02
+QC-260846,Upton Bearings,Bearings,7720215-30,2026-03-20,Corrosion,1,22.0,6.0,0,Closed,2026-04-12
+QC-260849,Ramsey Tool & Die,Machined parts,7706582-30,2026-03-21,Wrong thread,1,140.0,35.0,0,Closed,2026-06-15
+QC-260850,Shelby Seals & Gaskets,Seals,7718635-20,2026-03-22,Wrong material certificate,1,8.0,601.0,0,Closed,2026-05-30
+QC-260853,Ramsey Tool & Die,Machined parts,7704838-30,2026-03-25,Dimension out of tolerance,1,140.0,620.0,0,Closed,2026-04-14
+QC-260855,Ramsey Tool & Die,Machined parts,7706042-30,2026-03-22,Dimension out of tolerance,1,140.0,38.0,0,Closed,2026-05-16
+QC-260856,Liberty Metals,Steel bar and plate,7713295-10,2026-03-28,Certificate missing,1,210.0,315.0,0,Closed,2026-06-02
+QC-260859,Carver Controls,Electrical controls,7716770-20,2026-03-25,Solder defect,1,180.0,71.0,0,Closed,2026-06-20
+QC-260860,Dalton Fasteners,Fasteners,7722477-20,2026-03-23,Wrong grade,1,0.6,0.0,0,Open,
+QC-260862,Norris Electric Motors,Motors,7715846-30,2026-03-26,Noise / vibration,3,1260.0,748.0,0,Closed,2026-04-02
+QC-260864,Granite Foundry,Castings,7707861-30,2026-03-27,Porosity,2,190.0,75.0,0,Open,
+QC-260865,Belhaven Castings,Castings,7709725-10,2026-03-25,Sand inclusion,1,95.0,21.0,0,Closed,2026-04-06
+QC-260866,Carver Controls,Electrical controls,7716606-30,2026-03-29,Firmware version,1,180.0,62.0,0,Closed,2026-05-23
+QC-260870,Ramsey Tool & Die,Machined parts,7705138-10,2026-04-10,Burr,1,140.0,36.0,0,Closed,2026-06-14
+QC-260874,Ingram Machining,Machined parts,7700472-20,2026-03-29,Burr,1,140.0,53.0,0,Open,
+QC-260875,Prescott Steel Service,Steel bar and plate,7710242-10,2026-04-21,Certificate missing,2,420.0,103.0,0,Closed,2026-06-19
+QC-260877,Liberty Metals,Steel bar and plate,7713410-10,2026-03-27,Certificate missing,1,210.0,661.0,0,Closed,2026-06-06
+QC-260880,Ingram Machining,Machined parts,7700767-30,2026-03-31,Burr,1,140.0,38.0,0,Open,
+QC-260884,Colby Precision,Machined parts,7704566-30,2026-03-30,Surface finish,2,280.0,340.0,0,Closed,2026-06-22
+QC-260888,Granite Foundry,Castings,7707186-30,2026-04-12,Sand inclusion,2,190.0,296.0,0,Closed,2026-04-18
+QC-260890,Whitman Coatings,Painting and coating,7725412-30,2026-04-02,Adhesion failure,2,120.0,631.0,0,Closed,2026-06-21
+QC-260891,Liberty Metals,Steel bar and plate,7714050-10,2026-04-06,Certificate missing,1,210.0,646.0,0,Open,
+QC-260892,Ramsey Tool & Die,Machined parts,7706196-20,2026-04-06,Burr,1,140.0,53.0,0,Closed,2026-05-12
+QC-260895,Ingram Machining,Machined parts,7701068-30,2026-04-04,Burr,1,140.0,25.0,0,Open,
+QC-260898,Granite Foundry,Castings,7707383-30,2026-04-03,Dimension out of tolerance,1,95.0,287.0,0,Closed,2026-06-07
+QC-260902,Ingram Machining,Machined parts,7702431-20,2026-04-04,Dimension out of tolerance,1,140.0,299.0,0,Closed,2026-06-05
+QC-260906,Ramsey Tool & Die,Machined parts,7705550-30,2026-04-05,Burr,1,140.0,35.0,0,Open,
+QC-260909,Kendall Precision,Machined parts,7707019-30,2026-04-08,Dimension out of tolerance,1,140.0,40.0,0,Closed,2026-06-26
+QC-260911,Granite Foundry,Castings,7707712-20,2026-04-19,Porosity,3,285.0,93.0,0,Closed,2026-04-30
+QC-260914,Norris Electric Motors,Motors,7714926-20,2026-04-05,Winding failure,1,420.0,60.0,0,Closed,2026-04-28
+QC-260917,Granite Foundry,Castings,7707447-20,2026-04-08,Porosity,1,95.0,15.0,4,Closed,2026-04-24
+QC-260920,Shelby Seals & Gaskets,Seals,7717996-20,2026-04-11,Dimension out of tolerance,1,8.0,602.0,0,Open,
+QC-260922,Granite Foundry,Castings,7708083-10,2026-04-14,Dimension out of tolerance,3,285.0,350.0,8,Closed,2026-05-12
+QC-260925,Shelby Seals & Gaskets,Seals,7718942-20,2026-04-11,Wrong material certificate,1,8.0,253.0,0,Closed,2026-05-05
+QC-260929,Colby Precision,Machined parts,7704440-10,2026-04-12,Surface finish,1,140.0,39.0,0,Closed,2026-05-27
+QC-260933,Liberty Metals,Steel bar and plate,7713425-10,2026-04-15,Certificate missing,1,210.0,298.0,0,Closed,2026-05-06
+QC-260934,Ramsey Tool & Die,Machined parts,7706302-20,2026-04-11,Wrong thread,3,420.0,728.0,0,Closed,2026-06-18
+QC-260936,Norris Electric Motors,Motors,7715474-30,2026-04-17,Noise / vibration,1,420.0,703.0,0,Closed,2026-04-28
+QC-260939,Ingram Machining,Machined parts,7701992-20,2026-04-27,Dimension out of tolerance,1,140.0,267.0,0,Closed,2026-07-11
+QC-260942,Whitman Coatings,Painting and coating,7725706-20,2026-04-16,Adhesion failure,2,120.0,18.0,0,Closed,2026-07-04
+QC-260943,Norris Electric Motors,Motors,7715097-10,2026-04-17,Winding failure,1,420.0,672.0,0,Closed,2026-07-14
+QC-260946,Colby Precision,Machined parts,7704376-30,2026-04-19,Dimension out of tolerance,1,140.0,270.0,0,Closed,2026-05-19
+QC-260947,Prescott Steel Service,Steel bar and plate,7710158-10,2026-04-14,Certificate missing,1,210.0,677.0,0,Open,
+QC-260951,Granite Foundry,Castings,7707372-10,2026-04-18,Sand inclusion,4,380.0,662.0,1,Closed,2026-04-27
+QC-260954,Whitman Coatings,Painting and coating,7725615-20,2026-04-16,Adhesion failure,1,60.0,10.0,0,Open,
+QC-260955,Dalton Fasteners,Fasteners,7721988-20,2026-04-15,Wrong grade,1,0.6,250.0,0,Closed,2026-06-15
+QC-260957,Prescott Steel Service,Steel bar and plate,7711813-10,2026-04-23,Certificate missing,1,210.0,317.0,0,Closed,2026-07-03
+QC-260959,Belhaven Castings,Castings,7709720-20,2026-04-23,Porosity,1,95.0,34.0,0,Closed,2026-06-03
+QC-260963,Carver Controls,Electrical controls,7717113-20,2026-04-23,Solder defect,1,180.0,69.0,0,Closed,2026-05-21
+QC-260966,Whitman Coatings,Painting and coating,7725627-30,2026-04-20,Adhesion failure,2,120.0,638.0,0,Closed,2026-06-03
+QC-260967,Granite Foundry,Castings,7707363-20,2026-05-02,Porosity,1,95.0,280.0,0,Closed,2026-06-05
+QC-260971,Ramsey Tool & Die,Machined parts,7705105-20,2026-04-24,Surface finish,2,280.0,90.0,0,Closed,2026-06-02
+QC-260974,Shelby Seals & Gaskets,Seals,7719142-10,2026-04-25,Dimension out of tolerance,1,8.0,1.0,0,Closed,2026-07-23
+QC-260977,Belhaven Castings,Castings,7709241-10,2026-04-26,Dimension out of tolerance,1,95.0,275.0,0,Open,
+QC-260979,Prescott Steel Service,Steel bar and plate,7711716-10,2026-04-23,Certificate missing,1,210.0,22.0,0,Closed,2026-05-08
+QC-260983,Ingram Machining,Machined parts,7701934-30,2026-04-23,Wrong thread,1,140.0,615.0,0,Closed,2026-05-31
+QC-260986,Ingram Machining,Machined parts,7700998-10,2026-04-24,Wrong thread,1,140.0,647.0,0,Closed,2026-06-30
+QC-260987,Belhaven Castings,Castings,7709644-30,2026-04-28,Sand inclusion,1,95.0,22.0,0,Closed,2026-07-18
+QC-260990,Prescott Steel Service,Steel bar and plate,7712544-20,2026-04-23,Certificate missing,1,210.0,311.0,0,Open,
+QC-260994,Ramsey Tool & Die,Machined parts,7705062-10,2026-04-29,Dimension out of tolerance,2,280.0,65.0,0,Closed,2026-06-18
+QC-260997,Norris Electric Motors,Motors,7714812-20,2026-04-24,Winding failure,1,420.0,761.0,0,Closed,2026-06-14
+QC-260998,Liberty Metals,Steel bar and plate,7712896-20,2026-04-25,Certificate missing,2,420.0,74.0,0,Closed,2026-05-15
+QC-261001,Ingram Machining,Machined parts,7701098-10,2026-04-28,Dimension out of tolerance,1,140.0,303.0,0,Closed,2026-07-24
+QC-261003,Carver Controls,Electrical controls,7716930-20,2026-04-30,Solder defect,1,180.0,18.0,0,Closed,2026-06-10
+QC-261007,Granite Foundry,Castings,7707908-10,2026-05-11,Porosity,3,285.0,103.0,1,Open,
+QC-261011,Granite Foundry,Castings,7707098-10,2026-05-04,Porosity,3,285.0,667.0,0,Closed,2026-07-29
+QC-261012,Granite Foundry,Castings,7707523-10,2026-05-03,Porosity,1,95.0,610.0,0,Open,
+QC-261014,Colby Precision,Machined parts,7703314-30,2026-04-28,Burr,1,140.0,17.0,0,Open,
+QC-261015,Dalton Fasteners,Fasteners,7722757-30,2026-04-26,Wrong grade,1,0.6,0.0,0,Closed,2026-07-08
+QC-261017,Shelby Seals & Gaskets,Seals,7718105-20,2026-04-26,Wrong material certificate,1,8.0,603.0,0,Closed,2026-05-20
+QC-261021,Prescott Steel Service,Steel bar and plate,7711471-30,2026-05-03,Certificate missing,1,210.0,301.0,0,Closed,2026-07-25
+QC-261025,Dalton Fasteners,Fasteners,7723946-10,2026-04-29,Wrong grade,1,0.6,0.0,0,Closed,2026-07-21
+QC-261026,Prescott Steel Service,Steel bar and plate,7710588-30,2026-05-04,Certificate missing,1,210.0,32.0,0,Closed,2026-07-23
+QC-261030,Ramsey Tool & Die,Machined parts,7705148-30,2026-05-01,Wrong thread,1,140.0,646.0,0,Closed,2026-07-22
+QC-261034,Colby Precision,Machined parts,7704038-20,2026-05-01,Burr,1,140.0,36.0,0,Closed,2026-07-26
+QC-261037,Kendall Precision,Machined parts,7707004-10,2026-05-02,Surface finish,1,140.0,296.0,0,Closed,2026-07-15
+QC-261039,Whitman Coatings,Painting and coating,7725091-10,2026-04-30,Color mismatch,1,60.0,267.0,0,Closed,2026-06-19
+QC-261042,Dalton Fasteners,Fasteners,7723066-10,2026-05-06,Wrong grade,1,0.6,0.0,0,Open,
+QC-261044,Ingram Machining,Machined parts,7700644-30,2026-05-06,Surface finish,1,140.0,28.0,0,Closed,2026-06-30
+QC-261048,Granite Foundry,Castings,7707282-10,2026-05-06,Dimension out of tolerance,2,190.0,305.0,0,Closed,2026-07-16
+QC-261050,Ramsey Tool & Die,Machined parts,7706294-30,2026-05-12,Surface finish,1,140.0,46.0,0,Closed,2026-06-17
+QC-261053,Colby Precision,Machined parts,7703565-30,2026-05-08,Dimension out of tolerance,1,140.0,36.0,0,Open,
+QC-261054,Whitman Coatings,Painting and coating,7725032-20,2026-05-03,Adhesion failure,3,180.0,280.0,0,Closed,2026-05-31
+QC-261058,Shelby Seals & Gaskets,Seals,7717445-10,2026-05-08,Wrong material certificate,1,8.0,252.0,0,Closed,2026-07-04
+QC-261062,Prescott Steel Service,Steel bar and plate,7710196-10,2026-05-08,Certificate missing,1,210.0,73.0,0,Closed,2026-08-02
+QC-261064,Granite Foundry,Castings,7707740-20,2026-05-17,Porosity,2,190.0,289.0,0,Closed,2026-08-11
+QC-261065,Ingram Machining,Machined parts,7700552-10,2026-05-03,Wrong thread,1,140.0,298.0,0,Closed,2026-05-21
+QC-261067,Ingram Machining,Machined parts,7702065-20,2026-05-05,Surface finish,1,140.0,41.0,0,Open,
+QC-261068,Belhaven Castings,Castings,7709638-10,2026-05-03,Porosity,1,95.0,267.0,8,Closed,2026-05-23
+QC-261070,Belhaven Castings,Castings,7709298-10,2026-05-03,Dimension out of tolerance,2,190.0,21.0,8,Closed,2026-07-03
+QC-261074,Dalton Fasteners,Fasteners,7723285-20,2026-05-03,Wrong grade,1,0.6,0.0,0,Closed,2026-07-09
+QC-261078,Colby Precision,Machined parts,7703308-30,2026-05-04,Wrong thread,1,140.0,271.0,0,Closed,2026-07-05
+QC-261082,Prescott Steel Service,Steel bar and plate,7712338-10,2026-05-08,Certificate missing,1,210.0,32.0,0,Closed,2026-05-21
+QC-261083,Granite Foundry,Castings,7708300-30,2026-05-22,Porosity,7,665.0,70.0,0,Closed,2026-06-05
+QC-261084,Granite Foundry,Castings,7707718-30,2026-05-09,Porosity,2,190.0,624.0,0,Closed,2026-06-03
+QC-261085,Shelby Seals & Gaskets,Seals,7718086-30,2026-05-11,Dimension out of tolerance,1,8.0,1.0,0,Closed,2026-06-26
+QC-261089,Ingram Machining,Machined parts,7700820-20,2026-05-10,Dimension out of tolerance,1,140.0,54.0,0,Closed,2026-08-08
+QC-261092,Ramsey Tool & Die,Machined parts,7705200-20,2026-05-13,Burr,1,140.0,644.0,0,Closed,2026-06-25
+QC-261094,Granite Foundry,Castings,7708160-20,2026-05-13,Porosity,2,190.0,636.0,0,Closed,2026-07-23
+QC-261095,Granite Foundry,Castings,7708232-20,2026-05-13,Porosity,1,95.0,634.0,0,Closed,2026-07-13
+QC-261098,Whitman Coatings,Painting and coating,7725414-30,2026-05-12,Adhesion failure,1,60.0,264.0,0,Closed,2026-05-18
+QC-261101,Dalton Fasteners,Fasteners,7721622-20,2026-05-12,Wrong grade,1,0.6,0.0,0,Closed,2026-07-17
+QC-261102,Ramsey Tool & Die,Machined parts,7706435-30,2026-05-10,Burr,1,140.0,633.0,0,Closed,2026-06-08
+QC-261105,Colby Precision,Machined parts,7704552-20,2026-05-11,Dimension out of tolerance,1,140.0,285.0,0,Closed,2026-06-01
+QC-261107,Dalton Fasteners,Fasteners,7722688-30,2026-05-12,Wrong grade,1,0.6,0.0,0,Closed,2026-06-29
+QC-261108,Ingram Machining,Machined parts,7701129-20,2026-05-07,Dimension out of tolerance,1,140.0,45.0,0,Closed,2026-07-02
+QC-261110,Belhaven Castings,Castings,7709737-10,2026-05-13,Porosity,2,190.0,627.0,8,Closed,2026-06-25
+QC-261111,Dalton Fasteners,Fasteners,7723561-30,2026-05-13,Wrong grade,1,0.6,0.0,0,Closed,2026-05-27
+QC-261114,Granite Foundry,Castings,7707388-10,2026-05-21,Porosity,1,95.0,285.0,0,Closed,2026-06-14
+QC-261118,Granite Foundry,Castings,7707129-20,2026-05-15,Porosity,3,285.0,695.0,0,Closed,2026-05-25
+QC-261119,Belhaven Castings,Castings,7709718-30,2026-05-15,Sand inclusion,1,95.0,262.0,0,Closed,2026-06-12
+QC-261120,Granite Foundry,Castings,7708313-30,2026-05-09,Porosity,3,285.0,78.0,0,Closed,2026-05-16
+QC-261123,Granite Foundry,Castings,7708215-20,2026-05-19,Porosity,2,190.0,622.0,4,Closed,2026-05-24
+QC-261125,Granite Foundry,Castings,7708388-20,2026-05-19,Porosity,3,285.0,102.0,0,Open,
+QC-261127,Dalton Fasteners,Fasteners,7723708-30,2026-05-16,Wrong grade,1,0.6,250.0,0,Closed,2026-06-28
+QC-261130,Ingram Machining,Machined parts,7700631-10,2026-05-15,Burr,2,280.0,329.0,0,Open,
+QC-261134,Norris Electric Motors,Motors,7715873-10,2026-05-22,Winding failure,1,420.0,319.0,0,Closed,2026-06-05
+QC-261135,Granite Foundry,Castings,7707191-10,2026-05-22,Porosity,2,190.0,621.0,4,Closed,2026-07-13
+QC-261136,Ramsey Tool & Die,Machined parts,7705387-30,2026-05-15,Wrong thread,1,140.0,303.0,0,Closed,2026-07-15
+QC-261137,Granite Foundry,Castings,7707672-20,2026-05-18,Dimension out of tolerance,1,95.0,33.0,0,Closed,2026-05-25
+QC-261139,Ramsey Tool & Die,Machined parts,7704808-30,2026-05-19,Surface finish,1,140.0,268.0,0,Closed,2026-06-05
+QC-261140,Whitman Coatings,Painting and coating,7725483-20,2026-05-18,Color mismatch,3,180.0,636.0,0,Closed,2026-06-15
+QC-261143,Granite Foundry,Castings,7708429-30,2026-05-22,Sand inclusion,3,285.0,83.0,4,Closed,2026-07-09
+QC-261145,Colby Precision,Machined parts,7703770-10,2026-05-22,Wrong thread,1,140.0,285.0,0,Closed,2026-05-31
+QC-261149,Whitman Coatings,Painting and coating,7725548-30,2026-06-02,Adhesion failure,2,120.0,265.0,0,Closed,2026-07-27
+QC-261150,Whitman Coatings,Painting and coating,7725304-10,2026-05-20,Color mismatch,1,60.0,266.0,0,Closed,2026-08-14
+QC-261151,Whitman Coatings,Painting and coating,7725172-20,2026-05-20,Adhesion failure,1,60.0,616.0,0,Closed,2026-08-13
+QC-261152,Shelby Seals & Gaskets,Seals,7718391-10,2026-05-20,Wrong material certificate,1,8.0,2.0,0,Closed,2026-07-21
+QC-261154,Norris Electric Motors,Motors,7715707-30,2026-05-24,Winding failure,1,420.0,75.0,0,Closed,2026-07-19
+QC-261156,Prescott Steel Service,Steel bar and plate,7710169-30,2026-05-21,Certificate missing,1,210.0,62.0,0,Closed,2026-08-12
+QC-261160,Granite Foundry,Castings,7707486-10,2026-05-27,Porosity,1,95.0,29.0,0,Closed,2026-06-05
+QC-261163,Ingram Machining,Machined parts,7701407-30,2026-05-22,Dimension out of tolerance,1,140.0,646.0,0,Closed,2026-07-01
+QC-261167,Norris Electric Motors,Motors,7714970-10,2026-05-26,Winding failure,1,420.0,393.0,1,Closed,2026-06-22
+QC-261170,Carver Controls,Electrical controls,7716583-30,2026-05-19,Firmware version,1,180.0,650.0,0,Closed,2026-06-10
+QC-261173,Ramsey Tool & Die,Machined parts,7706544-10,2026-05-30,Burr,1,140.0,282.0,0,Closed,2026-06-09
+QC-261174,Belhaven Castings,Castings,7709369-20,2026-05-24,Dimension out of tolerance,1,95.0,16.0,0,Closed,2026-07-02
+QC-261175,Ingram Machining,Machined parts,7702273-30,2026-05-26,Wrong thread,1,140.0,21.0,0,Closed,2026-08-10
+QC-261178,Ramsey Tool & Die,Machined parts,7705335-30,2026-05-25,Burr,1,140.0,633.0,0,Closed,2026-07-18
+QC-261181,Whitman Coatings,Painting and coating,7725311-30,2026-05-26,Adhesion failure,1,60.0,14.0,0,Closed,2026-07-01
+QC-261182,Ramsey Tool & Die,Machined parts,7705261-30,2026-05-26,Burr,1,140.0,625.0,0,Open,
+QC-261184,Granite Foundry,Castings,7708272-30,2026-06-01,Sand inclusion,1,95.0,273.0,0,Open,
+QC-261185,Belhaven Castings,Castings,7709738-30,2026-05-27,Dimension out of tolerance,2,190.0,651.0,0,Open,
+QC-261188,Granite Foundry,Castings,7707116-10,2026-05-30,Porosity,6,570.0,203.0,0,Closed,2026-07-01
+QC-261190,Granite Foundry,Castings,7707267-30,2026-05-24,Porosity,6,570.0,154.0,0,Closed,2026-06-02
+QC-261192,Ramsey Tool & Die,Machined parts,7706116-20,2026-05-23,Surface finish,1,140.0,50.0,0,Closed,2026-05-30
+QC-261196,Granite Foundry,Castings,7707790-30,2026-05-30,Porosity,2,190.0,45.0,0,Closed,2026-07-20
+QC-261198,Granite Foundry,Castings,7708073-10,2026-06-01,Porosity,1,95.0,29.0,0,Open,
+QC-261202,Ramsey Tool & Die,Machined parts,7706181-20,2026-05-30,Wrong thread,3,420.0,104.0,0,Closed,2026-06-30
+QC-261205,Dalton Fasteners,Fasteners,7721721-10,2026-06-02,Wrong grade,1,0.6,0.0,0,Closed,2026-08-30
+QC-261206,Norris Electric Motors,Motors,7715304-20,2026-05-31,Winding failure,2,840.0,915.0,1,Closed,2026-08-17
+QC-261208,Shelby Seals & Gaskets,Seals,7717698-20,2026-06-03,Wrong material certificate,1,8.0,1.0,0,Open,
+QC-261209,Ingram Machining,Machined parts,7700015-20,2026-05-29,Surface finish,1,140.0,32.0,0,Open,
+QC-261210,Granite Foundry,Castings,7707332-10,2026-05-31,Sand inclusion,5,475.0,335.0,0,Closed,2026-08-16
+QC-261212,Ingram Machining,Machined parts,7700595-30,2026-05-27,Dimension out of tolerance,1,140.0,282.0,0,Closed,2026-07-18
+QC-261216,Ramsey Tool & Die,Machined parts,7705939-20,2026-06-03,Surface finish,1,140.0,21.0,0,Closed,2026-06-14
+QC-261218,Ramsey Tool & Die,Machined parts,7706526-20,2026-06-01,Wrong thread,1,140.0,51.0,0,Open,
+QC-261219,Prescott Steel Service,Steel bar and plate,7712478-30,2026-05-31,Certificate missing,1,210.0,307.0,0,Closed,2026-06-20
+QC-261222,Ingram Machining,Machined parts,7702129-10,2026-06-03,Dimension out of tolerance,2,280.0,675.0,0,Closed,2026-07-17
+QC-261224,Ramsey Tool & Die,Machined parts,7705431-20,2026-06-04,Burr,1,140.0,616.0,0,Closed,2026-08-24
+QC-261228,Ramsey Tool & Die,Machined parts,7706194-30,2026-06-02,Dimension out of tolerance,2,280.0,99.0,0,Closed,2026-08-29
+QC-261231,Colby Precision,Machined parts,7704334-30,2026-06-02,Surface finish,1,140.0,274.0,0,Closed,2026-08-10
+QC-261235,Ramsey Tool & Die,Machined parts,7705559-10,2026-06-15,Wrong thread,1,140.0,22.0,0,Open,
+QC-261236,Ramsey Tool & Die,Machined parts,7706660-20,2026-06-01,Wrong thread,1,140.0,651.0,0,Closed,2026-07-14
+QC-261237,Colby Precision,Machined parts,7702708-30,2026-06-01,Burr,1,140.0,34.0,0,Open,
+QC-261238,Ramsey Tool & Die,Machined parts,7705992-20,2026-06-03,Dimension out of tolerance,1,140.0,20.0,0,Closed,2026-08-15
+QC-261240,Ramsey Tool & Die,Machined parts,7705293-30,2026-06-06,Burr,1,140.0,621.0,0,Closed,2026-08-31
+QC-261241,Dalton Fasteners,Fasteners,7721868-10,2026-06-05,Wrong grade,1,0.6,0.0,0,Closed,2026-06-28
+QC-261244,Ingram Machining,Machined parts,7702033-20,2026-06-08,Dimension out of tolerance,1,140.0,27.0,0,Closed,2026-08-11
+QC-261248,Norris Electric Motors,Motors,7714413-20,2026-06-07,Winding failure,1,420.0,44.0,0,Closed,2026-08-26
+QC-261252,Granite Foundry,Castings,7707362-30,2026-06-23,Porosity,6,570.0,202.0,4,Closed,2026-07-03
+QC-261254,Carver Controls,Electrical controls,7716372-30,2026-06-12,Solder defect,1,180.0,641.0,0,Closed,2026-08-28
+QC-261258,Granite Foundry,Castings,7707506-20,2026-06-10,Sand inclusion,4,380.0,389.0,0,Closed,2026-07-18
+QC-261260,Belhaven Castings,Castings,7709413-20,2026-06-13,Dimension out of tolerance,1,95.0,22.0,4,Closed,2026-08-26
+QC-261261,Whitman Coatings,Painting and coating,7725681-10,2026-06-10,Adhesion failure,1,60.0,22.0,0,Open,
+QC-261263,Ramsey Tool & Die,Machined parts,7706153-20,2026-06-12,Wrong thread,2,280.0,684.0,0,Closed,2026-08-08
+QC-261264,Granite Foundry,Castings,7708185-20,2026-06-14,Porosity,6,570.0,317.0,0,Open,
+QC-261265,Belhaven Castings,Castings,7709509-10,2026-06-08,Dimension out of tolerance,2,190.0,68.0,0,Open,
+QC-261266,Dalton Fasteners,Fasteners,7722899-30,2026-06-12,Wrong grade,1,0.6,0.0,0,Open,
+QC-261268,Norris Electric Motors,Motors,7714744-20,2026-06-13,Noise / vibration,1,420.0,139.0,0,Closed,2026-09-07
+QC-261272,Ingram Machining,Machined parts,7701372-20,2026-06-14,Burr,2,280.0,31.0,0,Open,
+QC-261276,Belhaven Castings,Castings,7709134-10,2026-06-10,Sand inclusion,2,190.0,625.0,0,Closed,2026-06-28
+QC-261277,Belhaven Castings,Castings,7709258-10,2026-06-13,Dimension out of tolerance,2,190.0,636.0,0,Open,
+QC-261279,Granite Foundry,Castings,7707564-10,2026-06-29,Porosity,2,190.0,26.0,0,Open,
+QC-261283,Granite Foundry,Castings,7707364-20,2026-06-17,Porosity,4,380.0,341.0,4,Closed,2026-08-01
+QC-261286,Granite Foundry,Castings,7707393-20,2026-06-16,Porosity,1,95.0,264.0,2,Closed,2026-06-30
+QC-261288,Prescott Steel Service,Steel bar and plate,7712578-10,2026-06-15,Certificate missing,1,210.0,83.0,0,Open,
+QC-261292,Ingram Machining,Machined parts,7701710-30,2026-06-17,Wrong thread,1,140.0,52.0,0,Open,
+QC-261294,Norris Electric Motors,Motors,7715449-20,2026-06-18,Noise / vibration,1,420.0,159.0,0,Closed,2026-09-15
+QC-261296,Liberty Metals,Steel bar and plate,7712882-10,2026-06-21,Certificate missing,1,210.0,637.0,0,Closed,2026-07-27
+QC-261297,Belhaven Castings,Castings,7709654-10,2026-06-16,Sand inclusion,1,95.0,271.0,1,Closed,2026-08-22
+QC-261300,Granite Foundry,Castings,7708523-30,2026-06-17,Porosity,5,475.0,174.0,0,Closed,2026-09-08
+QC-261301,Ramsey Tool & Die,Machined parts,7705422-20,2026-06-15,Wrong thread,1,140.0,26.0,0,Closed,2026-07-25
+QC-261305,Ramsey Tool & Die,Machined parts,7705712-30,2026-06-17,Burr,1,140.0,46.0,0,Closed,2026-08-27
+QC-261307,Prescott Steel Service,Steel bar and plate,7710410-10,2026-06-23,Certificate missing,2,420.0,307.0,0,Closed,2026-07-04
+QC-261310,Granite Foundry,Castings,7707795-20,2026-06-28,Porosity,4,380.0,691.0,0,Closed,2026-08-04
+QC-261311,Granite Foundry,Castings,7707091-30,2026-06-19,Porosity,4,380.0,145.0,2,Closed,2026-08-14
+QC-261313,Granite Foundry,Castings,7707692-10,2026-06-16,Porosity,3,285.0,287.0,0,Closed,2026-07-02
+QC-261316,Norris Electric Motors,Motors,7714283-20,2026-06-17,Noise / vibration,1,420.0,382.0,0,Closed,2026-08-11
+QC-261318,Shelby Seals & Gaskets,Seals,7717990-30,2026-06-16,Wrong material certificate,1,8.0,2.0,0,Closed,2026-08-29
+QC-261319,Carver Controls,Electrical controls,7715996-10,2026-06-24,Solder defect,1,180.0,316.0,0,Closed,2026-07-15
+QC-261320,Belhaven Castings,Castings,7709224-20,2026-06-26,Porosity,2,190.0,636.0,0,Closed,2026-07-04
+QC-261324,Ingram Machining,Machined parts,7701628-20,2026-06-21,Surface finish,1,140.0,272.0,0,Closed,2026-09-17
+QC-261326,Granite Foundry,Castings,7707080-10,2026-06-22,Porosity,1,95.0,35.0,0,Closed,2026-08-13
+QC-261330,Ramsey Tool & Die,Machined parts,7706031-10,2026-06-24,Surface finish,1,140.0,288.0,0,Closed,2026-09-20
+QC-261333,Liberty Metals,Steel bar and plate,7712995-20,2026-06-21,Certificate missing,1,210.0,310.0,0,Closed,2026-07-13
+QC-261337,Belhaven Castings,Castings,7709282-20,2026-06-21,Porosity,1,95.0,632.0,0,Closed,2026-08-18
+QC-261339,Granite Foundry,Castings,7707476-30,2026-06-26,Porosity,1,95.0,29.0,0,Closed,2026-08-29
+QC-261342,Ingram Machining,Machined parts,7700463-20,2026-06-19,Burr,2,280.0,106.0,0,Open,
+QC-261344,Granite Foundry,Castings,7707240-20,2026-07-01,Porosity,2,190.0,65.0,0,Open,
+QC-261347,Belhaven Castings,Castings,7708699-20,2026-06-25,Porosity,1,95.0,266.0,0,Closed,2026-07-13
+QC-261350,Belhaven Castings,Castings,7708818-30,2026-06-26,Porosity,1,95.0,35.0,1,Closed,2026-07-12
+QC-261352,Norris Electric Motors,Motors,7714574-10,2026-06-29,Winding failure,1,420.0,124.0,0,Closed,2026-07-26
+QC-261355,Prescott Steel Service,Steel bar and plate,7711605-20,2026-06-23,Certificate missing,1,210.0,60.0,0,Closed,2026-07-20
+QC-261359,Belhaven Castings,Castings,7708953-20,2026-07-02,Dimension out of tolerance,4,380.0,713.0,0,Closed,2026-08-16
+QC-261360,Belhaven Castings,Castings,7709538-10,2026-06-26,Sand inclusion,2,190.0,314.0,0,Closed,2026-09-09
+QC-261361,Shelby Seals & Gaskets,Seals,7718308-30,2026-06-29,Dimension out of tolerance,1,8.0,2.0,0,Open,
+QC-261364,Granite Foundry,Castings,7707533-30,2026-06-27,Sand inclusion,2,190.0,61.0,0,Closed,2026-07-08
+QC-261367,Whitman Coatings,Painting and coating,7725538-30,2026-07-10,Adhesion failure,1,60.0,16.0,0,Closed,2026-09-28
+QC-261370,Shelby Seals & Gaskets,Seals,7717998-10,2026-07-01,Dimension out of tolerance,1,8.0,252.0,0,Closed,2026-07-09
+QC-261372,Norris Electric Motors,Motors,7714626-20,2026-07-02,Winding failure,1,420.0,83.0,0,Closed,2026-09-07
+QC-261373,Belhaven Castings,Castings,7708686-30,2026-07-03,Sand inclusion,1,95.0,22.0,4,Closed,2026-09-21
+QC-261374,Granite Foundry,Castings,7708237-30,2026-06-30,Porosity,2,190.0,52.0,8,Open,
+QC-261377,Colby Precision,Machined parts,7704193-10,2026-07-02,Dimension out of tolerance,1,140.0,38.0,0,Closed,2026-09-10
+QC-261380,Granite Foundry,Castings,7707097-30,2026-07-08,Porosity,4,380.0,296.0,0,Closed,2026-09-24
+QC-261384,Shelby Seals & Gaskets,Seals,7719371-30,2026-07-02,Wrong material certificate,1,8.0,253.0,0,Closed,2026-09-17
+QC-261387,Granite Foundry,Castings,7708311-30,2026-07-02,Dimension out of tolerance,7,665.0,461.0,0,Open,
+QC-261388,Ramsey Tool & Die,Machined parts,7705279-20,2026-07-01,Burr,1,140.0,650.0,0,Open,
+QC-261392,Granite Foundry,Castings,7707799-30,2026-07-01,Porosity,4,380.0,49.0,2,Closed,2026-09-28
+QC-261394,Carver Controls,Electrical controls,7716555-10,2026-07-04,Solder defect,1,180.0,630.0,0,Closed,2026-09-05
+QC-261395,Ramsey Tool & Die,Machined parts,7705512-20,2026-07-03,Wrong thread,1,140.0,303.0,0,Closed,2026-07-10
+QC-261397,Granite Foundry,Castings,7708421-20,2026-07-02,Porosity,1,95.0,38.0,2,Closed,2026-08-07
+QC-261398,Colby Precision,Machined parts,7704496-10,2026-07-04,Wrong thread,1,140.0,266.0,0,Closed,2026-07-31
+QC-261401,Shelby Seals & Gaskets,Seals,7719066-20,2026-07-05,Dimension out of tolerance,1,8.0,601.0,0,Open,
+QC-261404,Norris Electric Motors,Motors,7715793-10,2026-07-06,Noise / vibration,1,420.0,137.0,0,Closed,2026-09-20
+QC-261408,Carver Controls,Electrical controls,7716216-30,2026-07-08,Firmware version,1,180.0,44.0,0,Open,
+QC-261409,Shelby Seals & Gaskets,Seals,7718012-30,2026-07-07,Wrong material certificate,1,8.0,3.0,0,Closed,2026-09-09
+QC-261412,Prescott Steel Service,Steel bar and plate,7710446-10,2026-07-09,Certificate missing,1,210.0,68.0,0,Closed,2026-09-20
+QC-261413,Granite Foundry,Castings,7707698-20,2026-07-09,Porosity,1,95.0,18.0,0,Closed,2026-08-02
+QC-261414,Colby Precision,Machined parts,7704651-30,2026-07-05,Burr,1,140.0,25.0,0,Open,
+QC-261416,Upton Bearings,Bearings,7721366-30,2026-07-09,Corrosion,1,22.0,6.0,0,Closed,2026-09-06
+QC-261420,Ramsey Tool & Die,Machined parts,7706079-20,2026-07-04,Burr,1,140.0,303.0,0,Closed,2026-08-08
+QC-261424,Dalton Fasteners,Fasteners,7722562-20,2026-07-08,Wrong grade,2,1.2,0.0,0,Closed,2026-09-29
+QC-261428,Granite Foundry,Castings,7708456-30,2026-07-10,Porosity,2,190.0,649.0,1,Open,
+QC-261431,Granite Foundry,Castings,7708335-20,2026-07-12,Porosity,4,380.0,705.0,8,Open,
+QC-261434,Ramsey Tool & Die,Machined parts,7704906-30,2026-07-10,Dimension out of tolerance,1,140.0,285.0,0,Closed,2026-09-10
+QC-261436,Ingram Machining,Machined parts,7701858-20,2026-07-15,Dimension out of tolerance,1,140.0,35.0,0,Closed,2026-09-26
+QC-261438,Ingram Machining,Machined parts,7700749-10,2026-07-15,Dimension out of tolerance,1,140.0,18.0,0,Closed,2026-10-03
+QC-261442,Ingram Machining,Machined parts,7700921-20,2026-07-16,Wrong thread,2,280.0,634.0,0,Closed,2026-10-13
+QC-261443,Norris Electric Motors,Motors,7714649-30,2026-07-10,Noise / vibration,1,420.0,131.0,0,Closed,2026-08-25
+QC-261444,Belhaven Castings,Castings,7709707-20,2026-07-14,Sand inclusion,1,95.0,11.0,0,Closed,2026-08-08
+QC-261448,Norris Electric Motors,Motors,7715590-10,2026-07-10,Noise / vibration,1,420.0,139.0,1,Closed,2026-08-03
+QC-261449,Ramsey Tool & Die,Machined parts,7706001-20,2026-07-16,Burr,2,280.0,49.0,0,Open,
+QC-261453,Ramsey Tool & Die,Machined parts,7704962-20,2026-07-15,Surface finish,1,140.0,51.0,0,Closed,2026-10-13
+QC-261457,Belhaven Castings,Castings,7709278-20,2026-07-16,Porosity,2,190.0,622.0,0,Closed,2026-08-10
+QC-261461,Kendall Precision,Machined parts,7706878-10,2026-07-14,Burr,1,140.0,634.0,0,Open,
+QC-261463,Granite Foundry,Castings,7708471-20,2026-07-20,Porosity,1,95.0,627.0,4,Closed,2026-10-13
+QC-261465,Norris Electric Motors,Motors,7715275-30,2026-07-20,Winding failure,1,420.0,79.0,0,Closed,2026-08-23
+QC-261469,Granite Foundry,Castings,7707933-10,2026-07-18,Porosity,2,190.0,281.0,0,Closed,2026-10-05
+QC-261471,Ingram Machining,Machined parts,7701303-30,2026-07-20,Wrong thread,1,140.0,35.0,0,Open,
+QC-261475,Granite Foundry,Castings,7708367-20,2026-07-30,Porosity,2,190.0,43.0,0,Open,
+QC-261478,Shelby Seals & Gaskets,Seals,7717362-30,2026-07-18,Dimension out of tolerance,1,8.0,3.0,0,Closed,2026-08-01
+QC-261479,Granite Foundry,Castings,7708179-20,2026-07-19,Porosity,2,190.0,24.0,0,Closed,2026-08-17
+QC-261480,Granite Foundry,Castings,7708295-20,2026-07-20,Porosity,4,380.0,384.0,4,Open,
+QC-261484,Granite Foundry,Castings,7708093-30,2026-07-20,Porosity,1,95.0,287.0,0,Closed,2026-09-04
+QC-261487,Colby Precision,Machined parts,7704185-30,2026-07-20,Burr,1,140.0,27.0,0,Closed,2026-10-01
+QC-261489,Colby Precision,Machined parts,7702905-30,2026-07-23,Dimension out of tolerance,1,140.0,22.0,0,Closed,2026-10-01
+QC-261493,Carver Controls,Electrical controls,7716686-30,2026-07-20,Solder defect,1,180.0,64.0,1,Closed,2026-08-05
+QC-261495,Granite Foundry,Castings,7707968-30,2026-07-19,Porosity,2,190.0,43.0,0,Closed,2026-09-04
+QC-261499,Granite Foundry,Castings,7707635-10,2026-07-29,Dimension out of tolerance,1,95.0,21.0,0,Closed,2026-10-25
+QC-261501,Belhaven Castings,Castings,7709614-10,2026-07-18,Dimension out of tolerance,1,95.0,274.0,8,Closed,2026-09-06
+QC-261502,Ramsey Tool & Die,Machined parts,7706388-20,2026-07-23,Burr,1,140.0,303.0,0,Closed,2026-07-31
+QC-261505,Colby Precision,Machined parts,7703356-10,2026-07-25,Dimension out of tolerance,1,140.0,268.0,0,Closed,2026-10-23
+QC-261507,Granite Foundry,Castings,7708539-30,2026-07-24,Porosity,4,380.0,315.0,0,Open,
+QC-261508,Liberty Metals,Steel bar and plate,7713475-10,2026-07-29,Certificate missing,1,210.0,672.0,0,Closed,2026-08-30
+QC-261510,Ingram Machining,Machined parts,7701135-20,2026-07-21,Surface finish,1,140.0,27.0,0,Open,
+QC-261513,Colby Precision,Machined parts,7704452-30,2026-07-24,Wrong thread,3,420.0,669.0,0,Closed,2026-08-10
+QC-261514,Granite Foundry,Castings,7708114-10,2026-08-13,Dimension out of tolerance,1,95.0,20.0,0,Closed,2026-08-21
+QC-261517,Ingram Machining,Machined parts,7700448-30,2026-07-22,Dimension out of tolerance,1,140.0,37.0,0,Open,
+QC-261520,Carver Controls,Electrical controls,7716882-30,2026-07-25,Firmware version,1,180.0,290.0,0,Closed,2026-10-21
+QC-261522,Ramsey Tool & Die,Machined parts,7706097-10,2026-07-27,Burr,1,140.0,28.0,0,Open,
+QC-261523,Ramsey Tool & Die,Machined parts,7706423-20,2026-07-31,Dimension out of tolerance,1,140.0,45.0,0,Closed,2026-08-16
+QC-261527,Whitman Coatings,Painting and coating,7725659-20,2026-07-31,Adhesion failure,1,60.0,609.0,0,Closed,2026-08-15
+QC-261529,Prescott Steel Service,Steel bar and plate,7712164-30,2026-07-29,Certificate missing,1,210.0,291.0,0,Closed,2026-09-06
+QC-261530,Shelby Seals & Gaskets,Seals,7719301-30,2026-07-31,Dimension out of tolerance,2,16.0,606.0,0,Open,
+QC-261531,Whitman Coatings,Painting and coating,7725617-30,2026-08-11,Adhesion failure,2,120.0,615.0,0,Closed,2026-08-25
+QC-261534,Granite Foundry,Castings,7708435-30,2026-07-24,Porosity,1,95.0,265.0,0,Closed,2026-09-25
+QC-261538,Carver Controls,Electrical controls,7716237-10,2026-07-27,Firmware version,1,180.0,61.0,4,Closed,2026-08-06
+QC-261542,Ramsey Tool & Die,Machined parts,7704831-30,2026-07-30,Burr,1,140.0,14.0,0,Closed,2026-09-07
+QC-261544,Ingram Machining,Machined parts,7702571-20,2026-07-31,Surface finish,1,140.0,305.0,0,Open,
+QC-261548,Granite Foundry,Castings,7707071-30,2026-08-15,Porosity,1,95.0,28.0,0,Open,
+QC-261550,Ingram Machining,Machined parts,7702408-20,2026-08-05,Burr,1,140.0,21.0,0,Open,
+QC-261554,Ingram Machining,Machined parts,7701752-10,2026-08-03,Surface finish,2,280.0,338.0,0,Open,
+QC-261558,Ramsey Tool & Die,Machined parts,7705096-10,2026-08-05,Surface finish,1,140.0,50.0,0,Closed,2026-08-23
+QC-261561,Upton Bearings,Bearings,7719835-10,2026-08-04,Corrosion,1,22.0,252.0,0,Closed,2026-10-29
+QC-261563,Granite Foundry,Castings,7707293-20,2026-08-03,Porosity,9,855.0,156.0,0,Open,
+QC-261565,Granite Foundry,Castings,7708326-10,2026-08-07,Porosity,1,95.0,17.0,4,Closed,2026-10-14
+QC-261566,Granite Foundry,Castings,7707103-20,2026-08-23,Porosity,1,95.0,612.0,0,Closed,2026-10-26
+QC-261570,Granite Foundry,Castings,7707943-10,2026-08-05,Porosity,2,190.0,26.0,0,Open,
+QC-261574,Granite Foundry,Castings,7707777-10,2026-08-18,Porosity,1,95.0,21.0,0,Closed,2026-11-03
+QC-261576,Ramsey Tool & Die,Machined parts,7705611-20,2026-08-09,Surface finish,1,140.0,27.0,0,Closed,2026-10-28
+QC-261580,Granite Foundry,Castings,7707871-20,2026-08-05,Porosity,1,95.0,624.0,1,Open,
+QC-261583,Granite Foundry,Castings,7708005-10,2026-08-06,Porosity,1,95.0,265.0,1,Closed,2026-09-25
+QC-261585,Ramsey Tool & Die,Machined parts,7705197-20,2026-08-04,Surface finish,1,140.0,52.0,0,Closed,2026-10-03
+QC-261589,Shelby Seals & Gaskets,Seals,7717331-20,2026-08-08,Dimension out of tolerance,1,8.0,603.0,0,Closed,2026-08-14
+QC-261591,Liberty Metals,Steel bar and plate,7713053-30,2026-08-09,Certificate missing,1,210.0,65.0,0,Closed,2026-10-15
+QC-261592,Shelby Seals & Gaskets,Seals,7717390-30,2026-08-08,Dimension out of tolerance,3,24.0,9.0,0,Closed,2026-10-02
+QC-261596,Belhaven Castings,Castings,7709630-10,2026-08-14,Dimension out of tolerance,1,95.0,618.0,0,Closed,2026-10-22
+QC-261597,Ingram Machining,Machined parts,7702608-10,2026-08-12,Wrong thread,1,140.0,634.0,0,Closed,2026-09-12
+QC-261598,Norris Electric Motors,Motors,7714694-30,2026-08-10,Noise / vibration,2,840.0,744.0,0,Closed,2026-10-18
+QC-261601,Granite Foundry,Castings,7707144-30,2026-08-22,Porosity,1,95.0,36.0,0,Open,
+QC-261605,Whitman Coatings,Painting and coating,7725074-10,2026-08-16,Adhesion failure,3,180.0,647.0,0,Open,
+QC-261607,Norris Electric Motors,Motors,7715203-30,2026-08-11,Noise / vibration,1,420.0,411.0,0,Closed,2026-08-31
+QC-261608,Carver Controls,Electrical controls,7716874-30,2026-08-14,Firmware version,1,180.0,306.0,0,Closed,2026-11-09
+QC-261609,Ramsey Tool & Die,Machined parts,7705226-30,2026-08-15,Surface finish,1,140.0,54.0,0,Closed,2026-11-02
+QC-261612,Granite Foundry,Castings,7707119-20,2026-08-14,Porosity,2,190.0,40.0,2,Closed,2026-10-25
+QC-261615,Granite Foundry,Castings,7708193-10,2026-08-19,Porosity,2,190.0,40.0,4,Closed,2026-11-02
+QC-261619,Colby Precision,Machined parts,7704075-30,2026-08-15,Surface finish,1,140.0,17.0,0,Closed,2026-09-08
+QC-261622,Whitman Coatings,Painting and coating,7725119-10,2026-08-14,Adhesion failure,1,60.0,18.0,0,Open,
+QC-261624,Whitman Coatings,Painting and coating,7724991-20,2026-08-23,Adhesion failure,1,60.0,9.0,0,Closed,2026-11-03
+QC-261628,Granite Foundry,Castings,7707555-30,2026-08-18,Porosity,4,380.0,703.0,0,Closed,2026-09-21
+QC-261630,Dalton Fasteners,Fasteners,7723530-10,2026-08-29,Wrong grade,1,0.6,600.0,0,Closed,2026-11-24
+QC-261634,Ramsey Tool & Die,Machined parts,7706275-20,2026-08-17,Burr,2,280.0,89.0,0,Closed,2026-09-09
+QC-261637,Ingram Machining,Machined parts,7701049-20,2026-08-18,Surface finish,2,280.0,357.0,0,Closed,2026-08-31
+QC-261641,Ingram Machining,Machined parts,7701519-20,2026-08-19,Dimension out of tolerance,2,280.0,288.0,0,Closed,2026-09-11
+QC-261643,Whitman Coatings,Painting and coating,7725211-30,2026-08-17,Adhesion failure,2,120.0,27.0,0,Closed,2026-09-24
+QC-261647,Ramsey Tool & Die,Machined parts,7706668-20,2026-08-31,Wrong thread,1,140.0,30.0,0,Closed,2026-10-22
+QC-261650,Shelby Seals & Gaskets,Seals,7718765-10,2026-08-22,Dimension out of tolerance,1,8.0,602.0,0,Closed,2026-11-20
+QC-261652,Whitman Coatings,Painting and coating,7725488-20,2026-08-21,Adhesion failure,1,60.0,257.0,0,Closed,2026-09-08
+QC-261653,Liberty Metals,Steel bar and plate,7713206-20,2026-08-23,Certificate missing,1,210.0,661.0,0,Closed,2026-11-14
+QC-261654,Granite Foundry,Castings,7707457-20,2026-08-25,Porosity,3,285.0,364.0,0,Closed,2026-10-05
+QC-261657,Norris Electric Motors,Motors,7715245-10,2026-08-27,Winding failure,1,420.0,69.0,0,Open,
+QC-261660,Granite Foundry,Castings,7708494-20,2026-09-10,Porosity,1,95.0,30.0,0,Closed,2026-10-15
+QC-261663,Whitman Coatings,Painting and coating,7725472-20,2026-08-26,Coating thickness,1,60.0,610.0,0,Closed,2026-11-12
+QC-261665,Ingram Machining,Machined parts,7701424-30,2026-08-28,Wrong thread,1,140.0,276.0,0,Closed,2026-11-16
+QC-261666,Ramsey Tool & Die,Machined parts,7706448-20,2026-08-26,Wrong thread,1,140.0,35.0,0,Closed,2026-09-13
+QC-261669,Whitman Coatings,Painting and coating,7725097-30,2026-08-25,Coating thickness,1,60.0,17.0,0,Closed,2026-10-17
+QC-261672,Prescott Steel Service,Steel bar and plate,7709903-20,2026-08-30,Certificate missing,1,210.0,277.0,0,Closed,2026-09-12
+QC-261676,Shelby Seals & Gaskets,Seals,7717923-10,2026-08-28,Wrong material certificate,1,8.0,2.0,0,Closed,2026-10-15
+QC-261680,Colby Precision,Machined parts,7703778-20,2026-08-25,Dimension out of tolerance,1,140.0,645.0,0,Closed,2026-11-18
+QC-261681,Ramsey Tool & Die,Machined parts,7705699-30,2026-08-31,Burr,2,280.0,712.0,0,Closed,2026-09-09
+QC-261684,Whitman Coatings,Painting and coating,7725624-30,2026-08-30,Adhesion failure,1,60.0,272.0,0,Closed,2026-11-20
+QC-261688,Shelby Seals & Gaskets,Seals,7718754-10,2026-08-25,Dimension out of tolerance,1,8.0,602.0,0,Closed,2026-10-04
+QC-261692,Colby Precision,Machined parts,7703547-30,2026-08-29,Wrong thread,1,140.0,24.0,0,Closed,2026-10-02
+QC-261695,Granite Foundry,Castings,7707318-30,2026-08-29,Porosity,1,95.0,272.0,0,Closed,2026-09-26
+QC-261698,Liberty Metals,Steel bar and plate,7712861-20,2026-09-05,Certificate missing,1,210.0,73.0,0,Closed,2026-10-15
+QC-261700,Prescott Steel Service,Steel bar and plate,7711301-20,2026-08-29,Certificate missing,1,210.0,80.0,0,Closed,2026-09-05
+QC-261703,Norris Electric Motors,Motors,7715327-30,2026-09-05,Winding failure,1,420.0,129.0,0,Closed,2026-10-26
+QC-261707,Ramsey Tool & Die,Machined parts,7706237-20,2026-09-04,Burr,1,140.0,295.0,0,Closed,2026-09-29
+QC-261710,Belhaven Castings,Castings,7709194-20,2026-09-01,Dimension out of tolerance,1,95.0,35.0,0,Open,
+QC-261712,Belhaven Castings,Castings,7708791-30,2026-09-02,Dimension out of tolerance,1,95.0,38.0,0,Closed,2026-09-16
+QC-261713,Norris Electric Motors,Motors,7715386-10,2026-09-01,Winding failure,1,420.0,83.0,0,Closed,2026-11-09
+QC-261716,Belhaven Castings,Castings,7709047-10,2026-09-03,Sand inclusion,3,285.0,36.0,8,Open,
+QC-261719,Belhaven Castings,Castings,7709465-20,2026-09-03,Dimension out of tolerance,1,95.0,18.0,2,Closed,2026-11-28
+QC-261723,Norris Electric Motors,Motors,7714754-20,2026-09-09,Noise / vibration,1,420.0,301.0,0,Closed,2026-10-09
+QC-261726,Belhaven Castings,Castings,7709080-30,2026-09-07,Dimension out of tolerance,1,95.0,279.0,0,Closed,2026-09-24
+QC-261727,Ingram Machining,Machined parts,7700440-20,2026-09-04,Surface finish,1,140.0,15.0,0,Closed,2026-11-12
+QC-261728,Granite Foundry,Castings,7707107-30,2026-09-06,Porosity,2,190.0,63.0,2,Open,
+QC-261731,Ingram Machining,Machined parts,7702263-20,2026-09-09,Surface finish,1,140.0,56.0,0,Closed,2026-12-08
+QC-261735,Whitman Coatings,Painting and coating,7724977-20,2026-09-08,Adhesion failure,1,60.0,259.0,0,Closed,2026-10-10
+QC-261738,Granite Foundry,Castings,7708398-10,2026-09-10,Porosity,1,95.0,22.0,0,Closed,2026-12-09
+QC-261742,Ramsey Tool & Die,Machined parts,7705211-30,2026-09-07,Dimension out of tolerance,2,280.0,44.0,0,Closed,2026-11-08
+QC-261743,Ramsey Tool & Die,Machined parts,7705162-30,2026-09-08,Dimension out of tolerance,3,420.0,324.0,0,Open,
+QC-261746,Liberty Metals,Steel bar and plate,7714092-20,2026-09-09,Certificate missing,1,210.0,679.0,0,Closed,2026-12-04
+QC-261748,Prescott Steel Service,Steel bar and plate,7710633-10,2026-09-07,Certificate missing,1,210.0,34.0,0,Closed,2026-11-28
+QC-261752,Belhaven Castings,Castings,7708701-20,2026-09-08,Porosity,3,285.0,61.0,0,Closed,2026-10-24
+QC-261756,Shelby Seals & Gaskets,Seals,7717657-10,2026-09-05,Wrong material certificate,1,8.0,601.0,0,Open,
+QC-261758,Liberty Metals,Steel bar and plate,7713073-30,2026-09-29,Certificate missing,1,210.0,648.0,0,Closed,2026-10-22
+QC-261761,Ramsey Tool & Die,Machined parts,7706486-30,2026-09-08,Dimension out of tolerance,1,140.0,33.0,0,Closed,2026-11-27
+QC-261762,Belhaven Castings,Castings,7709142-30,2026-09-09,Porosity,2,190.0,47.0,0,Closed,2026-10-27
+QC-261765,Belhaven Castings,Castings,7709641-20,2026-09-07,Dimension out of tolerance,2,190.0,30.0,1,Closed,2026-09-29
+QC-261769,Belhaven Castings,Castings,7709307-20,2026-09-10,Sand inclusion,1,95.0,11.0,2,Closed,2026-11-12
+QC-261773,Granite Foundry,Castings,7707858-20,2026-09-13,Sand inclusion,1,95.0,32.0,0,Closed,2026-10-02
+QC-261774,Ramsey Tool & Die,Machined parts,7706163-10,2026-09-11,Wrong thread,1,140.0,54.0,0,Closed,2026-11-29
+QC-261778,Norris Electric Motors,Motors,7714858-20,2026-09-09,Winding failure,2,840.0,293.0,0,Open,
+QC-261782,Granite Foundry,Castings,7707193-20,2026-09-19,Sand inclusion,1,95.0,624.0,0,Open,
+QC-261785,Ingram Machining,Machined parts,7702321-10,2026-09-15,Surface finish,1,140.0,49.0,0,Closed,2026-12-07
+QC-261786,Ramsey Tool & Die,Machined parts,7706166-10,2026-09-11,Surface finish,1,140.0,653.0,0,Closed,2026-11-18
+QC-261789,Ramsey Tool & Die,Machined parts,7705689-10,2026-09-13,Dimension out of tolerance,1,140.0,277.0,0,Closed,2026-11-13
+QC-261791,Upton Bearings,Bearings,7720647-30,2026-09-15,Corrosion,1,22.0,258.0,0,Open,
+QC-261793,Ingram Machining,Machined parts,7702474-30,2026-09-16,Dimension out of tolerance,2,280.0,90.0,0,Closed,2026-12-15
+QC-261796,Colby Precision,Machined parts,7702901-10,2026-09-13,Surface finish,1,140.0,39.0,0,Closed,2026-10-07
+QC-261800,Belhaven Castings,Castings,7709288-30,2026-09-12,Sand inclusion,3,285.0,66.0,1,Closed,2026-11-21
+QC-261803,Ramsey Tool & Die,Machined parts,7706358-20,2026-09-11,Dimension out of tolerance,1,140.0,271.0,0,Open,
+QC-261805,Ingram Machining,Machined parts,7702230-20,2026-09-14,Burr,2,280.0,110.0,0,Open,
+QC-261809,Prescott Steel Service,Steel bar and plate,7709894-10,2026-09-15,Certificate missing,1,210.0,81.0,0,Open,
+QC-261810,Belhaven Castings,Castings,7709583-10,2026-09-14,Porosity,1,95.0,277.0,8,Closed,2026-09-29
+QC-261814,Belhaven Castings,Castings,7709550-10,2026-09-18,Dimension out of tolerance,2,190.0,37.0,0,Closed,2026-11-30
+QC-261815,Whitman Coatings,Painting and coating,7725141-30,2026-09-17,Adhesion failure,1,60.0,621.0,0,Closed,2026-12-06
+QC-261817,Ingram Machining,Machined parts,7700412-30,2026-09-13,Surface finish,1,140.0,23.0,0,Open,
+QC-261820,Granite Foundry,Castings,7707833-10,2026-09-22,Sand inclusion,1,95.0,281.0,0,Closed,2026-10-17
+QC-261824,Shelby Seals & Gaskets,Seals,7718358-30,2026-09-21,Dimension out of tolerance,1,8.0,251.0,0,Open,
+QC-261826,Ramsey Tool & Die,Machined parts,7705947-30,2026-09-15,Dimension out of tolerance,1,140.0,45.0,0,Closed,2026-12-07
+QC-261827,Norris Electric Motors,Motors,7715937-20,2026-09-16,Winding failure,1,420.0,161.0,0,Open,
+QC-261831,Colby Precision,Machined parts,7704507-20,2026-09-17,Dimension out of tolerance,1,140.0,303.0,0,Open,
+QC-261834,Dalton Fasteners,Fasteners,7723218-20,2026-09-17,Wrong grade,1,0.6,250.0,0,Closed,2026-11-28
+QC-261838,Belhaven Castings,Castings,7708913-20,2026-09-20,Sand inclusion,1,95.0,276.0,1,Closed,2026-12-14
+QC-261842,Ingram Machining,Machined parts,7700249-10,2026-09-22,Surface finish,2,280.0,285.0,0,Closed,2026-12-07
+QC-261846,Belhaven Castings,Castings,7708611-20,2026-09-22,Porosity,1,95.0,616.0,0,Open,
+QC-261850,Ramsey Tool & Die,Machined parts,7704924-30,2026-09-20,Wrong thread,3,420.0,710.0,0,Closed,2026-11-26
+QC-261853,Upton Bearings,Bearings,7719635-30,2026-09-23,Corrosion,1,22.0,3.0,0,Open,
+QC-261856,Belhaven Castings,Castings,7709273-10,2026-09-29,Sand inclusion,1,95.0,13.0,0,Closed,2026-11-17
+QC-261858,Shelby Seals & Gaskets,Seals,7718084-30,2026-09-25,Dimension out of tolerance,1,8.0,2.0,0,Closed,2026-10-07
+QC-261861,Ingram Machining,Machined parts,7701607-10,2026-09-17,Burr,1,140.0,50.0,0,Open,
+QC-261863,Colby Precision,Machined parts,7703196-10,2026-09-23,Dimension out of tolerance,1,140.0,615.0,0,Closed,2026-11-09
+QC-261865,Whitman Coatings,Painting and coating,7725227-20,2026-09-26,Adhesion failure,1,60.0,266.0,0,Closed,2026-11-26
+QC-261867,Belhaven Castings,Castings,7708705-20,2026-09-25,Dimension out of tolerance,3,285.0,29.0,0,Closed,2026-10-15
+QC-261868,Granite Foundry,Castings,7707128-20,2026-09-25,Porosity,1,95.0,24.0,8,Closed,2026-10-06
+QC-261871,Ramsey Tool & Die,Machined parts,7705642-30,2026-09-27,Surface finish,1,140.0,301.0,0,Open,
+QC-261875,Whitman Coatings,Painting and coating,7725006-20,2026-09-24,Adhesion failure,3,180.0,296.0,0,Closed,2026-11-06
+QC-261878,Norris Electric Motors,Motors,7714715-10,2026-10-01,Winding failure,1,420.0,688.0,4,Open,
+QC-261881,Prescott Steel Service,Steel bar and plate,7710686-20,2026-09-29,Certificate missing,1,210.0,294.0,0,Closed,2026-12-22
+QC-261882,Belhaven Castings,Castings,7709054-10,2026-10-06,Dimension out of tolerance,1,95.0,11.0,4,Closed,2026-10-18
+QC-261884,Prescott Steel Service,Steel bar and plate,7712719-30,2026-09-30,Certificate missing,1,210.0,302.0,0,Closed,2026-11-21
+QC-261888,Ramsey Tool & Die,Machined parts,7705668-20,2026-10-09,Surface finish,1,140.0,55.0,0,Closed,2026-11-06
+QC-261889,Ingram Machining,Machined parts,7700682-30,2026-10-03,Wrong thread,2,280.0,93.0,0,Closed,2026-11-18
+QC-261893,Colby Precision,Machined parts,7703874-10,2026-10-04,Burr,1,140.0,39.0,0,Closed,2026-12-31
+QC-261896,Upton Bearings,Bearings,7720374-10,2026-09-30,Corrosion,1,22.0,258.0,0,Closed,2026-12-26
+QC-261898,Granite Foundry,Castings,7707978-20,2026-09-29,Porosity,1,95.0,29.0,0,Closed,2026-12-10

@@ -1,0 +1,17 @@
+initiative_id,initiative,category,savings_type,unit,baseline_price,new_price,forecast_annual_volume,start_month,budget_line,note,claimed_annual_savings
+S-01,Store cleaning re-tender,Store services,Price reduction,store-month,2150.0,1935.0,1680,2026-03,Store opex,,361200.0
+S-02,Shopping bags spec change,Packaging,Price reduction,"1,000 bags",61.0,54.5,9200,2026-02,COGS,,59800.0
+S-03,LTL carrier consolidation,Freight,Price reduction,shipment,182.0,166.0,21000,2026-04,Freight,,336000.0
+S-04,Waste hauling renegotiation,Store services,Price reduction,store-month,410.0,372.0,1680,2026-05,Store opex,,63840.0
+S-05,Laptop refresh pricing,IT hardware,Price reduction,laptop,1240.0,1105.0,420,2026-06,Capex,,56700.0
+S-06,Uniform supplier switch,Uniforms,Price reduction,uniform,38.0,33.5,5200,2026-03,Store opex,,23400.0
+S-07,Security guard rates,Security services,Price reduction,hour,31.5,29.9,62000,2026-04,Store opex,,99200.0
+S-08,POS paper rolls,Store supplies,Price reduction,case,46.0,41.0,3100,2026-02,Store opex,,15500.0
+S-09,Fixture refresh tender,Store fixtures,Price reduction,store kit,18400.0,16900.0,35,2026-05,Capex,,52500.0
+S-10,Telecom contract renewal,Telecom,Price reduction,store-month,96.0,84.0,1680,2026-07,Store opex,,20160.0
+S-11,Software renewal - analytics,IT software,Cost avoidance,year,260000.0,248000.0,1,2026-08,IT opex,"Supplier asked +9% (283,400); negotiated -4.6% vs previous price",12000.0
+S-12,Northgate renewal (supplier asked +6%),Freight,Cost avoidance,year,15214000.0,14711000.0,1,2027-02,Freight,Baseline = supplier request; agreed +2.5% vs current,503000.0
+S-13,Marketing print consolidation,Marketing,Price reduction,campaign,42000.0,37800.0,24,2026-03,Marketing,,100800.0
+S-14,Duplicate payment recovery,AP recovery,Recovery,one-time,0.0,0.0,0,2026-09,Other income,"One-time, $38,600 recovered",38600.0
+S-15,Energy broker - electricity,Energy,Price reduction,MWh,118.0,109.0,21500,2026-06,Store opex,,193500.0
+S-16,Parcel rates renegotiation,Freight,Price reduction,parcel,11.2,10.05,310000,2026-03,Freight,,356500.0

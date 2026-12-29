@@ -1,0 +1,31 @@
+category_code,keywords
+DM-ING-01,flour; corn meal
+DM-ING-02,sugar; syrup
+DM-ING-03,oil; shortening
+DM-ING-04,"egg; milk; butter,; whey"
+DM-ING-05,almond; chocolate; cranberr; raisin; chips; sunflower
+DM-ING-06,flavor; salt; baking soda; cinnamon; lecithin; yeast
+DM-PKG-01,film
+DM-PKG-02,rsc; shipping case; corrugated
+DM-PKG-03,carton
+DM-PKG-04,label; sticker
+IND-LOG-01,truckload; tl freight; detention
+IND-LOG-02,ltl; parcel
+IND-LOG-03,storage; pallet in/out
+IND-MRO-01,bearing; conveyor; v-belt; gear motor; sensor; pneumatic; chain; seal kit
+IND-MRO-02,lubricant; caustic; sanitizer; degreaser
+IND-MRO-03,glove; hairnet; ear plug; safety glasses; beard net
+IND-FAC-01,sanitation; deep clean
+IND-FAC-02,pest
+IND-FAC-03,waste; recycling
+IND-ENE-01,electric
+IND-ENE-02,gas
+IND-IT-01,subscription; saas; software; licenses
+IND-IT-02,laptop; scanner; monitor; switch
+IND-IT-03,mobile; internet; telephony
+IND-PRO-01,consulting; advisory; project management; workshop
+IND-PRO-02,legal; trademark; counsel
+IND-PRO-03,temp
+IND-MKT-01,media; agency; creative; trade show
+IND-TRV-01,hotel; airfare; venue; car rental
+IND-OFF-01,office supplies; toner; breakroom; printing services

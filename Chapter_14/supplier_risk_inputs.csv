@@ -1,0 +1,22 @@
+supplier,country,category,annual_spend_musd,single_source,sites_producing_our_parts,financial_risk_1to5,natural_hazard_1to5,cyber_questionnaire_score_pct,otif_pct
+Ingram Machining,US,Machined parts,2.46,No,2,2,3,85,85.6
+Colby Precision,US,Machined parts,1.79,No,2,1,3,85,93.5
+Ramsey Tool & Die,US,Machined parts,2.21,No,1,4,2,85,82.4
+Kendall Precision,US,Machined parts,1.6,No,1,1,2,78,98.3
+Granite Foundry,US,Castings,1.6,Yes,1,4,2,70,65.3
+Belhaven Castings,US,Castings,1.1,No,1,2,2,62,87.1
+Prescott Steel Service,US,Steel bar and plate,3.4,No,1,1,2,55,95.4
+Liberty Metals,US,Steel bar and plate,1.2,No,2,1,2,62,91.1
+Norris Electric Motors,US,Motors,4.1,Yes,3,1,2,62,82.6
+Carver Controls,US,Electrical controls,1.8,Yes,1,2,2,90,95.4
+Shelby Seals & Gaskets,US,Seals,0.6,No,2,2,1,70,90.0
+Upton Bearings,US,Bearings,1.3,No,2,1,3,62,93.5
+Dalton Fasteners,US,Fasteners,0.5,No,3,2,1,55,97.4
+Whitman Coatings,US,Painting and coating,0.7,Yes,1,3,2,70,65.8
+Tri-Valle Mecanizados,MX,Machined parts,1.1,No,1,3,3,90,
+Hale Manufacturing,US,Machined parts,2.2,No,3,1,1,85,
+Fujin Precision Castings,CN,Castings,0.9,No,2,1,2,62,
+Rhein Hydraulik GmbH,DE,Hydraulic components,2.3,Yes,2,1,2,78,
+Pune Forge Works,IN,Forgings,0.8,No,2,2,2,55,
+Saigon Electric Coils,VN,Motor windings,0.6,Yes,1,3,4,90,
+Northern Polymer,CA,Seals,0.5,No,3,2,1,70,

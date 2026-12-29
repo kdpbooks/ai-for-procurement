@@ -1,0 +1,29 @@
+supplier,item_code,description,contract_price,valid_from,valid_to
+Meridian Medical Supply,MS-1001,"Exam gloves nitrile M, box 100",6.4,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1001,"Exam gloves nitrile M, box 100",6.14,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1002,"Exam gloves nitrile L, box 100",6.4,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1002,"Exam gloves nitrile L, box 100",6.14,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1010,IV start kit,2.15,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1010,IV start kit,2.06,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1011,"IV catheter 20G, box 50",41.0,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1011,"IV catheter 20G, box 50",39.36,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1020,"Syringe 10 mL, box 100",14.2,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1020,"Syringe 10 mL, box 100",13.63,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1021,"Syringe 3 mL, box 100",11.8,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1021,"Syringe 3 mL, box 100",11.33,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1030,"Gauze sponge 4x4, case",38.5,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1030,"Gauze sponge 4x4, case",36.96,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1031,"Adhesive bandage, box 100",4.9,2025-10-01,2026-03-31
+Meridian Medical Supply,MS-1031,"Adhesive bandage, box 100",4.7,2026-04-01,2026-09-30
+Meridian Medical Supply,MS-1040,"Isolation gown, case 50",62.0,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1041,"Surgical mask, box 50",7.2,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1050,"Underpad 23x36, case",44.0,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1051,"Patient wipes, case",29.5,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1060,"Suction canister 1200 mL, case",71.0,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1061,"Oxygen tubing, case 50",48.0,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1070,Foley catheter tray,9.8,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1071,"Specimen container, case",33.0,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1080,Sharps container 5 qt,5.6,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1081,"Alcohol prep pad, box 200",3.1,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1090,"Blood pressure cuff, adult",12.4,2025-10-01,2026-09-30
+Meridian Medical Supply,MS-1091,"Thermometer probe cover, box",8.9,2025-10-01,2026-09-30

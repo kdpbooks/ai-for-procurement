@@ -1,0 +1,76 @@
+supplier,document,expiry_date,on_file
+Ingram Machining,W-9 on file,,Yes
+Ingram Machining,ISO 9001,2026-12-19,Yes
+Ingram Machining,Certificate of insurance - auto,2027-06-23,No
+Ingram Machining,IATF 16949,2026-11-19,Yes
+Colby Precision,Certificate of insurance - auto,2027-07-05,Yes
+Colby Precision,Certificate of insurance - general liability,2028-02-02,Yes
+Colby Precision,W-9 on file,,No
+Ramsey Tool & Die,ISO 9001,2026-10-05,Yes
+Ramsey Tool & Die,Certificate of insurance - general liability,2028-04-02,Yes
+Ramsey Tool & Die,Certificate of insurance - auto,2026-12-31,Yes
+Ramsey Tool & Die,ISO 14001,2028-04-11,No
+Kendall Precision,Certificate of insurance - auto,2028-04-17,Yes
+Kendall Precision,Certificate of insurance - general liability,2026-11-07,Yes
+Kendall Precision,ISO 9001,2027-12-18,No
+Granite Foundry,ISO 9001,2028-04-21,No
+Granite Foundry,Certificate of insurance - auto,2027-03-07,Yes
+Granite Foundry,W-9 on file,,Yes
+Granite Foundry,ISO 14001,2026-12-17,Yes
+Belhaven Castings,ISO 9001,2027-02-23,Yes
+Belhaven Castings,W-9 on file,,Yes
+Belhaven Castings,Certificate of insurance - auto,2027-07-12,Yes
+Prescott Steel Service,ISO 9001,2027-12-30,Yes
+Prescott Steel Service,W-9 on file,,Yes
+Prescott Steel Service,Certificate of insurance - auto,2027-07-11,Yes
+Prescott Steel Service,ISO 14001,2027-03-06,Yes
+Liberty Metals,Certificate of insurance - general liability,2027-04-19,No
+Liberty Metals,W-9 on file,,Yes
+Liberty Metals,ISO 9001,2027-03-19,No
+Liberty Metals,IATF 16949,2027-03-11,Yes
+Norris Electric Motors,W-9 on file,,Yes
+Norris Electric Motors,Certificate of insurance - auto,2027-03-26,Yes
+Norris Electric Motors,Certificate of insurance - general liability,2027-04-24,Yes
+Carver Controls,Certificate of insurance - general liability,2027-04-03,Yes
+Carver Controls,W-9 on file,,No
+Carver Controls,ISO 9001,2028-02-06,Yes
+Shelby Seals & Gaskets,Certificate of insurance - auto,2028-04-26,Yes
+Shelby Seals & Gaskets,W-9 on file,,Yes
+Shelby Seals & Gaskets,ISO 9001,2027-10-08,Yes
+Shelby Seals & Gaskets,IATF 16949,2027-06-18,Yes
+Upton Bearings,W-9 on file,,Yes
+Upton Bearings,Certificate of insurance - general liability,2027-11-04,Yes
+Upton Bearings,Certificate of insurance - auto,2027-03-15,Yes
+Upton Bearings,IATF 16949,2027-04-02,Yes
+Dalton Fasteners,ISO 9001,2027-09-30,No
+Dalton Fasteners,Certificate of insurance - auto,2028-03-20,Yes
+Dalton Fasteners,W-9 on file,,No
+Dalton Fasteners,SOC 2 Type II report,2026-11-05,Yes
+Whitman Coatings,W-9 on file,,Yes
+Whitman Coatings,ISO 9001,2028-01-03,Yes
+Whitman Coatings,Certificate of insurance - auto,2027-04-29,Yes
+Tri-Valle Mecanizados,Certificate of insurance - general liability,2027-08-20,Yes
+Tri-Valle Mecanizados,W-9 on file,,Yes
+Tri-Valle Mecanizados,Certificate of insurance - auto,2027-07-14,Yes
+Hale Manufacturing,W-9 on file,,No
+Hale Manufacturing,ISO 9001,2026-09-27,Yes
+Hale Manufacturing,Certificate of insurance - auto,2028-04-05,No
+Hale Manufacturing,ISO 14001,2027-06-15,No
+Fujin Precision Castings,W-9 on file,,No
+Fujin Precision Castings,Certificate of insurance - general liability,2027-01-16,No
+Fujin Precision Castings,Certificate of insurance - auto,2027-03-19,Yes
+Rhein Hydraulik GmbH,Certificate of insurance - auto,2026-10-11,Yes
+Rhein Hydraulik GmbH,Certificate of insurance - general liability,2027-12-16,Yes
+Rhein Hydraulik GmbH,ISO 9001,2028-01-29,Yes
+Rhein Hydraulik GmbH,ISO 14001,2026-09-16,Yes
+Pune Forge Works,ISO 9001,2027-10-08,No
+Pune Forge Works,Certificate of insurance - general liability,2028-03-02,Yes
+Pune Forge Works,Certificate of insurance - auto,2028-03-09,Yes
+Saigon Electric Coils,W-9 on file,,No
+Saigon Electric Coils,Certificate of insurance - general liability,2027-01-01,Yes
+Saigon Electric Coils,ISO 9001,2028-03-03,Yes
+Saigon Electric Coils,IATF 16949,2026-09-03,No
+Northern Polymer,ISO 9001,2028-03-12,Yes
+Northern Polymer,W-9 on file,,Yes
+Northern Polymer,Certificate of insurance - general liability,2026-10-07,Yes
+Northern Polymer,SOC 2 Type II report,2027-09-09,Yes

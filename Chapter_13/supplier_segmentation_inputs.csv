@@ -1,0 +1,15 @@
+supplier,annual_spend_musd,criticality,single_source,otif_pct,ppm
+Ingram Machining,2.46,High,False,85.6,637
+Colby Precision,1.79,High,False,93.5,341
+Ramsey Tool & Die,2.21,Medium,False,82.4,906
+Kendall Precision,0.3,High,False,98.3,615
+Granite Foundry,1.6,High,True,65.3,3129
+Belhaven Castings,1.1,Medium,False,87.1,1261
+Prescott Steel Service,3.4,Medium,False,95.4,199
+Liberty Metals,1.2,Low,False,91.1,248
+Norris Electric Motors,4.1,High,True,82.6,477
+Carver Controls,1.8,High,True,95.4,289
+Shelby Seals & Gaskets,0.6,Medium,False,90.0,397
+Upton Bearings,1.3,Low,False,93.5,68
+Dalton Fasteners,0.5,Low,False,97.4,114
+Whitman Coatings,0.7,Medium,True,65.8,1267
